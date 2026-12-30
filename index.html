@@ -33,12 +33,13 @@ dialog[open]{display:flex;flex-direction:column}
 .t.n{font-size:14px;color:#a5a5a5}
 @media(max-width:420px){.bar button{min-width:70px;padding:0 6px}}
 #view{flex:1;min-height:0;position:relative}
-.ar{position:absolute;top:50%;transform:translateY(-50%);width:56px;height:88px;padding:0;border:0;background:rgba(0,0,0,.5);color:#fff;cursor:pointer}
-.ar:hover{background:#000}
-.ar svg{display:block;width:36px;height:36px;margin:auto;fill:none;stroke:currentColor;stroke-width:2}
-#prev{left:0}
+/* Each arrow button fills the space beside the painting, with the arrow next to the painting. */
+.ar{position:absolute;top:0;bottom:0;width:56px;padding:0;border:0;background:none;color:#fff;cursor:pointer;display:flex;align-items:center}
+.ar svg{flex:none;width:56px;height:88px;padding:26px 10px;background:rgba(20,20,20,.5);fill:none;stroke:currentColor;stroke-width:2}
+.ar:hover svg{background:#000}
+#prev{left:0;justify-content:flex-end}
 #next{right:0}
-@media(max-width:600px){.ar{width:40px;height:64px}.ar svg{width:28px;height:28px}}
+@media(max-width:600px){.ar{top:50%;bottom:auto;transform:translateY(-50%)}.ar svg{width:40px;height:64px;padding:18px 6px}}
 #stage{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;overflow:auto}
 #stage img{width:100%;height:100%;object-fit:contain;cursor:zoom-in;background:center/contain no-repeat}
 #stage.z{display:block}
@@ -206,7 +207,7 @@ dialog[open]{display:flex;flex-direction:column}
 <li><a href="gallery/463.jpg" style="--c:#999999"><img src="gallery/small/463.jpg" width="800" height="584" loading="lazy" alt="Painting no. 463"><span class="t n">No. 463</span></a></li>
 <li><a href="gallery/462.jpg" style="--c:#999999"><img src="gallery/small/462.jpg" width="800" height="612" loading="lazy" alt="Painting no. 462"><span class="t n">No. 462</span></a></li>
 <li><a href="gallery/460.jpg" style="--c:#999999"><img src="gallery/small/460.jpg" width="601" height="800" loading="lazy" alt="Painting no. 460"><span class="t n">No. 460</span></a></li>
-<li><a href="gallery/459.jpg" style="--c:#999999"><img src="gallery/small/459.jpg" width="800" height="709" loading="lazy" alt="Painting no. 459"><span class="t n">No. 459</span></a></li>
+<li><a href="gallery/459.jpg" style="--c:#999999"><img src="gallery/small/459.jpg" width="800" height="686" loading="lazy" alt="Painting no. 459"><span class="t n">No. 459</span></a></li>
 <li><a href="gallery/458.jpg" style="--c:#999999"><img src="gallery/small/458.jpg" width="800" height="720" loading="lazy" alt="Painting no. 458"><span class="t n">No. 458</span></a></li>
 <li><a href="gallery/457.jpg" style="--c:#999999"><img src="gallery/small/457.jpg" width="645" height="800" loading="lazy" alt="Painting no. 457"><span class="t n">No. 457</span></a></li>
 <li><a href="gallery/456.jpg" style="--c:#999999" data-more="gallery/245.jpg"><img src="gallery/small/456.jpg" width="800" height="649" loading="lazy" alt="Painting no. 456"><span class="t n">No. 456</span></a></li>
@@ -216,7 +217,7 @@ dialog[open]{display:flex;flex-direction:column}
 <li><a href="gallery/452.jpg" style="--c:#999999"><img src="gallery/small/452.jpg" width="800" height="696" loading="lazy" alt="Painting no. 452"><span class="t n">No. 452</span></a></li>
 <li><a href="gallery/451.jpg" style="--c:#999999"><img src="gallery/small/451.jpg" width="612" height="800" loading="lazy" alt="Painting no. 451"><span class="t n">No. 451</span></a></li>
 <li><a href="gallery/450.jpg" style="--c:#999999"><img src="gallery/small/450.jpg" width="625" height="800" loading="lazy" alt="Painting no. 450"><span class="t n">No. 450</span></a></li>
-<li><a href="gallery/449.jpg" style="--c:#999999"><img src="gallery/small/449.jpg" width="582" height="800" loading="lazy" alt="Painting no. 449"><span class="t n">No. 449</span></a></li>
+<li><a href="gallery/449.jpg" style="--c:#999999"><img src="gallery/small/449.jpg" width="602" height="800" loading="lazy" alt="Painting no. 449"><span class="t n">No. 449</span></a></li>
 <li><a href="gallery/447.jpg" style="--c:#999999"><img src="gallery/small/447.jpg" width="645" height="800" loading="lazy" alt="Painting no. 447"><span class="t n">No. 447</span></a></li>
 <li><a href="gallery/446.jpg" style="--c:#999999"><img src="gallery/small/446.jpg" width="800" height="616" loading="lazy" alt="Painting no. 446"><span class="t n">No. 446</span></a></li>
 <li><a href="gallery/445.jpg" style="--c:#999999"><img src="gallery/small/445.jpg" width="800" height="621" loading="lazy" alt="Painting no. 445"><span class="t n">No. 445</span></a></li>
@@ -405,11 +406,11 @@ dialog[open]{display:flex;flex-direction:column}
 <li><a href="gallery/217.jpg" style="--c:#999999"><img src="gallery/small/217.jpg" width="800" height="471" loading="lazy" alt="Painting no. 217"><span class="t n">No. 217</span></a></li>
 <li><a href="gallery/216.jpg" style="--c:#999999"><img src="gallery/small/216.jpg" width="647" height="800" loading="lazy" alt="Painting no. 216"><span class="t n">No. 216</span></a></li>
 <li><a href="gallery/215.jpg" style="--c:#999999"><img src="gallery/small/215.jpg" width="606" height="800" loading="lazy" alt="Painting no. 215"><span class="t n">No. 215</span></a></li>
-<li><a href="gallery/214.jpg" style="--c:#999999"><img src="gallery/small/214.jpg" width="523" height="800" loading="lazy" alt="Painting no. 214"><span class="t n">No. 214</span></a></li>
+<li><a href="gallery/214.jpg" style="--c:#999999"><img src="gallery/small/214.jpg" width="664" height="800" loading="lazy" alt="Painting no. 214"><span class="t n">No. 214</span></a></li>
 <li><a href="gallery/212.jpg" style="--c:#999999"><img src="gallery/small/212.jpg" width="497" height="800" loading="lazy" alt="Painting no. 212"><span class="t n">No. 212</span></a></li>
 <li><a href="gallery/211.jpg" style="--c:#999999"><img src="gallery/small/211.jpg" width="533" height="800" loading="lazy" alt="Painting no. 211"><span class="t n">No. 211</span></a></li>
 <li><a href="gallery/210.jpg" style="--c:#999999"><img src="gallery/small/210.jpg" width="669" height="800" loading="lazy" alt="Painting no. 210"><span class="t n">No. 210</span></a></li>
-<li><a href="gallery/209.jpg" style="--c:#999999"><img src="gallery/small/209.jpg" width="487" height="800" loading="lazy" alt="Painting no. 209"><span class="t n">No. 209</span></a></li>
+<li><a href="gallery/209.jpg" style="--c:#999999"><img src="gallery/small/209.jpg" width="491" height="800" loading="lazy" alt="Painting no. 209"><span class="t n">No. 209</span></a></li>
 <li><a href="gallery/206.jpg" style="--c:#999999"><img src="gallery/small/206.jpg" width="588" height="800" loading="lazy" alt="Painting no. 206"><span class="t n">No. 206</span></a></li>
 <li><a href="gallery/205.jpg" style="--c:#999999"><img src="gallery/small/205.jpg" width="528" height="800" loading="lazy" alt="Painting no. 205"><span class="t n">No. 205</span></a></li>
 <li><a href="gallery/204.jpg" style="--c:#999999"><img src="gallery/small/204.jpg" width="654" height="800" loading="lazy" alt="Painting no. 204"><span class="t n">No. 204</span></a></li>
@@ -460,12 +461,18 @@ const S=document.getElementById("stage");
 const pic=()=>{S.classList.remove("z");I.style.width="";I.style.backgroundImage=`url(${ph[k].replace("gallery/","gallery/small/")})`;I.src=ph[k];M.textContent=`Other photo (${k+1}/${ph.length})`};
 const show=i=>{at=(i+L.length)%L.length;const a=L[at];ph=[a.getAttribute("href"),...(a.dataset.more||"").split(" ").filter(Boolean)];k=0;M.hidden=ph.length<2;pic();I.alt=a.querySelector("img").alt;C.textContent=a.querySelector(".t").textContent;D.style.setProperty("--c",a.style.getPropertyValue("--c"));new Image().src=L[(at+1)%L.length].getAttribute("href")};
 // Click the picture to see it at full size, click again to go back.
-I.onclick=e=>{if(S.classList.contains("z")){S.classList.remove("z");I.style.width="";return}
+I.onclick=e=>{if(last&&Math.hypot(e.clientX-last.x,e.clientY-last.y)<6){show(at+last.d);return}last=null;if(S.classList.contains("z")){S.classList.remove("z");I.style.width="";return}
 const r=I.getBoundingClientRect(),f=Math.min(r.width/I.naturalWidth,r.height/I.naturalHeight),w=I.naturalWidth*f,h=I.naturalHeight*f,x=(e.clientX-r.left-(r.width-w)/2)/w,y=(e.clientY-r.top-(r.height-h)/2)/h,W=Math.max(I.naturalWidth,w*1.6);
 S.classList.add("z");I.style.width=W+"px";S.scrollTo(x*W-S.clientWidth/2,y*W*h/w-S.clientHeight/2)};
 L.forEach((a,i)=>a.addEventListener("click",e=>{if(e.metaKey||e.ctrlKey)return;e.preventDefault();show(i);D.showModal()}));
 M.onclick=()=>{k=(k+1)%ph.length;pic()};
-document.getElementById("prev").onclick=()=>show(at-1);document.getElementById("next").onclick=()=>show(at+1);document.getElementById("close").onclick=()=>D.close();
+document.getElementById("close").onclick=()=>D.close();
+// Put the arrows close to the painting. The pictures have a black margin of 2.48% of width + height.
+const P=document.getElementById("prev"),N=document.getElementById("next");
+const place=()=>{const w=I.naturalWidth,h=I.naturalHeight;if(!w)return;const a=innerWidth>600?56:40,f=Math.min(S.clientWidth/w,S.clientHeight/h),g=S.classList.contains("z")?0:(S.clientWidth-w*f)/2+.0248*(w+h)*f-14;P.style.width=N.style.width=Math.max(a,g)+"px"};
+I.addEventListener("load",place);addEventListener("resize",place);new MutationObserver(place).observe(S,{attributes:true});
+// Clicking an arrow again without moving the mouse keeps going, also when the next painting is wider.
+let last=null;const step=d=>e=>{last={x:e.clientX,y:e.clientY,d};show(at+d)};P.onclick=step(-1);N.onclick=step(1);
 D.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")show(at-1);if(e.key==="ArrowRight")show(at+1)});
 // Swipe left or right on a phone, unless zoomed in.
 let sx=null,sy=0;
