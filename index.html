@@ -13,8 +13,10 @@ html{color-scheme:dark}
 body{margin:0;background:#141414;color:#ddd;font-family:"Lucida Grande",Verdana,Arial,sans-serif;font-size:14px}
 header,footer{background:#000;color:#fff}
 .in{max-width:1180px;margin:auto;padding:0 20px}
-header .in{display:flex;justify-content:flex-end;align-items:flex-end;min-height:104px;padding-bottom:16px;border-bottom:10px solid var(--c);text-align:right}
+header .in{display:flex;justify-content:space-between;align-items:flex-end;min-height:104px;padding-bottom:16px;border-bottom:10px solid var(--c);text-align:right}
 h1{margin:0;font:400 32px/1.1 var(--serif);text-transform:uppercase;color:#aaa}
+.bio{color:#fff;font:15px var(--serif);padding:10px 0;text-decoration:none}
+.bio:hover{text-decoration:underline}
 header p{margin:6px 0 0;font:15px var(--serif)}
 ul{list-style:none;margin:0 auto;padding:36px 20px 56px;max-width:1180px;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:36px 28px;align-items:end}
 li a{display:block;color:#ddd;text-decoration:none}
@@ -48,7 +50,7 @@ dialog[open]{display:flex;flex-direction:column}
 </style>
 </head>
 <body>
-<header><div class="in"><div><h1>Benita</h1><p>Benita (Beni) Wiessing</p></div></div></header>
+<header><div class="in"><a class="bio" href="biography.html">Biography</a><div><h1>Benita</h1><p>Benita (Beni) Wiessing</p></div></div></header>
 <main><ul>
 <li><a href="gallery/155.jpg" style="--c:#A2827C"><img src="gallery/small/155.jpg" width="618" height="800" loading="lazy" alt="grey &amp; brown portait"><span class="t">grey &amp; brown portait</span></a></li>
 <li><a href="gallery/154.jpg" style="--c:#997579" data-more="gallery/173.jpg"><img src="gallery/small/154.jpg" width="621" height="800" loading="lazy" alt="nude side"><span class="t">nude side</span></a></li>

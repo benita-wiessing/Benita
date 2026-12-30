@@ -8,3 +8,4 @@ An archive of paintings and drawings by Benita (Beni) Wiessing: 457 pictures of 
 - `titles.csv`: every picture with its title, and which pictures show the same painting.
 - `other/`: four pictures signed or apparently signed by J. Mendonça, not in the gallery.
 - `index.html`: the gallery page.
+- `biography.html`: her biography in English, Spanish and Dutch.
