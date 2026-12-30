@@ -1,6 +1,6 @@
-# Benita (Beni) Wiessing
+# Benita González de Wiessing
 
-An archive of paintings and drawings by Benita (Beni) Wiessing: 457 pictures of 402 works.
+An archive of paintings and drawings by Benita González de Wiessing: 457 pictures of 402 works.
 
 - `gallery/`: the copies shown on the gallery page, straightened, with an even black margin. Photographs are up to 3000 pixels. Pictures from the old website are enlarged to 1400 pixels, which makes them bigger but adds no detail. `gallery/small/` holds small copies for the overview.
 - `paintings/`: 148 pictures from her website benita.nl, unchanged, with their original numbers. `paintings/upright/` holds turned copies of the ones stored sideways.
