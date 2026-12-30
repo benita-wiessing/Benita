@@ -1,0 +1,2 @@
+# The page uses gallery/. The untouched photographs stay in the repository but are not copied to the website.
+exclude: [photos, other, README.md]

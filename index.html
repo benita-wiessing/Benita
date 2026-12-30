@@ -6,450 +6,456 @@
 <title>Benita (Beni) Wiessing</title>
 <meta name="description" content="Paintings by Benita (Beni) Wiessing">
 <style>
-/* After benita.nl: black top, coloured band per painting, white wall, Georgia titles. */
+/* After benita.nl: black top, coloured band per painting, Georgia titles; matte black wall, the same black as the margins in the pictures. */
 :root{--c:#BF9EA5;--serif:Georgia,"Times New Roman",serif}
 *{box-sizing:border-box}
-body{margin:0;background:#fff;color:#333;font-family:"Lucida Grande",Verdana,Arial,sans-serif;font-size:14px}
+html{color-scheme:dark}
+body{margin:0;background:#141414;color:#ddd;font-family:"Lucida Grande",Verdana,Arial,sans-serif;font-size:14px}
 header,footer{background:#000;color:#fff}
 .in{max-width:1180px;margin:auto;padding:0 20px}
 header .in{display:flex;justify-content:flex-end;align-items:flex-end;min-height:104px;padding-bottom:16px;border-bottom:10px solid var(--c);text-align:right}
 h1{margin:0;font:400 32px/1.1 var(--serif);text-transform:uppercase;color:#aaa}
 header p{margin:6px 0 0;font:15px var(--serif)}
 ul{list-style:none;margin:0 auto;padding:36px 20px 56px;max-width:1180px;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:36px 28px;align-items:end}
-li a{display:block;color:#333;text-decoration:none}
+li a{display:block;color:#ddd;text-decoration:none}
 li img{display:block;width:100%;height:auto;max-height:340px;object-fit:contain;object-position:left bottom}
 .t{display:block;margin-top:10px;padding-top:7px;border-top:4px solid var(--c);font:17px/1.3 var(--serif);overflow-wrap:anywhere}
-li a:hover .t{color:#000;border-top-color:#333}
+li a:hover .t{color:#fff;border-top-color:#eee}
 a:focus-visible,button:focus-visible{outline:3px solid #4a90d9;outline-offset:3px}
 footer .in{padding-top:22px;padding-bottom:28px;color:#aaa}
-dialog{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#fff;color:#333}
+dialog{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#141414;color:#ddd}
 dialog[open]{display:flex;flex-direction:column}
-.bar{background:#000;display:flex;border-bottom:10px solid var(--c)}
-.bar button{min-width:88px;min-height:56px;border:0;background:#000;color:#fff;font:15px var(--serif);cursor:pointer}
+.bar{background:#000;display:flex;border-bottom:6px solid var(--c)}
+.bar button{min-width:88px;min-height:48px;border:0;background:#000;color:#fff;font:15px var(--serif);cursor:pointer}
 .bar button:hover{background:#333}
 #close{margin-left:auto}
 #more[hidden]{display:none}
-.t.n{font-size:14px;color:#666}
+.t.n{font-size:14px;color:#a5a5a5}
 @media(max-width:420px){.bar button{min-width:70px;padding:0 6px}}
-#stage{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:20px}
-#stage img{max-width:100%;max-height:100%;object-fit:contain}
-#cap{margin:0;padding:0 20px 24px;text-align:center;font:22px/1.3 var(--serif)}
+#stage{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;overflow:auto}
+#stage img{width:100%;height:100%;object-fit:contain;cursor:zoom-in}
+#stage.z{display:block}
+#stage.z img{display:block;margin:auto;height:auto;max-width:none;cursor:zoom-out}
+#cap{margin:0;padding:4px 20px 12px;text-align:center;font:20px/1.3 var(--serif)}
 </style>
 </head>
 <body>
 <header><div class="in"><div><h1>Benita</h1><p>Benita (Beni) Wiessing</p></div></div></header>
 <main><ul>
-<li><a href="paintings/155.jpg" style="--c:#999999"><img src="paintings/155.jpg" width="600" height="800" loading="lazy" alt="grey &amp; brown portait"><span class="t">grey &amp; brown portait</span></a></li>
-<li><a href="paintings/154.jpg" style="--c:#997579" data-more="paintings/173.jpg"><img src="paintings/154.jpg" width="600" height="800" loading="lazy" alt="nude side"><span class="t">nude side</span></a></li>
-<li><a href="paintings/153.jpg" style="--c:#676B52" data-more="photos/360.jpg"><img src="paintings/153.jpg" width="600" height="800" loading="lazy" alt="Blue shirt"><span class="t">Blue shirt</span></a></li>
-<li><a href="paintings/152.jpg" style="--c:#B2BECE" data-more="photos/461.jpg"><img src="paintings/152.jpg" width="700" height="533" loading="lazy" alt="flowers 3"><span class="t">flowers 3</span></a></li>
-<li><a href="paintings/151.jpg" style="--c:#CCD7DB" data-more="photos/270.jpg"><img src="paintings/151.jpg" width="600" height="800" loading="lazy" alt="Mai"><span class="t">Mai</span></a></li>
-<li><a href="paintings/150.jpg" style="--c:#B0AE95"><img src="paintings/150.jpg" width="700" height="525" loading="lazy" alt="Aquarels 1"><span class="t">Aquarels 1</span></a></li>
-<li><a href="paintings/149.jpg" style="--c:#A5A893"><img src="paintings/149.jpg" width="700" height="525" loading="lazy" alt="Aquarels 2"><span class="t">Aquarels 2</span></a></li>
-<li><a href="paintings/148.jpg" style="--c:#A9B1BC"><img src="paintings/148.jpg" width="700" height="525" loading="lazy" alt="Aquarels 3"><span class="t">Aquarels 3</span></a></li>
-<li><a href="paintings/147.jpg" style="--c:#B2BFDF" data-more="photos/385.jpg"><img src="paintings/147.jpg" width="700" height="525" loading="lazy" alt="Aquarels 4"><span class="t">Aquarels 4</span></a></li>
-<li><a href="paintings/146.jpg" style="--c:#82736C"><img src="paintings/146.jpg" width="600" height="800" loading="lazy" alt="Aquarel portrait"><span class="t">Aquarel portrait</span></a></li>
-<li><a href="paintings/145.jpg" style="--c:#97A2B6"><img src="paintings/145.jpg" width="700" height="525" loading="lazy" alt="De Brack"><span class="t">De Brack</span></a></li>
-<li><a href="paintings/144.jpg" style="--c:#8FB3CB" data-more="photos/264.jpg"><img src="paintings/144.jpg" width="700" height="525" loading="lazy" alt="Leven in het polder"><span class="t">Leven in het polder</span></a></li>
-<li><a href="paintings/143.jpg" style="--c:#808AA3"><img src="paintings/143.jpg" width="700" height="364" loading="lazy" alt="citroenen"><span class="t">citroenen</span></a></li>
-<li><a href="paintings/142.jpg" style="--c:#A7A6A2"><img src="paintings/142.jpg" width="600" height="800" loading="lazy" alt="portrait x"><span class="t">portrait x</span></a></li>
-<li><a href="paintings/141.jpg" style="--c:#95A6C0" data-more="photos/353.jpg"><img src="paintings/141.jpg" width="700" height="525" loading="lazy" alt="Barcos moliceiros"><span class="t">Barcos moliceiros</span></a></li>
-<li><a href="paintings/140.jpg" style="--c:#B0C4DD"><img src="paintings/140.jpg" width="700" height="525" loading="lazy" alt="Herfst in Holland"><span class="t">Herfst in Holland</span></a></li>
-<li><a href="paintings/139.jpg" style="--c:#B1B9CC" data-more="photos/263.jpg"><img src="paintings/139.jpg" width="700" height="525" loading="lazy" alt="Torreira"><span class="t">Torreira</span></a></li>
-<li><a href="paintings/138.jpg" style="--c:#A3C27F"><img src="paintings/138.jpg" width="700" height="525" loading="lazy" alt="Bloemen, oil"><span class="t">Bloemen, oil</span></a></li>
-<li><a href="paintings/137.jpg" style="--c:#898B42"><img src="paintings/137.jpg" width="700" height="525" loading="lazy" alt="Wachtend"><span class="t">Wachtend</span></a></li>
-<li><a href="paintings/136.jpg" style="--c:#96A1B7"><img src="paintings/136.jpg" width="700" height="525" loading="lazy" alt="Ria de Aveiro"><span class="t">Ria de Aveiro</span></a></li>
-<li><a href="paintings/134.jpg" style="--c:#AFBEE5" data-more="photos/314.jpg"><img src="paintings/134.jpg" width="700" height="525" loading="lazy" alt="Salreu"><span class="t">Salreu</span></a></li>
-<li><a href="paintings/133.jpg" style="--c:#B7BC79" data-more="photos/291.jpg"><img src="paintings/133.jpg" width="700" height="525" loading="lazy" alt="bloemen+, olie"><span class="t">bloemen+, olie</span></a></li>
-<li><a href="paintings/132.jpg" style="--c:#B7B1B5" data-more="photos/230.jpg"><img src="paintings/132.jpg" width="700" height="518" loading="lazy" alt="Boerderij OudKerk"><span class="t">Boerderij OudKerk</span></a></li>
-<li><a href="paintings/131.jpg" style="--c:#ACA6AA"><img src="paintings/131.jpg" width="600" height="800" loading="lazy" alt="Castegneboom aan de Poel"><span class="t">Castegneboom aan de Poel</span></a></li>
-<li><a href="paintings/130.jpg" style="--c:#C0B5B3"><img src="paintings/130.jpg" width="700" height="499" loading="lazy" alt="Lente in de Lijk..Holland ,olie"><span class="t">Lente in de Lijk..Holland ,olie</span></a></li>
-<li><a href="paintings/129.jpg" style="--c:#C3C1C2"><img src="paintings/129.jpg" width="700" height="546" loading="lazy" alt="Aveiro Portugal"><span class="t">Aveiro Portugal</span></a></li>
-<li><a href="paintings/128.jpg" style="--c:#729A91" data-more="photos/319.jpg"><img src="paintings/128.jpg" width="700" height="525" loading="lazy" alt="fish olie"><span class="t">fish olie</span></a></li>
-<li><a href="paintings/127.jpg" style="--c:#5D5D65"><img src="paintings/127.jpg" width="504" height="700" loading="lazy" alt="Un caballero espanol"><span class="t">Un caballero espanol</span></a></li>
-<li><a href="paintings/126.jpg" style="--c:#B7E0F2"><img src="paintings/126.jpg" width="525" height="700" loading="lazy" alt="Nude, olie"><span class="t">Nude, olie</span></a></li>
-<li><a href="paintings/125.jpg" style="--c:#78A2CC" data-more="photos/349.jpg"><img src="paintings/125.jpg" width="525" height="700" loading="lazy" alt="Tidy aan het schilderen"><span class="t">Tidy aan het schilderen</span></a></li>
-<li><a href="paintings/124.jpg" style="--c:#9CCBF9"><img src="paintings/124.jpg" width="700" height="525" loading="lazy" alt="De molen van Rembrandt, olie"><span class="t">De molen van Rembrandt, olie</span></a></li>
-<li><a href="paintings/123.jpg" style="--c:#E9EADC"><img src="paintings/123.jpg" width="700" height="525" loading="lazy" alt="Guitarist, olie"><span class="t">Guitarist, olie</span></a></li>
-<li><a href="paintings/122.jpg" style="--c:#BDE199"><img src="paintings/122.jpg" width="700" height="525" loading="lazy" alt="Still life"><span class="t">Still life</span></a></li>
-<li><a href="paintings/121.jpg" style="--c:#243434"><img src="paintings/121.jpg" width="700" height="525" loading="lazy" alt="Life under water, olie"><span class="t">Life under water, olie</span></a></li>
-<li><a href="paintings/120.jpg" style="--c:#AEE2EF"><img src="paintings/120.jpg" width="600" height="800" loading="lazy" alt="Eva"><span class="t">Eva</span></a></li>
-<li><a href="paintings/119.jpg" style="--c:#2E5888"><img src="paintings/119.jpg" width="525" height="700" loading="lazy" alt="Mvr Wong Trinidad"><span class="t">Mvr Wong Trinidad</span></a></li>
-<li><a href="paintings/118.jpg" style="--c:#DAAD96" data-more="photos/251.jpg"><img src="paintings/118.jpg" width="700" height="525" loading="lazy" alt="Sunset Aveiro aquarela"><span class="t">Sunset Aveiro aquarela</span></a></li>
-<li><a href="paintings/116.jpg" style="--c:#93D4F0"><img src="paintings/116.jpg" width="700" height="514" loading="lazy" alt="Aveiro olie"><span class="t">Aveiro olie</span></a></li>
-<li><a href="paintings/115.jpg" style="--c:#AA6C19"><img src="paintings/115.jpg" width="700" height="512" loading="lazy" alt="Chinchón, Spanje"><span class="t">Chinchón, Spanje</span></a></li>
-<li><a href="paintings/114.jpg" style="--c:#EBD8D2"><img src="paintings/114.jpg" width="700" height="520" loading="lazy" alt="De Braak park Amstelveen"><span class="t">De Braak park Amstelveen</span></a></li>
-<li><a href="paintings/112.jpg" style="--c:#6A3F38"><img src="paintings/112.jpg" width="700" height="537" loading="lazy" alt="Daken Frankrijk"><span class="t">Daken Frankrijk</span></a></li>
-<li><a href="paintings/111.jpg" style="--c:#5C5044" data-more="photos/347.jpg"><img src="paintings/111.jpg" width="700" height="531" loading="lazy" alt="Barquitos de colores"><span class="t">Barquitos de colores</span></a></li>
-<li><a href="paintings/110.jpg" style="--c:#544F55"><img src="paintings/110.jpg" width="525" height="700" loading="lazy" alt="Alegria"><span class="t">Alegria</span></a></li>
-<li><a href="paintings/109.jpg" style="--c:#999999"><img src="paintings/109.jpg" width="525" height="700" loading="lazy" alt="Portrait, vrouw uit Chirlankpastel"><span class="t">Portrait, vrouw uit Chirlankpastel</span></a></li>
-<li><a href="paintings/108.jpg" style="--c:#3D5146" data-more="photos/290.jpg"><img src="paintings/108.jpg" width="700" height="525" loading="lazy" alt="Wijngarden Frankrijk aquarel"><span class="t">Wijngarden Frankrijk aquarel</span></a></li>
-<li><a href="paintings/107.jpg" style="--c:#575D51" data-more="photos/297.jpg"><img src="paintings/107.jpg" width="700" height="525" loading="lazy" alt="Lente en de Rijn"><span class="t">Lente en de Rijn</span></a></li>
-<li><a href="paintings/106.jpg" style="--c:#2F476B"><img src="paintings/106.jpg" width="700" height="525" loading="lazy" alt="Hemel en Zee"><span class="t">Hemel en Zee</span></a></li>
-<li><a href="paintings/105.jpg" style="--c:#577FD6"><img src="paintings/105.jpg" width="600" height="800" loading="lazy" alt="Nude06 olie"><span class="t">Nude06 olie</span></a></li>
-<li><a href="paintings/104.jpg" style="--c:#999999"><img src="paintings/104.jpg" width="700" height="525" loading="lazy" alt="Storm Spanje"><span class="t">Storm Spanje</span></a></li>
-<li><a href="paintings/103.jpg" style="--c:#CAC1C4" data-more="photos/365.jpg"><img src="paintings/103.jpg" width="600" height="800" loading="lazy" alt="Spaanse bride"><span class="t">Spaanse bride</span></a></li>
-<li><a href="paintings/102.jpg" style="--c:#A6A787" data-more="paintings/58.jpg"><img src="paintings/102.jpg" width="600" height="800" loading="lazy" alt="Moeder"><span class="t">Moeder</span></a></li>
-<li><a href="paintings/101.jpg" style="--c:#737C8B"><img src="paintings/101.jpg" width="600" height="800" loading="lazy" alt="Tomas en de verf"><span class="t">Tomas en de verf</span></a></li>
-<li><a href="paintings/100.jpg" style="--c:#9A9343" data-more="photos/508.jpg"><img src="paintings/100.jpg" width="700" height="525" loading="lazy" alt="Open raam"><span class="t">Open raam</span></a></li>
-<li><a href="paintings/99.jpg" style="--c:#ACA2AB"><img src="paintings/99.jpg" width="700" height="525" loading="lazy" alt="Andalucia"><span class="t">Andalucia</span></a></li>
-<li><a href="paintings/98.jpg" style="--c:#A8ABBA"><img src="paintings/98.jpg" width="700" height="525" loading="lazy" alt="Ria de Aveiro Portugal"><span class="t">Ria de Aveiro Portugal</span></a></li>
-<li><a href="paintings/97.jpg" style="--c:#C6E182"><img src="paintings/97.jpg" width="600" height="800" loading="lazy" alt="Model en portrait"><span class="t">Model en portrait</span></a></li>
-<li><a href="paintings/96.jpg" style="--c:#A57487"><img src="paintings/96.jpg" width="700" height="525" loading="lazy" alt="Alicia model en tekening"><span class="t">Alicia model en tekening</span></a></li>
-<li><a href="paintings/95.jpg" style="--c:#B3BFBB"><img src="paintings/95.jpg" width="622" height="800" loading="lazy" alt="Monse, pastel esta en Sada Spanje"><span class="t">Monse, pastel esta en Sada Spanje</span></a></li>
-<li><a href="paintings/94.jpg" style="--c:#E3B6BD"><img src="paintings/94.jpg" width="700" height="525" loading="lazy" alt="Isabel after Jan Sluiters"><span class="t">Isabel after Jan Sluiters</span></a></li>
-<li><a href="paintings/93.jpg" style="--c:#C1BC7C"><img src="paintings/93.jpg" width="600" height="800" loading="lazy" alt="Drinkende koe"><span class="t">Drinkende koe</span></a></li>
-<li><a href="paintings/92.jpg" style="--c:#999999"><img src="paintings/92.jpg" width="600" height="800" loading="lazy" alt="Drinkende koe 2"><span class="t">Drinkende koe 2</span></a></li>
-<li><a href="paintings/91.jpg" style="--c:#BFBFC1"><img src="paintings/91.jpg" width="600" height="800" loading="lazy" alt="vrouw met hoed"><span class="t">vrouw met hoed</span></a></li>
-<li><a href="paintings/89.jpg" style="--c:#B8B5AC" data-more="photos/509.jpg"><img src="paintings/89.jpg" width="700" height="525" loading="lazy" alt="Castle"><span class="t">Castle</span></a></li>
-<li><a href="paintings/88.jpg" style="--c:#858BAD"><img src="paintings/88.jpg" width="700" height="525" loading="lazy" alt="Boom"><span class="t">Boom</span></a></li>
-<li><a href="paintings/87.jpg" style="--c:#9DAABD"><img src="paintings/87.jpg" width="700" height="525" loading="lazy" alt="Boerderij"><span class="t">Boerderij</span></a></li>
-<li><a href="paintings/86.jpg" style="--c:#BDB9C7"><img src="paintings/86.jpg" width="700" height="525" loading="lazy" alt="Broerse park Aveen"><span class="t">Broerse park Aveen</span></a></li>
-<li><a href="paintings/85.jpg" style="--c:#BD3330"><img src="paintings/85.jpg" width="700" height="525" loading="lazy" alt="Tulips"><span class="t">Tulips</span></a></li>
-<li><a href="paintings/84.jpg" style="--c:#999999"><img src="paintings/84.jpg" width="700" height="525" loading="lazy" alt="Still life pastel"><span class="t">Still life pastel</span></a></li>
-<li><a href="paintings/80.jpg" style="--c:#BABA94"><img src="paintings/80.jpg" width="700" height="525" loading="lazy" alt="Ria de Aveiro, Portugal, water"><span class="t">Ria de Aveiro, Portugal, water</span></a></li>
-<li><a href="paintings/79.jpg" style="--c:#D7E4ED"><img src="paintings/79.jpg" width="700" height="525" loading="lazy" alt="Park nl"><span class="t">Park nl</span></a></li>
-<li><a href="paintings/78.jpg" style="--c:#E6E6AA"><img src="paintings/78.jpg" width="600" height="800" loading="lazy" alt="Isabel water"><span class="t">Isabel water</span></a></li>
-<li><a href="paintings/77.jpg" style="--c:#BEC7D0"><img src="paintings/77.jpg" width="700" height="535" loading="lazy" alt="kalveren"><span class="t">kalveren</span></a></li>
-<li><a href="paintings/76.jpg" style="--c:#BBCDD9"><img src="paintings/76.jpg" width="700" height="525" loading="lazy" alt="kalveren 2"><span class="t">kalveren 2</span></a></li>
-<li><a href="paintings/71.jpg" style="--c:#A26874"><img src="paintings/71.jpg" width="700" height="525" loading="lazy" alt="Amstelveen parkje"><span class="t">Amstelveen parkje</span></a></li>
-<li><a href="paintings/67.jpg" style="--c:#CC6600" data-more="paintings/41.jpg photos/512.jpg"><img src="paintings/67.jpg" width="699" height="523" loading="lazy" alt="Nerga spain 2"><span class="t">Nerga spain 2</span></a></li>
-<li><a href="paintings/66.jpg" style="--c:#BF67A9"><img src="paintings/66.jpg" width="679" height="510" loading="lazy" alt="&quot;Hard talk&quot;"><span class="t">&quot;Hard talk&quot;</span></a></li>
-<li><a href="paintings/63.jpg" style="--c:#FF7BA3"><img src="paintings/63.jpg" width="486" height="687" loading="lazy" alt="rode jurk"><span class="t">rode jurk</span></a></li>
-<li><a href="paintings/59.jpg" style="--c:#85B8D1"><img src="paintings/59.jpg" width="700" height="525" loading="lazy" alt="Nerga spain"><span class="t">Nerga spain</span></a></li>
-<li><a href="paintings/56.jpg" style="--c:#BC91B8"><img src="paintings/56.jpg" width="525" height="700" loading="lazy" alt="Vaas 2"><span class="t">Vaas 2</span></a></li>
-<li><a href="paintings/43.jpg" style="--c:#663333"><img src="paintings/43.jpg" width="700" height="525" loading="lazy" alt="Amsterdamse grachten"><span class="t">Amsterdamse grachten</span></a></li>
-<li><a href="paintings/42.jpg" style="--c:#9D6F3B" data-more="photos/510.jpg"><img src="paintings/42.jpg" width="699" height="520" loading="lazy" alt="Wester toren 2"><span class="t">Wester toren 2</span></a></li>
-<li><a href="paintings/40.jpg" style="--c:#999999"><img src="paintings/40.jpg" width="700" height="525" loading="lazy" alt="Torreira2"><span class="t">Torreira2</span></a></li>
-<li><a href="paintings/39.jpg" style="--c:#CC9933"><img src="paintings/39.jpg" width="700" height="525" loading="lazy" alt="brug"><span class="t">brug</span></a></li>
-<li><a href="paintings/38.jpg" style="--c:#CC9933"><img src="paintings/38.jpg" width="700" height="525" loading="lazy" alt="Amsterdamse gracht 3"><span class="t">Amsterdamse gracht 3</span></a></li>
-<li><a href="paintings/37.jpg" style="--c:#AC9BAB"><img src="paintings/37.jpg" width="700" height="525" loading="lazy" alt="COSTA NOVA 2 Portugal"><span class="t">COSTA NOVA 2 Portugal</span></a></li>
-<li><a href="paintings/36.jpg" style="--c:#999999"><img src="paintings/36.jpg" width="700" height="525" loading="lazy" alt="COSTA NOVA Portugal"><span class="t">COSTA NOVA Portugal</span></a></li>
-<li><a href="paintings/35.jpg" style="--c:#BF9EA5"><img src="paintings/35.jpg" width="700" height="525" loading="lazy" alt="Abcoude Holland"><span class="t">Abcoude Holland</span></a></li>
-<li><a href="paintings/34.jpg" style="--c:#AB9295" data-more="photos/305.jpg"><img src="paintings/34.jpg" width="700" height="525" loading="lazy" alt="Ampudia Palencia"><span class="t">Ampudia Palencia</span></a></li>
-<li><a href="paintings/33.jpg" style="--c:#B29EA7"><img src="paintings/33.jpg" width="525" height="700" loading="lazy" alt="Italians meisje,aquarel"><span class="t">Italians meisje,aquarel</span></a></li>
-<li><a href="paintings/32.jpg" style="--c:#CC9933" data-more="paintings/135.jpg photos/213.jpg"><img src="paintings/32.jpg" width="525" height="700" loading="lazy" alt="Amsterdamse gracht 2"><span class="t">Amsterdamse gracht 2</span></a></li>
-<li><a href="paintings/31.jpg" style="--c:#B8D674"><img src="paintings/31.jpg" width="700" height="525" loading="lazy" alt="vroilijk echtpaar van Amsterdam"><span class="t">vroilijk echtpaar van Amsterdam</span></a></li>
-<li><a href="paintings/30.jpg" style="--c:#9E9471"><img src="paintings/30.jpg" width="525" height="700" loading="lazy" alt="Moeder en kind, pastel"><span class="t">Moeder en kind, pastel</span></a></li>
-<li><a href="paintings/29.jpg" style="--c:#C8BB55"><img src="paintings/29.jpg" width="525" height="700" loading="lazy" alt="portret van een dame"><span class="t">portret van een dame</span></a></li>
-<li><a href="paintings/28.jpg" style="--c:#B0CD24"><img src="paintings/28.jpg" width="525" height="700" loading="lazy" alt="Pastel girl green"><span class="t">Pastel girl green</span></a></li>
-<li><a href="paintings/27.jpg" style="--c:#E4B62D"><img src="paintings/27.jpg" width="525" height="700" loading="lazy" alt="Arab man"><span class="t">Arab man</span></a></li>
-<li><a href="paintings/26.jpg" style="--c:#BB656E"><img src="paintings/26.jpg" width="525" height="700" loading="lazy" alt="Servishe emigrant"><span class="t">Servishe emigrant</span></a></li>
-<li><a href="paintings/25.jpg" style="--c:#999999"><img src="paintings/25.jpg" width="525" height="700" loading="lazy" alt="oude zeeman pastel"><span class="t">oude zeeman pastel</span></a></li>
-<li><a href="paintings/23.jpg" style="--c:#C581C8"><img src="paintings/23.jpg" width="525" height="700" loading="lazy" alt="Chinese girl / portret van een koreanse dame"><span class="t">Chinese girl / portret van een koreanse dame</span></a></li>
-<li><a href="paintings/22.jpg" style="--c:#8F958B"><img src="paintings/22.jpg" width="525" height="700" loading="lazy" alt="portret in blauw pastel"><span class="t">portret in blauw pastel</span></a></li>
-<li><a href="paintings/21.jpg" style="--c:#C94F66"><img src="paintings/21.jpg" width="525" height="700" loading="lazy" alt="Amsterdamse hippy pastel"><span class="t">Amsterdamse hippy pastel</span></a></li>
-<li><a href="paintings/18.jpg" style="--c:#999999"><img src="paintings/18.jpg" width="525" height="700" loading="lazy" alt="Arts uit Pakistan pastel"><span class="t">Arts uit Pakistan pastel</span></a></li>
-<li><a href="paintings/17.jpg" style="--c:#B07B69"><img src="paintings/17.jpg" width="525" height="700" loading="lazy" alt="pastel dame uit Korea pastel"><span class="t">pastel dame uit Korea pastel</span></a></li>
-<li><a href="paintings/16.jpg" style="--c:#999999" data-more="photos/268.jpg"><img src="paintings/16.jpg" width="700" height="525" loading="lazy" alt="noord portugal"><span class="t">noord portugal</span></a></li>
-<li><a href="paintings/14.jpg" style="--c:#3580FF"><img src="paintings/14.jpg" width="525" height="700" loading="lazy" alt="dame pastel"><span class="t">dame pastel</span></a></li>
-<li><a href="paintings/10.jpg" style="--c:#339999"><img src="paintings/10.jpg" width="525" height="700" loading="lazy" alt="Lucas watercolor"><span class="t">Lucas watercolor</span></a></li>
-<li><a href="paintings/7.jpg" style="--c:#663333"><img src="paintings/7.jpg" width="486" height="700" loading="lazy" alt="kind met bloem"><span class="t">kind met bloem</span></a></li>
-<li><a href="paintings/6.jpg" style="--c:#669966"><img src="paintings/6.jpg" width="540" height="700" loading="lazy" alt="vaas"><span class="t">vaas</span></a></li>
-<li><a href="paintings/4.jpg" style="--c:#666633" data-more="photos/448.jpg"><img src="paintings/4.jpg" width="531" height="700" loading="lazy" alt="vrouw met vaas"><span class="t">vrouw met vaas</span></a></li>
-<li><a href="paintings/3.jpg" style="--c:#339999"><img src="paintings/3.jpg" width="700" height="536" loading="lazy" alt="barco aveiro"><span class="t">barco aveiro</span></a></li>
-<li><a href="photos/511.jpg" style="--c:#999999"><img src="photos/small/511.jpg" width="700" height="525" loading="lazy" alt="Painting no. 511"><span class="t n">No. 511</span></a></li>
-<li><a href="photos/507.jpg" style="--c:#999999"><img src="photos/small/507.jpg" width="700" height="525" loading="lazy" alt="Painting no. 507"><span class="t n">No. 507</span></a></li>
-<li><a href="photos/506.jpg" style="--c:#999999"><img src="photos/small/506.jpg" width="700" height="525" loading="lazy" alt="Painting no. 506"><span class="t n">No. 506</span></a></li>
-<li><a href="photos/505.jpg" style="--c:#999999"><img src="photos/small/505.jpg" width="700" height="525" loading="lazy" alt="Painting no. 505"><span class="t n">No. 505</span></a></li>
-<li><a href="photos/504.jpg" style="--c:#999999" data-more="photos/271.jpg"><img src="photos/small/504.jpg" width="700" height="525" loading="lazy" alt="Painting no. 504"><span class="t n">No. 504</span></a></li>
-<li><a href="photos/503.jpg" style="--c:#999999"><img src="photos/small/503.jpg" width="700" height="525" loading="lazy" alt="Painting no. 503"><span class="t n">No. 503</span></a></li>
-<li><a href="photos/502.jpg" style="--c:#999999"><img src="photos/small/502.jpg" width="700" height="525" loading="lazy" alt="Painting no. 502"><span class="t n">No. 502</span></a></li>
-<li><a href="photos/501.jpg" style="--c:#999999"><img src="photos/small/501.jpg" width="700" height="525" loading="lazy" alt="Painting no. 501"><span class="t n">No. 501</span></a></li>
-<li><a href="photos/500.jpg" style="--c:#999999"><img src="photos/small/500.jpg" width="525" height="700" loading="lazy" alt="Painting no. 500"><span class="t n">No. 500</span></a></li>
-<li><a href="photos/499.jpg" style="--c:#999999"><img src="photos/small/499.jpg" width="700" height="525" loading="lazy" alt="Painting no. 499"><span class="t n">No. 499</span></a></li>
-<li><a href="photos/498.jpg" style="--c:#999999"><img src="photos/small/498.jpg" width="700" height="525" loading="lazy" alt="Painting no. 498"><span class="t n">No. 498</span></a></li>
-<li><a href="photos/497.jpg" style="--c:#999999"><img src="photos/small/497.jpg" width="700" height="525" loading="lazy" alt="Painting no. 497"><span class="t n">No. 497</span></a></li>
-<li><a href="photos/496.jpg" style="--c:#999999"><img src="photos/small/496.jpg" width="700" height="525" loading="lazy" alt="Painting no. 496"><span class="t n">No. 496</span></a></li>
-<li><a href="photos/495.jpg" style="--c:#999999"><img src="photos/small/495.jpg" width="700" height="525" loading="lazy" alt="Painting no. 495"><span class="t n">No. 495</span></a></li>
-<li><a href="photos/494.jpg" style="--c:#999999"><img src="photos/small/494.jpg" width="700" height="525" loading="lazy" alt="Painting no. 494"><span class="t n">No. 494</span></a></li>
-<li><a href="photos/493.jpg" style="--c:#999999"><img src="photos/small/493.jpg" width="525" height="700" loading="lazy" alt="Painting no. 493"><span class="t n">No. 493</span></a></li>
-<li><a href="photos/492.jpg" style="--c:#999999"><img src="photos/small/492.jpg" width="525" height="700" loading="lazy" alt="Painting no. 492"><span class="t n">No. 492</span></a></li>
-<li><a href="photos/491.jpg" style="--c:#999999"><img src="photos/small/491.jpg" width="525" height="700" loading="lazy" alt="Painting no. 491"><span class="t n">No. 491</span></a></li>
-<li><a href="photos/490.jpg" style="--c:#999999"><img src="photos/small/490.jpg" width="700" height="525" loading="lazy" alt="Painting no. 490"><span class="t n">No. 490</span></a></li>
-<li><a href="photos/489.jpg" style="--c:#999999" data-more="photos/207.jpg"><img src="photos/small/489.jpg" width="525" height="700" loading="lazy" alt="Painting no. 489"><span class="t n">No. 489</span></a></li>
-<li><a href="photos/488.jpg" style="--c:#999999"><img src="photos/small/488.jpg" width="700" height="525" loading="lazy" alt="Painting no. 488"><span class="t n">No. 488</span></a></li>
-<li><a href="photos/487.jpg" style="--c:#999999"><img src="photos/small/487.jpg" width="700" height="525" loading="lazy" alt="Painting no. 487"><span class="t n">No. 487</span></a></li>
-<li><a href="photos/486.jpg" style="--c:#999999"><img src="photos/small/486.jpg" width="700" height="525" loading="lazy" alt="Painting no. 486"><span class="t n">No. 486</span></a></li>
-<li><a href="photos/485.jpg" style="--c:#999999"><img src="photos/small/485.jpg" width="525" height="700" loading="lazy" alt="Painting no. 485"><span class="t n">No. 485</span></a></li>
-<li><a href="photos/484.jpg" style="--c:#999999"><img src="photos/small/484.jpg" width="700" height="525" loading="lazy" alt="Painting no. 484"><span class="t n">No. 484</span></a></li>
-<li><a href="photos/483.jpg" style="--c:#999999"><img src="photos/small/483.jpg" width="525" height="700" loading="lazy" alt="Painting no. 483"><span class="t n">No. 483</span></a></li>
-<li><a href="photos/482.jpg" style="--c:#999999"><img src="photos/small/482.jpg" width="700" height="525" loading="lazy" alt="Painting no. 482"><span class="t n">No. 482</span></a></li>
-<li><a href="photos/481.jpg" style="--c:#999999"><img src="photos/small/481.jpg" width="525" height="700" loading="lazy" alt="Painting no. 481"><span class="t n">No. 481</span></a></li>
-<li><a href="photos/480.jpg" style="--c:#999999"><img src="photos/small/480.jpg" width="700" height="525" loading="lazy" alt="Painting no. 480"><span class="t n">No. 480</span></a></li>
-<li><a href="photos/479.jpg" style="--c:#999999"><img src="photos/small/479.jpg" width="700" height="525" loading="lazy" alt="Painting no. 479"><span class="t n">No. 479</span></a></li>
-<li><a href="photos/478.jpg" style="--c:#999999"><img src="photos/small/478.jpg" width="700" height="525" loading="lazy" alt="Painting no. 478"><span class="t n">No. 478</span></a></li>
-<li><a href="photos/477.jpg" style="--c:#999999"><img src="photos/small/477.jpg" width="700" height="525" loading="lazy" alt="Painting no. 477"><span class="t n">No. 477</span></a></li>
-<li><a href="photos/476.jpg" style="--c:#999999"><img src="photos/small/476.jpg" width="700" height="525" loading="lazy" alt="Painting no. 476"><span class="t n">No. 476</span></a></li>
-<li><a href="photos/475.jpg" style="--c:#999999"><img src="photos/small/475.jpg" width="700" height="525" loading="lazy" alt="Painting no. 475"><span class="t n">No. 475</span></a></li>
-<li><a href="photos/474.jpg" style="--c:#999999"><img src="photos/small/474.jpg" width="700" height="525" loading="lazy" alt="Painting no. 474"><span class="t n">No. 474</span></a></li>
-<li><a href="photos/473.jpg" style="--c:#999999"><img src="photos/small/473.jpg" width="700" height="525" loading="lazy" alt="Painting no. 473"><span class="t n">No. 473</span></a></li>
-<li><a href="photos/472.jpg" style="--c:#999999"><img src="photos/small/472.jpg" width="700" height="525" loading="lazy" alt="Painting no. 472"><span class="t n">No. 472</span></a></li>
-<li><a href="photos/471.jpg" style="--c:#999999"><img src="photos/small/471.jpg" width="700" height="525" loading="lazy" alt="Painting no. 471"><span class="t n">No. 471</span></a></li>
-<li><a href="photos/470.jpg" style="--c:#999999"><img src="photos/small/470.jpg" width="700" height="525" loading="lazy" alt="Painting no. 470"><span class="t n">No. 470</span></a></li>
-<li><a href="photos/469.jpg" style="--c:#999999"><img src="photos/small/469.jpg" width="700" height="525" loading="lazy" alt="Painting no. 469"><span class="t n">No. 469</span></a></li>
-<li><a href="photos/468.jpg" style="--c:#999999"><img src="photos/small/468.jpg" width="525" height="700" loading="lazy" alt="Painting no. 468"><span class="t n">No. 468</span></a></li>
-<li><a href="photos/467.jpg" style="--c:#999999"><img src="photos/small/467.jpg" width="700" height="525" loading="lazy" alt="Painting no. 467"><span class="t n">No. 467</span></a></li>
-<li><a href="photos/466.jpg" style="--c:#999999"><img src="photos/small/466.jpg" width="700" height="525" loading="lazy" alt="Painting no. 466"><span class="t n">No. 466</span></a></li>
-<li><a href="photos/465.jpg" style="--c:#999999"><img src="photos/small/465.jpg" width="700" height="525" loading="lazy" alt="Painting no. 465"><span class="t n">No. 465</span></a></li>
-<li><a href="photos/464.jpg" style="--c:#999999"><img src="photos/small/464.jpg" width="700" height="525" loading="lazy" alt="Painting no. 464"><span class="t n">No. 464</span></a></li>
-<li><a href="photos/463.jpg" style="--c:#999999"><img src="photos/small/463.jpg" width="700" height="525" loading="lazy" alt="Painting no. 463"><span class="t n">No. 463</span></a></li>
-<li><a href="photos/462.jpg" style="--c:#999999"><img src="photos/small/462.jpg" width="700" height="525" loading="lazy" alt="Painting no. 462"><span class="t n">No. 462</span></a></li>
-<li><a href="photos/460.jpg" style="--c:#999999"><img src="photos/small/460.jpg" width="525" height="700" loading="lazy" alt="Painting no. 460"><span class="t n">No. 460</span></a></li>
-<li><a href="photos/459.jpg" style="--c:#999999"><img src="photos/small/459.jpg" width="700" height="525" loading="lazy" alt="Painting no. 459"><span class="t n">No. 459</span></a></li>
-<li><a href="photos/458.jpg" style="--c:#999999"><img src="photos/small/458.jpg" width="700" height="525" loading="lazy" alt="Painting no. 458"><span class="t n">No. 458</span></a></li>
-<li><a href="photos/457.jpg" style="--c:#999999"><img src="photos/small/457.jpg" width="525" height="700" loading="lazy" alt="Painting no. 457"><span class="t n">No. 457</span></a></li>
-<li><a href="photos/456.jpg" style="--c:#999999" data-more="photos/245.jpg"><img src="photos/small/456.jpg" width="700" height="525" loading="lazy" alt="Painting no. 456"><span class="t n">No. 456</span></a></li>
-<li><a href="photos/455.jpg" style="--c:#999999"><img src="photos/small/455.jpg" width="700" height="525" loading="lazy" alt="Painting no. 455"><span class="t n">No. 455</span></a></li>
-<li><a href="photos/454.jpg" style="--c:#999999"><img src="photos/small/454.jpg" width="525" height="700" loading="lazy" alt="Painting no. 454"><span class="t n">No. 454</span></a></li>
-<li><a href="photos/453.jpg" style="--c:#999999"><img src="photos/small/453.jpg" width="525" height="700" loading="lazy" alt="Painting no. 453"><span class="t n">No. 453</span></a></li>
-<li><a href="photos/452.jpg" style="--c:#999999"><img src="photos/small/452.jpg" width="700" height="525" loading="lazy" alt="Painting no. 452"><span class="t n">No. 452</span></a></li>
-<li><a href="photos/451.jpg" style="--c:#999999"><img src="photos/small/451.jpg" width="525" height="700" loading="lazy" alt="Painting no. 451"><span class="t n">No. 451</span></a></li>
-<li><a href="photos/450.jpg" style="--c:#999999"><img src="photos/small/450.jpg" width="525" height="700" loading="lazy" alt="Painting no. 450"><span class="t n">No. 450</span></a></li>
-<li><a href="photos/449.jpg" style="--c:#999999"><img src="photos/small/449.jpg" width="525" height="700" loading="lazy" alt="Painting no. 449"><span class="t n">No. 449</span></a></li>
-<li><a href="photos/447.jpg" style="--c:#999999"><img src="photos/small/447.jpg" width="525" height="700" loading="lazy" alt="Painting no. 447"><span class="t n">No. 447</span></a></li>
-<li><a href="photos/446.jpg" style="--c:#999999"><img src="photos/small/446.jpg" width="700" height="525" loading="lazy" alt="Painting no. 446"><span class="t n">No. 446</span></a></li>
-<li><a href="photos/445.jpg" style="--c:#999999"><img src="photos/small/445.jpg" width="700" height="525" loading="lazy" alt="Painting no. 445"><span class="t n">No. 445</span></a></li>
-<li><a href="photos/444.jpg" style="--c:#999999"><img src="photos/small/444.jpg" width="700" height="525" loading="lazy" alt="Painting no. 444"><span class="t n">No. 444</span></a></li>
-<li><a href="photos/443.jpg" style="--c:#999999"><img src="photos/small/443.jpg" width="525" height="700" loading="lazy" alt="Painting no. 443"><span class="t n">No. 443</span></a></li>
-<li><a href="photos/442.jpg" style="--c:#999999"><img src="photos/small/442.jpg" width="700" height="525" loading="lazy" alt="Painting no. 442"><span class="t n">No. 442</span></a></li>
-<li><a href="photos/441.jpg" style="--c:#999999"><img src="photos/small/441.jpg" width="525" height="700" loading="lazy" alt="Painting no. 441"><span class="t n">No. 441</span></a></li>
-<li><a href="photos/440.jpg" style="--c:#999999"><img src="photos/small/440.jpg" width="700" height="525" loading="lazy" alt="Painting no. 440"><span class="t n">No. 440</span></a></li>
-<li><a href="photos/439.jpg" style="--c:#999999"><img src="photos/small/439.jpg" width="525" height="700" loading="lazy" alt="Painting no. 439"><span class="t n">No. 439</span></a></li>
-<li><a href="photos/438.jpg" style="--c:#999999"><img src="photos/small/438.jpg" width="525" height="700" loading="lazy" alt="Painting no. 438"><span class="t n">No. 438</span></a></li>
-<li><a href="photos/437.jpg" style="--c:#999999"><img src="photos/small/437.jpg" width="525" height="700" loading="lazy" alt="Painting no. 437"><span class="t n">No. 437</span></a></li>
-<li><a href="photos/436.jpg" style="--c:#999999"><img src="photos/small/436.jpg" width="525" height="700" loading="lazy" alt="Painting no. 436"><span class="t n">No. 436</span></a></li>
-<li><a href="photos/435.jpg" style="--c:#999999"><img src="photos/small/435.jpg" width="525" height="700" loading="lazy" alt="Painting no. 435"><span class="t n">No. 435</span></a></li>
-<li><a href="photos/434.jpg" style="--c:#999999"><img src="photos/small/434.jpg" width="525" height="700" loading="lazy" alt="Painting no. 434"><span class="t n">No. 434</span></a></li>
-<li><a href="photos/433.jpg" style="--c:#999999"><img src="photos/small/433.jpg" width="525" height="700" loading="lazy" alt="Painting no. 433"><span class="t n">No. 433</span></a></li>
-<li><a href="photos/432.jpg" style="--c:#999999"><img src="photos/small/432.jpg" width="700" height="525" loading="lazy" alt="Painting no. 432"><span class="t n">No. 432</span></a></li>
-<li><a href="photos/431.jpg" style="--c:#999999"><img src="photos/small/431.jpg" width="700" height="525" loading="lazy" alt="Painting no. 431"><span class="t n">No. 431</span></a></li>
-<li><a href="photos/430.jpg" style="--c:#999999"><img src="photos/small/430.jpg" width="525" height="700" loading="lazy" alt="Painting no. 430"><span class="t n">No. 430</span></a></li>
-<li><a href="photos/429.jpg" style="--c:#999999"><img src="photos/small/429.jpg" width="525" height="700" loading="lazy" alt="Painting no. 429"><span class="t n">No. 429</span></a></li>
-<li><a href="photos/428.jpg" style="--c:#999999"><img src="photos/small/428.jpg" width="525" height="700" loading="lazy" alt="Painting no. 428"><span class="t n">No. 428</span></a></li>
-<li><a href="photos/427.jpg" style="--c:#999999"><img src="photos/small/427.jpg" width="525" height="700" loading="lazy" alt="Painting no. 427"><span class="t n">No. 427</span></a></li>
-<li><a href="photos/426.jpg" style="--c:#999999"><img src="photos/small/426.jpg" width="700" height="525" loading="lazy" alt="Painting no. 426"><span class="t n">No. 426</span></a></li>
-<li><a href="photos/425.jpg" style="--c:#999999"><img src="photos/small/425.jpg" width="700" height="525" loading="lazy" alt="Painting no. 425"><span class="t n">No. 425</span></a></li>
-<li><a href="photos/424.jpg" style="--c:#999999"><img src="photos/small/424.jpg" width="525" height="700" loading="lazy" alt="Painting no. 424"><span class="t n">No. 424</span></a></li>
-<li><a href="photos/423.jpg" style="--c:#999999"><img src="photos/small/423.jpg" width="525" height="700" loading="lazy" alt="Painting no. 423"><span class="t n">No. 423</span></a></li>
-<li><a href="photos/422.jpg" style="--c:#999999"><img src="photos/small/422.jpg" width="700" height="525" loading="lazy" alt="Painting no. 422"><span class="t n">No. 422</span></a></li>
-<li><a href="photos/421.jpg" style="--c:#999999"><img src="photos/small/421.jpg" width="525" height="700" loading="lazy" alt="Painting no. 421"><span class="t n">No. 421</span></a></li>
-<li><a href="photos/420.jpg" style="--c:#999999"><img src="photos/small/420.jpg" width="700" height="525" loading="lazy" alt="Painting no. 420"><span class="t n">No. 420</span></a></li>
-<li><a href="photos/419.jpg" style="--c:#999999"><img src="photos/small/419.jpg" width="700" height="525" loading="lazy" alt="Painting no. 419"><span class="t n">No. 419</span></a></li>
-<li><a href="photos/418.jpg" style="--c:#999999" data-more="photos/243.jpg"><img src="photos/small/418.jpg" width="525" height="700" loading="lazy" alt="Painting no. 418"><span class="t n">No. 418</span></a></li>
-<li><a href="photos/417.jpg" style="--c:#999999"><img src="photos/small/417.jpg" width="700" height="525" loading="lazy" alt="Painting no. 417"><span class="t n">No. 417</span></a></li>
-<li><a href="photos/416.jpg" style="--c:#999999"><img src="photos/small/416.jpg" width="700" height="525" loading="lazy" alt="Painting no. 416"><span class="t n">No. 416</span></a></li>
-<li><a href="photos/415.jpg" style="--c:#999999"><img src="photos/small/415.jpg" width="700" height="525" loading="lazy" alt="Painting no. 415"><span class="t n">No. 415</span></a></li>
-<li><a href="photos/414.jpg" style="--c:#999999"><img src="photos/small/414.jpg" width="700" height="525" loading="lazy" alt="Painting no. 414"><span class="t n">No. 414</span></a></li>
-<li><a href="photos/413.jpg" style="--c:#999999"><img src="photos/small/413.jpg" width="525" height="700" loading="lazy" alt="Painting no. 413"><span class="t n">No. 413</span></a></li>
-<li><a href="photos/412.jpg" style="--c:#999999"><img src="photos/small/412.jpg" width="700" height="525" loading="lazy" alt="Painting no. 412"><span class="t n">No. 412</span></a></li>
-<li><a href="photos/411.jpg" style="--c:#999999"><img src="photos/small/411.jpg" width="700" height="525" loading="lazy" alt="Painting no. 411"><span class="t n">No. 411</span></a></li>
-<li><a href="photos/410.jpg" style="--c:#999999"><img src="photos/small/410.jpg" width="700" height="525" loading="lazy" alt="Painting no. 410"><span class="t n">No. 410</span></a></li>
-<li><a href="photos/409.jpg" style="--c:#999999"><img src="photos/small/409.jpg" width="700" height="525" loading="lazy" alt="Painting no. 409"><span class="t n">No. 409</span></a></li>
-<li><a href="photos/408.jpg" style="--c:#999999"><img src="photos/small/408.jpg" width="700" height="525" loading="lazy" alt="Painting no. 408"><span class="t n">No. 408</span></a></li>
-<li><a href="photos/407.jpg" style="--c:#999999"><img src="photos/small/407.jpg" width="700" height="525" loading="lazy" alt="Painting no. 407"><span class="t n">No. 407</span></a></li>
-<li><a href="photos/406.jpg" style="--c:#999999"><img src="photos/small/406.jpg" width="525" height="700" loading="lazy" alt="Painting no. 406"><span class="t n">No. 406</span></a></li>
-<li><a href="photos/405.jpg" style="--c:#999999"><img src="photos/small/405.jpg" width="700" height="525" loading="lazy" alt="Painting no. 405"><span class="t n">No. 405</span></a></li>
-<li><a href="photos/404.jpg" style="--c:#999999"><img src="photos/small/404.jpg" width="700" height="525" loading="lazy" alt="Painting no. 404"><span class="t n">No. 404</span></a></li>
-<li><a href="photos/403.jpg" style="--c:#999999"><img src="photos/small/403.jpg" width="700" height="525" loading="lazy" alt="Painting no. 403"><span class="t n">No. 403</span></a></li>
-<li><a href="photos/402.jpg" style="--c:#999999"><img src="photos/small/402.jpg" width="525" height="700" loading="lazy" alt="Painting no. 402"><span class="t n">No. 402</span></a></li>
-<li><a href="photos/401.jpg" style="--c:#999999"><img src="photos/small/401.jpg" width="700" height="525" loading="lazy" alt="Painting no. 401"><span class="t n">No. 401</span></a></li>
-<li><a href="photos/400.jpg" style="--c:#999999"><img src="photos/small/400.jpg" width="700" height="525" loading="lazy" alt="Painting no. 400"><span class="t n">No. 400</span></a></li>
-<li><a href="photos/399.jpg" style="--c:#999999"><img src="photos/small/399.jpg" width="700" height="525" loading="lazy" alt="Painting no. 399"><span class="t n">No. 399</span></a></li>
-<li><a href="photos/398.jpg" style="--c:#999999"><img src="photos/small/398.jpg" width="525" height="700" loading="lazy" alt="Painting no. 398"><span class="t n">No. 398</span></a></li>
-<li><a href="photos/397.jpg" style="--c:#999999"><img src="photos/small/397.jpg" width="525" height="700" loading="lazy" alt="Painting no. 397"><span class="t n">No. 397</span></a></li>
-<li><a href="photos/396.jpg" style="--c:#999999"><img src="photos/small/396.jpg" width="700" height="525" loading="lazy" alt="Painting no. 396"><span class="t n">No. 396</span></a></li>
-<li><a href="photos/395.jpg" style="--c:#999999"><img src="photos/small/395.jpg" width="700" height="525" loading="lazy" alt="Painting no. 395"><span class="t n">No. 395</span></a></li>
-<li><a href="photos/394.jpg" style="--c:#999999"><img src="photos/small/394.jpg" width="525" height="700" loading="lazy" alt="Painting no. 394"><span class="t n">No. 394</span></a></li>
-<li><a href="photos/393.jpg" style="--c:#999999"><img src="photos/small/393.jpg" width="700" height="525" loading="lazy" alt="Painting no. 393"><span class="t n">No. 393</span></a></li>
-<li><a href="photos/392.jpg" style="--c:#999999"><img src="photos/small/392.jpg" width="525" height="700" loading="lazy" alt="Painting no. 392"><span class="t n">No. 392</span></a></li>
-<li><a href="photos/391.jpg" style="--c:#999999"><img src="photos/small/391.jpg" width="700" height="525" loading="lazy" alt="Painting no. 391"><span class="t n">No. 391</span></a></li>
-<li><a href="photos/390.jpg" style="--c:#999999"><img src="photos/small/390.jpg" width="525" height="700" loading="lazy" alt="Painting no. 390"><span class="t n">No. 390</span></a></li>
-<li><a href="photos/387.jpg" style="--c:#999999"><img src="photos/small/387.jpg" width="525" height="700" loading="lazy" alt="Painting no. 387"><span class="t n">No. 387</span></a></li>
-<li><a href="photos/386.jpg" style="--c:#999999"><img src="photos/small/386.jpg" width="700" height="525" loading="lazy" alt="Painting no. 386"><span class="t n">No. 386</span></a></li>
-<li><a href="photos/384.jpg" style="--c:#999999" data-more="photos/248.jpg"><img src="photos/small/384.jpg" width="700" height="525" loading="lazy" alt="Painting no. 384"><span class="t n">No. 384</span></a></li>
-<li><a href="photos/383.jpg" style="--c:#999999"><img src="photos/small/383.jpg" width="700" height="525" loading="lazy" alt="Painting no. 383"><span class="t n">No. 383</span></a></li>
-<li><a href="photos/382.jpg" style="--c:#999999" data-more="photos/232.jpg"><img src="photos/small/382.jpg" width="700" height="525" loading="lazy" alt="Painting no. 382"><span class="t n">No. 382</span></a></li>
-<li><a href="photos/381.jpg" style="--c:#999999" data-more="photos/266.jpg"><img src="photos/small/381.jpg" width="700" height="525" loading="lazy" alt="Painting no. 381"><span class="t n">No. 381</span></a></li>
-<li><a href="photos/380.jpg" style="--c:#999999" data-more="photos/256.jpg"><img src="photos/small/380.jpg" width="700" height="525" loading="lazy" alt="Painting no. 380"><span class="t n">No. 380</span></a></li>
-<li><a href="photos/379.jpg" style="--c:#999999" data-more="photos/235.jpg"><img src="photos/small/379.jpg" width="700" height="525" loading="lazy" alt="Painting no. 379"><span class="t n">No. 379</span></a></li>
-<li><a href="photos/378.jpg" style="--c:#999999" data-more="photos/234.jpg"><img src="photos/small/378.jpg" width="700" height="525" loading="lazy" alt="Painting no. 378"><span class="t n">No. 378</span></a></li>
-<li><a href="photos/377.jpg" style="--c:#999999" data-more="photos/233.jpg"><img src="photos/small/377.jpg" width="700" height="525" loading="lazy" alt="Painting no. 377"><span class="t n">No. 377</span></a></li>
-<li><a href="photos/376.jpg" style="--c:#999999" data-more="photos/231.jpg"><img src="photos/small/376.jpg" width="525" height="700" loading="lazy" alt="Painting no. 376"><span class="t n">No. 376</span></a></li>
-<li><a href="photos/375.jpg" style="--c:#999999"><img src="photos/small/375.jpg" width="525" height="700" loading="lazy" alt="Painting no. 375"><span class="t n">No. 375</span></a></li>
-<li><a href="photos/374.jpg" style="--c:#999999"><img src="photos/small/374.jpg" width="525" height="700" loading="lazy" alt="Painting no. 374"><span class="t n">No. 374</span></a></li>
-<li><a href="photos/373.jpg" style="--c:#999999" data-more="photos/239.jpg"><img src="photos/small/373.jpg" width="525" height="700" loading="lazy" alt="Painting no. 373"><span class="t n">No. 373</span></a></li>
-<li><a href="photos/372.jpg" style="--c:#999999"><img src="photos/small/372.jpg" width="525" height="700" loading="lazy" alt="Painting no. 372"><span class="t n">No. 372</span></a></li>
-<li><a href="photos/371.jpg" style="--c:#999999"><img src="photos/small/371.jpg" width="700" height="525" loading="lazy" alt="Painting no. 371"><span class="t n">No. 371</span></a></li>
-<li><a href="photos/370.jpg" style="--c:#999999" data-more="photos/260.jpg"><img src="photos/small/370.jpg" width="525" height="700" loading="lazy" alt="Painting no. 370"><span class="t n">No. 370</span></a></li>
-<li><a href="photos/369.jpg" style="--c:#999999"><img src="photos/small/369.jpg" width="525" height="700" loading="lazy" alt="Painting no. 369"><span class="t n">No. 369</span></a></li>
-<li><a href="photos/368.jpg" style="--c:#999999"><img src="photos/small/368.jpg" width="700" height="525" loading="lazy" alt="Painting no. 368"><span class="t n">No. 368</span></a></li>
-<li><a href="photos/367.jpg" style="--c:#999999"><img src="photos/small/367.jpg" width="525" height="700" loading="lazy" alt="Painting no. 367"><span class="t n">No. 367</span></a></li>
-<li><a href="photos/366.jpg" style="--c:#999999"><img src="photos/small/366.jpg" width="525" height="700" loading="lazy" alt="Painting no. 366"><span class="t n">No. 366</span></a></li>
-<li><a href="photos/364.jpg" style="--c:#999999"><img src="photos/small/364.jpg" width="525" height="700" loading="lazy" alt="Painting no. 364"><span class="t n">No. 364</span></a></li>
-<li><a href="photos/363.jpg" style="--c:#999999"><img src="photos/small/363.jpg" width="525" height="700" loading="lazy" alt="Painting no. 363"><span class="t n">No. 363</span></a></li>
-<li><a href="photos/362.jpg" style="--c:#999999"><img src="photos/small/362.jpg" width="525" height="700" loading="lazy" alt="Painting no. 362"><span class="t n">No. 362</span></a></li>
-<li><a href="photos/361.jpg" style="--c:#999999"><img src="photos/small/361.jpg" width="525" height="700" loading="lazy" alt="Painting no. 361"><span class="t n">No. 361</span></a></li>
-<li><a href="photos/359.jpg" style="--c:#999999"><img src="photos/small/359.jpg" width="525" height="700" loading="lazy" alt="Painting no. 359"><span class="t n">No. 359</span></a></li>
-<li><a href="photos/358.jpg" style="--c:#999999"><img src="photos/small/358.jpg" width="525" height="700" loading="lazy" alt="Painting no. 358"><span class="t n">No. 358</span></a></li>
-<li><a href="photos/357.jpg" style="--c:#999999"><img src="photos/small/357.jpg" width="525" height="700" loading="lazy" alt="Painting no. 357"><span class="t n">No. 357</span></a></li>
-<li><a href="photos/356.jpg" style="--c:#999999"><img src="photos/small/356.jpg" width="525" height="700" loading="lazy" alt="Painting no. 356"><span class="t n">No. 356</span></a></li>
-<li><a href="photos/355.jpg" style="--c:#999999"><img src="photos/small/355.jpg" width="525" height="700" loading="lazy" alt="Painting no. 355"><span class="t n">No. 355</span></a></li>
-<li><a href="photos/354.jpg" style="--c:#999999"><img src="photos/small/354.jpg" width="525" height="700" loading="lazy" alt="Painting no. 354"><span class="t n">No. 354</span></a></li>
-<li><a href="photos/352.jpg" style="--c:#999999" data-more="photos/279.jpg"><img src="photos/small/352.jpg" width="700" height="525" loading="lazy" alt="Painting no. 352"><span class="t n">No. 352</span></a></li>
-<li><a href="photos/351.jpg" style="--c:#999999"><img src="photos/small/351.jpg" width="525" height="700" loading="lazy" alt="Painting no. 351"><span class="t n">No. 351</span></a></li>
-<li><a href="photos/350.jpg" style="--c:#999999"><img src="photos/small/350.jpg" width="525" height="700" loading="lazy" alt="Painting no. 350"><span class="t n">No. 350</span></a></li>
-<li><a href="photos/348.jpg" style="--c:#999999"><img src="photos/small/348.jpg" width="700" height="525" loading="lazy" alt="Painting no. 348"><span class="t n">No. 348</span></a></li>
-<li><a href="photos/346.jpg" style="--c:#999999"><img src="photos/small/346.jpg" width="700" height="525" loading="lazy" alt="Painting no. 346"><span class="t n">No. 346</span></a></li>
-<li><a href="photos/345.jpg" style="--c:#999999"><img src="photos/small/345.jpg" width="700" height="525" loading="lazy" alt="Painting no. 345"><span class="t n">No. 345</span></a></li>
-<li><a href="photos/344.jpg" style="--c:#999999"><img src="photos/small/344.jpg" width="700" height="525" loading="lazy" alt="Painting no. 344"><span class="t n">No. 344</span></a></li>
-<li><a href="photos/343.jpg" style="--c:#999999"><img src="photos/small/343.jpg" width="700" height="525" loading="lazy" alt="Painting no. 343"><span class="t n">No. 343</span></a></li>
-<li><a href="photos/342.jpg" style="--c:#999999"><img src="photos/small/342.jpg" width="700" height="525" loading="lazy" alt="Painting no. 342"><span class="t n">No. 342</span></a></li>
-<li><a href="photos/340.jpg" style="--c:#999999"><img src="photos/small/340.jpg" width="700" height="525" loading="lazy" alt="Painting no. 340"><span class="t n">No. 340</span></a></li>
-<li><a href="photos/339.jpg" style="--c:#999999"><img src="photos/small/339.jpg" width="700" height="525" loading="lazy" alt="Painting no. 339"><span class="t n">No. 339</span></a></li>
-<li><a href="photos/338.jpg" style="--c:#999999"><img src="photos/small/338.jpg" width="700" height="525" loading="lazy" alt="Painting no. 338"><span class="t n">No. 338</span></a></li>
-<li><a href="photos/337.jpg" style="--c:#999999"><img src="photos/small/337.jpg" width="700" height="525" loading="lazy" alt="Painting no. 337"><span class="t n">No. 337</span></a></li>
-<li><a href="photos/336.jpg" style="--c:#999999"><img src="photos/small/336.jpg" width="700" height="525" loading="lazy" alt="Painting no. 336"><span class="t n">No. 336</span></a></li>
-<li><a href="photos/335.jpg" style="--c:#999999"><img src="photos/small/335.jpg" width="700" height="525" loading="lazy" alt="Painting no. 335"><span class="t n">No. 335</span></a></li>
-<li><a href="photos/334.jpg" style="--c:#999999"><img src="photos/small/334.jpg" width="700" height="525" loading="lazy" alt="Painting no. 334"><span class="t n">No. 334</span></a></li>
-<li><a href="photos/333.jpg" style="--c:#999999"><img src="photos/small/333.jpg" width="700" height="525" loading="lazy" alt="Painting no. 333"><span class="t n">No. 333</span></a></li>
-<li><a href="photos/332.jpg" style="--c:#999999"><img src="photos/small/332.jpg" width="700" height="525" loading="lazy" alt="Painting no. 332"><span class="t n">No. 332</span></a></li>
-<li><a href="photos/331.jpg" style="--c:#999999" data-more="photos/226.jpg"><img src="photos/small/331.jpg" width="525" height="700" loading="lazy" alt="Painting no. 331"><span class="t n">No. 331</span></a></li>
-<li><a href="photos/330.jpg" style="--c:#999999"><img src="photos/small/330.jpg" width="700" height="525" loading="lazy" alt="Painting no. 330"><span class="t n">No. 330</span></a></li>
-<li><a href="photos/329.jpg" style="--c:#999999" data-more="photos/237.jpg"><img src="photos/small/329.jpg" width="700" height="525" loading="lazy" alt="Painting no. 329"><span class="t n">No. 329</span></a></li>
-<li><a href="photos/328.jpg" style="--c:#999999" data-more="photos/224.jpg"><img src="photos/small/328.jpg" width="700" height="525" loading="lazy" alt="Painting no. 328"><span class="t n">No. 328</span></a></li>
-<li><a href="photos/327.jpg" style="--c:#999999"><img src="photos/small/327.jpg" width="525" height="700" loading="lazy" alt="Painting no. 327"><span class="t n">No. 327</span></a></li>
-<li><a href="photos/326.jpg" style="--c:#999999"><img src="photos/small/326.jpg" width="700" height="525" loading="lazy" alt="Painting no. 326"><span class="t n">No. 326</span></a></li>
-<li><a href="photos/325.jpg" style="--c:#999999"><img src="photos/small/325.jpg" width="700" height="525" loading="lazy" alt="Painting no. 325"><span class="t n">No. 325</span></a></li>
-<li><a href="photos/324.jpg" style="--c:#999999"><img src="photos/small/324.jpg" width="700" height="525" loading="lazy" alt="Painting no. 324"><span class="t n">No. 324</span></a></li>
-<li><a href="photos/323.jpg" style="--c:#999999"><img src="photos/small/323.jpg" width="700" height="525" loading="lazy" alt="Painting no. 323"><span class="t n">No. 323</span></a></li>
-<li><a href="photos/321.jpg" style="--c:#999999"><img src="photos/small/321.jpg" width="525" height="700" loading="lazy" alt="Painting no. 321"><span class="t n">No. 321</span></a></li>
-<li><a href="photos/320.jpg" style="--c:#999999"><img src="photos/small/320.jpg" width="525" height="700" loading="lazy" alt="Painting no. 320"><span class="t n">No. 320</span></a></li>
-<li><a href="photos/318.jpg" style="--c:#999999"><img src="photos/small/318.jpg" width="525" height="700" loading="lazy" alt="Painting no. 318"><span class="t n">No. 318</span></a></li>
-<li><a href="photos/317.jpg" style="--c:#999999"><img src="photos/small/317.jpg" width="525" height="700" loading="lazy" alt="Painting no. 317"><span class="t n">No. 317</span></a></li>
-<li><a href="photos/316.jpg" style="--c:#999999"><img src="photos/small/316.jpg" width="700" height="525" loading="lazy" alt="Painting no. 316"><span class="t n">No. 316</span></a></li>
-<li><a href="photos/315.jpg" style="--c:#999999"><img src="photos/small/315.jpg" width="525" height="700" loading="lazy" alt="Painting no. 315"><span class="t n">No. 315</span></a></li>
-<li><a href="photos/313.jpg" style="--c:#999999"><img src="photos/small/313.jpg" width="700" height="525" loading="lazy" alt="Painting no. 313"><span class="t n">No. 313</span></a></li>
-<li><a href="photos/312.jpg" style="--c:#999999"><img src="photos/small/312.jpg" width="700" height="525" loading="lazy" alt="Painting no. 312"><span class="t n">No. 312</span></a></li>
-<li><a href="photos/311.jpg" style="--c:#999999"><img src="photos/small/311.jpg" width="700" height="525" loading="lazy" alt="Painting no. 311"><span class="t n">No. 311</span></a></li>
-<li><a href="photos/310.jpg" style="--c:#999999"><img src="photos/small/310.jpg" width="700" height="525" loading="lazy" alt="Painting no. 310"><span class="t n">No. 310</span></a></li>
-<li><a href="photos/309.jpg" style="--c:#999999"><img src="photos/small/309.jpg" width="700" height="525" loading="lazy" alt="Painting no. 309"><span class="t n">No. 309</span></a></li>
-<li><a href="photos/308.jpg" style="--c:#999999"><img src="photos/small/308.jpg" width="700" height="525" loading="lazy" alt="Painting no. 308"><span class="t n">No. 308</span></a></li>
-<li><a href="photos/307.jpg" style="--c:#999999"><img src="photos/small/307.jpg" width="700" height="525" loading="lazy" alt="Painting no. 307"><span class="t n">No. 307</span></a></li>
-<li><a href="photos/306.jpg" style="--c:#999999"><img src="photos/small/306.jpg" width="700" height="525" loading="lazy" alt="Painting no. 306"><span class="t n">No. 306</span></a></li>
-<li><a href="photos/304.jpg" style="--c:#999999" data-more="photos/267.jpg"><img src="photos/small/304.jpg" width="700" height="525" loading="lazy" alt="Painting no. 304"><span class="t n">No. 304</span></a></li>
-<li><a href="photos/303.jpg" style="--c:#999999"><img src="photos/small/303.jpg" width="700" height="525" loading="lazy" alt="Painting no. 303"><span class="t n">No. 303</span></a></li>
-<li><a href="photos/302.jpg" style="--c:#999999"><img src="photos/small/302.jpg" width="700" height="525" loading="lazy" alt="Painting no. 302"><span class="t n">No. 302</span></a></li>
-<li><a href="photos/301.jpg" style="--c:#999999"><img src="photos/small/301.jpg" width="700" height="525" loading="lazy" alt="Painting no. 301"><span class="t n">No. 301</span></a></li>
-<li><a href="photos/300.jpg" style="--c:#999999"><img src="photos/small/300.jpg" width="700" height="525" loading="lazy" alt="Painting no. 300"><span class="t n">No. 300</span></a></li>
-<li><a href="photos/299.jpg" style="--c:#999999"><img src="photos/small/299.jpg" width="700" height="525" loading="lazy" alt="Painting no. 299"><span class="t n">No. 299</span></a></li>
-<li><a href="photos/298.jpg" style="--c:#999999"><img src="photos/small/298.jpg" width="525" height="700" loading="lazy" alt="Painting no. 298"><span class="t n">No. 298</span></a></li>
-<li><a href="photos/296.jpg" style="--c:#999999"><img src="photos/small/296.jpg" width="700" height="525" loading="lazy" alt="Painting no. 296"><span class="t n">No. 296</span></a></li>
-<li><a href="photos/295.jpg" style="--c:#999999"><img src="photos/small/295.jpg" width="700" height="525" loading="lazy" alt="Painting no. 295"><span class="t n">No. 295</span></a></li>
-<li><a href="photos/294.jpg" style="--c:#999999"><img src="photos/small/294.jpg" width="700" height="525" loading="lazy" alt="Painting no. 294"><span class="t n">No. 294</span></a></li>
-<li><a href="photos/293.jpg" style="--c:#999999"><img src="photos/small/293.jpg" width="525" height="700" loading="lazy" alt="Painting no. 293"><span class="t n">No. 293</span></a></li>
-<li><a href="photos/292.jpg" style="--c:#999999"><img src="photos/small/292.jpg" width="700" height="525" loading="lazy" alt="Painting no. 292"><span class="t n">No. 292</span></a></li>
-<li><a href="photos/289.jpg" style="--c:#999999"><img src="photos/small/289.jpg" width="700" height="525" loading="lazy" alt="Painting no. 289"><span class="t n">No. 289</span></a></li>
-<li><a href="photos/288.jpg" style="--c:#999999"><img src="photos/small/288.jpg" width="700" height="525" loading="lazy" alt="Painting no. 288"><span class="t n">No. 288</span></a></li>
-<li><a href="photos/287.jpg" style="--c:#999999"><img src="photos/small/287.jpg" width="700" height="525" loading="lazy" alt="Painting no. 287"><span class="t n">No. 287</span></a></li>
-<li><a href="photos/286.jpg" style="--c:#999999"><img src="photos/small/286.jpg" width="700" height="525" loading="lazy" alt="Painting no. 286"><span class="t n">No. 286</span></a></li>
-<li><a href="photos/285.jpg" style="--c:#999999" data-more="photos/272.jpg"><img src="photos/small/285.jpg" width="700" height="525" loading="lazy" alt="Painting no. 285"><span class="t n">No. 285</span></a></li>
-<li><a href="photos/284.jpg" style="--c:#999999"><img src="photos/small/284.jpg" width="700" height="525" loading="lazy" alt="Painting no. 284"><span class="t n">No. 284</span></a></li>
-<li><a href="photos/283.jpg" style="--c:#999999"><img src="photos/small/283.jpg" width="700" height="525" loading="lazy" alt="Painting no. 283"><span class="t n">No. 283</span></a></li>
-<li><a href="photos/282.jpg" style="--c:#999999"><img src="photos/small/282.jpg" width="700" height="525" loading="lazy" alt="Painting no. 282"><span class="t n">No. 282</span></a></li>
-<li><a href="photos/281.jpg" style="--c:#999999"><img src="photos/small/281.jpg" width="700" height="525" loading="lazy" alt="Painting no. 281"><span class="t n">No. 281</span></a></li>
-<li><a href="photos/280.jpg" style="--c:#999999" data-more="photos/255.jpg"><img src="photos/small/280.jpg" width="700" height="525" loading="lazy" alt="Painting no. 280"><span class="t n">No. 280</span></a></li>
-<li><a href="photos/278.jpg" style="--c:#999999"><img src="photos/small/278.jpg" width="700" height="525" loading="lazy" alt="Painting no. 278"><span class="t n">No. 278</span></a></li>
-<li><a href="photos/277.jpg" style="--c:#999999" data-more="photos/257.jpg"><img src="photos/small/277.jpg" width="700" height="525" loading="lazy" alt="Painting no. 277"><span class="t n">No. 277</span></a></li>
-<li><a href="photos/276.jpg" style="--c:#999999"><img src="photos/small/276.jpg" width="700" height="525" loading="lazy" alt="Painting no. 276"><span class="t n">No. 276</span></a></li>
-<li><a href="photos/275.jpg" style="--c:#999999"><img src="photos/small/275.jpg" width="700" height="525" loading="lazy" alt="Painting no. 275"><span class="t n">No. 275</span></a></li>
-<li><a href="photos/274.jpg" style="--c:#999999"><img src="photos/small/274.jpg" width="700" height="525" loading="lazy" alt="Painting no. 274"><span class="t n">No. 274</span></a></li>
-<li><a href="photos/273.jpg" style="--c:#999999"><img src="photos/small/273.jpg" width="700" height="525" loading="lazy" alt="Painting no. 273"><span class="t n">No. 273</span></a></li>
-<li><a href="photos/269.jpg" style="--c:#999999"><img src="photos/small/269.jpg" width="700" height="525" loading="lazy" alt="Painting no. 269"><span class="t n">No. 269</span></a></li>
-<li><a href="photos/265.jpg" style="--c:#999999"><img src="photos/small/265.jpg" width="700" height="525" loading="lazy" alt="Painting no. 265"><span class="t n">No. 265</span></a></li>
-<li><a href="photos/262.jpg" style="--c:#999999"><img src="photos/small/262.jpg" width="700" height="525" loading="lazy" alt="Painting no. 262"><span class="t n">No. 262</span></a></li>
-<li><a href="photos/261.jpg" style="--c:#999999"><img src="photos/small/261.jpg" width="700" height="525" loading="lazy" alt="Painting no. 261"><span class="t n">No. 261</span></a></li>
-<li><a href="photos/259.jpg" style="--c:#999999"><img src="photos/small/259.jpg" width="525" height="700" loading="lazy" alt="Painting no. 259"><span class="t n">No. 259</span></a></li>
-<li><a href="photos/258.jpg" style="--c:#999999"><img src="photos/small/258.jpg" width="700" height="525" loading="lazy" alt="Painting no. 258"><span class="t n">No. 258</span></a></li>
-<li><a href="photos/254.jpg" style="--c:#999999"><img src="photos/small/254.jpg" width="700" height="525" loading="lazy" alt="Painting no. 254"><span class="t n">No. 254</span></a></li>
-<li><a href="photos/253.jpg" style="--c:#999999"><img src="photos/small/253.jpg" width="700" height="496" loading="lazy" alt="Painting no. 253"><span class="t n">No. 253</span></a></li>
-<li><a href="photos/252.jpg" style="--c:#999999"><img src="photos/small/252.jpg" width="700" height="480" loading="lazy" alt="Painting no. 252"><span class="t n">No. 252</span></a></li>
-<li><a href="photos/250.jpg" style="--c:#999999"><img src="photos/small/250.jpg" width="541" height="700" loading="lazy" alt="Painting no. 250"><span class="t n">No. 250</span></a></li>
-<li><a href="photos/249.jpg" style="--c:#999999"><img src="photos/small/249.jpg" width="700" height="515" loading="lazy" alt="Painting no. 249"><span class="t n">No. 249</span></a></li>
-<li><a href="photos/247.jpg" style="--c:#999999"><img src="photos/small/247.jpg" width="455" height="700" loading="lazy" alt="Painting no. 247"><span class="t n">No. 247</span></a></li>
-<li><a href="photos/246.jpg" style="--c:#999999"><img src="photos/small/246.jpg" width="700" height="394" loading="lazy" alt="Painting no. 246"><span class="t n">No. 246</span></a></li>
-<li><a href="photos/244.jpg" style="--c:#999999"><img src="photos/small/244.jpg" width="700" height="394" loading="lazy" alt="Painting no. 244"><span class="t n">No. 244</span></a></li>
-<li><a href="photos/242.jpg" style="--c:#999999"><img src="photos/small/242.jpg" width="527" height="700" loading="lazy" alt="Painting no. 242"><span class="t n">No. 242</span></a></li>
-<li><a href="photos/241.jpg" style="--c:#999999"><img src="photos/small/241.jpg" width="559" height="700" loading="lazy" alt="Painting no. 241"><span class="t n">No. 241</span></a></li>
-<li><a href="photos/240.jpg" style="--c:#999999"><img src="photos/small/240.jpg" width="585" height="700" loading="lazy" alt="Painting no. 240"><span class="t n">No. 240</span></a></li>
-<li><a href="photos/238.jpg" style="--c:#999999"><img src="photos/small/238.jpg" width="700" height="448" loading="lazy" alt="Painting no. 238"><span class="t n">No. 238</span></a></li>
-<li><a href="photos/236.jpg" style="--c:#999999"><img src="photos/small/236.jpg" width="700" height="394" loading="lazy" alt="Painting no. 236"><span class="t n">No. 236</span></a></li>
-<li><a href="photos/229.jpg" style="--c:#999999"><img src="photos/small/229.jpg" width="539" height="700" loading="lazy" alt="Painting no. 229"><span class="t n">No. 229</span></a></li>
-<li><a href="photos/228.jpg" style="--c:#999999"><img src="photos/small/228.jpg" width="587" height="700" loading="lazy" alt="Painting no. 228"><span class="t n">No. 228</span></a></li>
-<li><a href="photos/227.jpg" style="--c:#999999"><img src="photos/small/227.jpg" width="700" height="474" loading="lazy" alt="Painting no. 227"><span class="t n">No. 227</span></a></li>
-<li><a href="photos/225.jpg" style="--c:#999999"><img src="photos/small/225.jpg" width="462" height="700" loading="lazy" alt="Painting no. 225"><span class="t n">No. 225</span></a></li>
-<li><a href="photos/223.jpg" style="--c:#999999"><img src="photos/small/223.jpg" width="607" height="700" loading="lazy" alt="Painting no. 223"><span class="t n">No. 223</span></a></li>
-<li><a href="photos/222.jpg" style="--c:#999999"><img src="photos/small/222.jpg" width="700" height="469" loading="lazy" alt="Painting no. 222"><span class="t n">No. 222</span></a></li>
-<li><a href="photos/221.jpg" style="--c:#999999"><img src="photos/small/221.jpg" width="700" height="553" loading="lazy" alt="Painting no. 221"><span class="t n">No. 221</span></a></li>
-<li><a href="photos/220.jpg" style="--c:#999999"><img src="photos/small/220.jpg" width="631" height="700" loading="lazy" alt="Painting no. 220"><span class="t n">No. 220</span></a></li>
-<li><a href="photos/219.jpg" style="--c:#999999"><img src="photos/small/219.jpg" width="594" height="700" loading="lazy" alt="Painting no. 219"><span class="t n">No. 219</span></a></li>
-<li><a href="photos/218.jpg" style="--c:#999999"><img src="photos/small/218.jpg" width="486" height="700" loading="lazy" alt="Painting no. 218"><span class="t n">No. 218</span></a></li>
-<li><a href="photos/217.jpg" style="--c:#999999"><img src="photos/small/217.jpg" width="700" height="388" loading="lazy" alt="Painting no. 217"><span class="t n">No. 217</span></a></li>
-<li><a href="photos/216.jpg" style="--c:#999999"><img src="photos/small/216.jpg" width="480" height="700" loading="lazy" alt="Painting no. 216"><span class="t n">No. 216</span></a></li>
-<li><a href="photos/215.jpg" style="--c:#999999"><img src="photos/small/215.jpg" width="493" height="700" loading="lazy" alt="Painting no. 215"><span class="t n">No. 215</span></a></li>
-<li><a href="photos/214.jpg" style="--c:#999999"><img src="photos/small/214.jpg" width="394" height="700" loading="lazy" alt="Painting no. 214"><span class="t n">No. 214</span></a></li>
-<li><a href="photos/212.jpg" style="--c:#999999"><img src="photos/small/212.jpg" width="394" height="700" loading="lazy" alt="Painting no. 212"><span class="t n">No. 212</span></a></li>
-<li><a href="photos/211.jpg" style="--c:#999999"><img src="photos/small/211.jpg" width="394" height="700" loading="lazy" alt="Painting no. 211"><span class="t n">No. 211</span></a></li>
-<li><a href="photos/210.jpg" style="--c:#999999"><img src="photos/small/210.jpg" width="394" height="700" loading="lazy" alt="Painting no. 210"><span class="t n">No. 210</span></a></li>
-<li><a href="photos/209.jpg" style="--c:#999999"><img src="photos/small/209.jpg" width="394" height="700" loading="lazy" alt="Painting no. 209"><span class="t n">No. 209</span></a></li>
-<li><a href="photos/206.jpg" style="--c:#999999"><img src="photos/small/206.jpg" width="394" height="700" loading="lazy" alt="Painting no. 206"><span class="t n">No. 206</span></a></li>
-<li><a href="photos/205.jpg" style="--c:#999999"><img src="photos/small/205.jpg" width="394" height="700" loading="lazy" alt="Painting no. 205"><span class="t n">No. 205</span></a></li>
-<li><a href="photos/204.jpg" style="--c:#999999"><img src="photos/small/204.jpg" width="394" height="700" loading="lazy" alt="Painting no. 204"><span class="t n">No. 204</span></a></li>
-<li><a href="photos/203.jpg" style="--c:#999999"><img src="photos/small/203.jpg" width="394" height="700" loading="lazy" alt="Painting no. 203"><span class="t n">No. 203</span></a></li>
-<li><a href="photos/202.jpg" style="--c:#999999"><img src="photos/small/202.jpg" width="394" height="700" loading="lazy" alt="Painting no. 202"><span class="t n">No. 202</span></a></li>
-<li><a href="photos/201.jpg" style="--c:#999999"><img src="photos/small/201.jpg" width="394" height="700" loading="lazy" alt="Painting no. 201"><span class="t n">No. 201</span></a></li>
-<li><a href="paintings/198.jpg" style="--c:#999999"><img src="paintings/198.jpg" width="600" height="800" loading="lazy" alt="Painting no. 198"><span class="t n">No. 198</span></a></li>
-<li><a href="paintings/upright/197.jpg" style="--c:#999999"><img src="paintings/upright/197.jpg" width="800" height="600" loading="lazy" alt="Painting no. 197"><span class="t n">No. 197</span></a></li>
-<li><a href="paintings/upright/196.jpg" style="--c:#999999"><img src="paintings/upright/196.jpg" width="800" height="600" loading="lazy" alt="Painting no. 196"><span class="t n">No. 196</span></a></li>
-<li><a href="paintings/190.jpg" style="--c:#999999"><img src="paintings/190.jpg" width="600" height="800" loading="lazy" alt="Painting no. 190"><span class="t n">No. 190</span></a></li>
-<li><a href="paintings/upright/189.jpg" style="--c:#999999"><img src="paintings/upright/189.jpg" width="800" height="600" loading="lazy" alt="Painting no. 189"><span class="t n">No. 189</span></a></li>
-<li><a href="paintings/upright/187.jpg" style="--c:#999999" data-more="photos/388.jpg"><img src="paintings/upright/187.jpg" width="800" height="600" loading="lazy" alt="Painting no. 187"><span class="t n">No. 187</span></a></li>
-<li><a href="paintings/upright/186.jpg" style="--c:#999999"><img src="paintings/upright/186.jpg" width="800" height="600" loading="lazy" alt="Painting no. 186"><span class="t n">No. 186</span></a></li>
-<li><a href="paintings/upright/183.jpg" style="--c:#999999"><img src="paintings/upright/183.jpg" width="800" height="600" loading="lazy" alt="Painting no. 183"><span class="t n">No. 183</span></a></li>
-<li><a href="paintings/181.jpg" style="--c:#999999" data-more="photos/208.jpg"><img src="paintings/181.jpg" width="600" height="800" loading="lazy" alt="Painting no. 181"><span class="t n">No. 181</span></a></li>
-<li><a href="paintings/180.jpg" style="--c:#999999"><img src="paintings/180.jpg" width="600" height="800" loading="lazy" alt="Painting no. 180"><span class="t n">No. 180</span></a></li>
-<li><a href="paintings/179.jpg" style="--c:#999999"><img src="paintings/179.jpg" width="600" height="800" loading="lazy" alt="Painting no. 179"><span class="t n">No. 179</span></a></li>
-<li><a href="paintings/164.jpg" style="--c:#999999"><img src="paintings/164.jpg" width="480" height="640" loading="lazy" alt="Painting no. 164"><span class="t n">No. 164</span></a></li>
-<li><a href="paintings/163.jpg" style="--c:#999999"><img src="paintings/163.jpg" width="480" height="640" loading="lazy" alt="Painting no. 163"><span class="t n">No. 163</span></a></li>
-<li><a href="paintings/162.jpg" style="--c:#999999"><img src="paintings/162.jpg" width="640" height="480" loading="lazy" alt="Painting no. 162"><span class="t n">No. 162</span></a></li>
-<li><a href="paintings/161.jpg" style="--c:#999999"><img src="paintings/161.jpg" width="640" height="480" loading="lazy" alt="Painting no. 161"><span class="t n">No. 161</span></a></li>
-<li><a href="paintings/160.jpg" style="--c:#999999"><img src="paintings/160.jpg" width="640" height="480" loading="lazy" alt="Painting no. 160"><span class="t n">No. 160</span></a></li>
-<li><a href="paintings/159.jpg" style="--c:#999999"><img src="paintings/159.jpg" width="640" height="480" loading="lazy" alt="Painting no. 159"><span class="t n">No. 159</span></a></li>
-<li><a href="paintings/158.jpg" style="--c:#999999"><img src="paintings/158.jpg" width="480" height="640" loading="lazy" alt="Painting no. 158"><span class="t n">No. 158</span></a></li>
-<li><a href="paintings/157.jpg" style="--c:#999999"><img src="paintings/157.jpg" width="480" height="640" loading="lazy" alt="Painting no. 157"><span class="t n">No. 157</span></a></li>
-<li><a href="paintings/156.jpg" style="--c:#999999"><img src="paintings/156.jpg" width="480" height="640" loading="lazy" alt="Painting no. 156"><span class="t n">No. 156</span></a></li>
-<li><a href="paintings/62.jpg" style="--c:#999999"><img src="paintings/62.jpg" width="525" height="700" loading="lazy" alt="Painting no. 62"><span class="t n">No. 62</span></a></li>
-<li><a href="paintings/61.jpg" style="--c:#999999"><img src="paintings/61.jpg" width="525" height="700" loading="lazy" alt="Painting no. 61"><span class="t n">No. 61</span></a></li>
-<li><a href="paintings/60.jpg" style="--c:#999999"><img src="paintings/60.jpg" width="525" height="700" loading="lazy" alt="Painting no. 60"><span class="t n">No. 60</span></a></li>
-<li><a href="paintings/57.jpg" style="--c:#999999"><img src="paintings/57.jpg" width="700" height="525" loading="lazy" alt="Painting no. 57"><span class="t n">No. 57</span></a></li>
-<li><a href="paintings/55.jpg" style="--c:#999999"><img src="paintings/55.jpg" width="700" height="525" loading="lazy" alt="Painting no. 55"><span class="t n">No. 55</span></a></li>
-<li><a href="paintings/54.jpg" style="--c:#999999"><img src="paintings/54.jpg" width="700" height="525" loading="lazy" alt="Painting no. 54"><span class="t n">No. 54</span></a></li>
-<li><a href="paintings/53.jpg" style="--c:#999999"><img src="paintings/53.jpg" width="700" height="525" loading="lazy" alt="Painting no. 53"><span class="t n">No. 53</span></a></li>
-<li><a href="paintings/51.jpg" style="--c:#999999"><img src="paintings/51.jpg" width="525" height="700" loading="lazy" alt="Painting no. 51"><span class="t n">No. 51</span></a></li>
-<li><a href="paintings/50.jpg" style="--c:#999999"><img src="paintings/50.jpg" width="700" height="525" loading="lazy" alt="Painting no. 50"><span class="t n">No. 50</span></a></li>
-<li><a href="paintings/49.jpg" style="--c:#999999"><img src="paintings/49.jpg" width="700" height="525" loading="lazy" alt="Painting no. 49"><span class="t n">No. 49</span></a></li>
-<li><a href="paintings/48.jpg" style="--c:#999999"><img src="paintings/48.jpg" width="700" height="525" loading="lazy" alt="Painting no. 48"><span class="t n">No. 48</span></a></li>
-<li><a href="paintings/47.jpg" style="--c:#999999" data-more="photos/389.jpg"><img src="paintings/47.jpg" width="700" height="525" loading="lazy" alt="Painting no. 47"><span class="t n">No. 47</span></a></li>
-<li><a href="paintings/46.jpg" style="--c:#999999" data-more="photos/341.jpg"><img src="paintings/46.jpg" width="700" height="525" loading="lazy" alt="Painting no. 46"><span class="t n">No. 46</span></a></li>
-<li><a href="paintings/45.jpg" style="--c:#999999"><img src="paintings/45.jpg" width="700" height="525" loading="lazy" alt="Painting no. 45"><span class="t n">No. 45</span></a></li>
-<li><a href="paintings/44.jpg" style="--c:#999999"><img src="paintings/44.jpg" width="700" height="525" loading="lazy" alt="Painting no. 44"><span class="t n">No. 44</span></a></li>
+<li><a href="gallery/155.jpg" style="--c:#999999"><img src="gallery/small/155.jpg" width="618" height="800" loading="lazy" alt="grey &amp; brown portait"><span class="t">grey &amp; brown portait</span></a></li>
+<li><a href="gallery/154.jpg" style="--c:#997579" data-more="gallery/173.jpg"><img src="gallery/small/154.jpg" width="621" height="800" loading="lazy" alt="nude side"><span class="t">nude side</span></a></li>
+<li><a href="gallery/360.jpg" style="--c:#676B52" data-more="gallery/153.jpg"><img src="gallery/small/360.jpg" width="598" height="800" loading="lazy" alt="Blue shirt"><span class="t">Blue shirt</span></a></li>
+<li><a href="gallery/461.jpg" style="--c:#B2BECE" data-more="gallery/152.jpg"><img src="gallery/small/461.jpg" width="800" height="639" loading="lazy" alt="flowers 3"><span class="t">flowers 3</span></a></li>
+<li><a href="gallery/270.jpg" style="--c:#CCD7DB" data-more="gallery/151.jpg"><img src="gallery/small/270.jpg" width="659" height="800" loading="lazy" alt="Mai"><span class="t">Mai</span></a></li>
+<li><a href="gallery/150.jpg" style="--c:#B0AE95"><img src="gallery/small/150.jpg" width="800" height="579" loading="lazy" alt="Aquarels 1"><span class="t">Aquarels 1</span></a></li>
+<li><a href="gallery/149.jpg" style="--c:#A5A893"><img src="gallery/small/149.jpg" width="800" height="618" loading="lazy" alt="Aquarels 2"><span class="t">Aquarels 2</span></a></li>
+<li><a href="gallery/148.jpg" style="--c:#A9B1BC"><img src="gallery/small/148.jpg" width="800" height="611" loading="lazy" alt="Aquarels 3"><span class="t">Aquarels 3</span></a></li>
+<li><a href="gallery/385.jpg" style="--c:#B2BFDF" data-more="gallery/147.jpg"><img src="gallery/small/385.jpg" width="800" height="663" loading="lazy" alt="Aquarels 4"><span class="t">Aquarels 4</span></a></li>
+<li><a href="gallery/146.jpg" style="--c:#82736C"><img src="gallery/small/146.jpg" width="607" height="800" loading="lazy" alt="Aquarel portrait"><span class="t">Aquarel portrait</span></a></li>
+<li><a href="gallery/145.jpg" style="--c:#97A2B6"><img src="gallery/small/145.jpg" width="800" height="618" loading="lazy" alt="De Brack"><span class="t">De Brack</span></a></li>
+<li><a href="gallery/264.jpg" style="--c:#8FB3CB" data-more="gallery/144.jpg"><img src="gallery/small/264.jpg" width="800" height="659" loading="lazy" alt="Leven in het polder"><span class="t">Leven in het polder</span></a></li>
+<li><a href="gallery/143.jpg" style="--c:#808AA3"><img src="gallery/small/143.jpg" width="800" height="429" loading="lazy" alt="citroenen"><span class="t">citroenen</span></a></li>
+<li><a href="gallery/142.jpg" style="--c:#A7A6A2"><img src="gallery/small/142.jpg" width="648" height="800" loading="lazy" alt="portrait x"><span class="t">portrait x</span></a></li>
+<li><a href="gallery/353.jpg" style="--c:#95A6C0" data-more="gallery/141.jpg"><img src="gallery/small/353.jpg" width="800" height="668" loading="lazy" alt="Barcos moliceiros"><span class="t">Barcos moliceiros</span></a></li>
+<li><a href="gallery/140.jpg" style="--c:#B0C4DD"><img src="gallery/small/140.jpg" width="800" height="619" loading="lazy" alt="Herfst in Holland"><span class="t">Herfst in Holland</span></a></li>
+<li><a href="gallery/263.jpg" style="--c:#B1B9CC" data-more="gallery/139.jpg"><img src="gallery/small/263.jpg" width="800" height="668" loading="lazy" alt="Torreira"><span class="t">Torreira</span></a></li>
+<li><a href="gallery/138.jpg" style="--c:#A3C27F"><img src="gallery/small/138.jpg" width="800" height="608" loading="lazy" alt="Bloemen, oil"><span class="t">Bloemen, oil</span></a></li>
+<li><a href="gallery/137.jpg" style="--c:#898B42"><img src="gallery/small/137.jpg" width="800" height="618" loading="lazy" alt="Wachtend"><span class="t">Wachtend</span></a></li>
+<li><a href="gallery/136.jpg" style="--c:#96A1B7"><img src="gallery/small/136.jpg" width="800" height="618" loading="lazy" alt="Ria de Aveiro"><span class="t">Ria de Aveiro</span></a></li>
+<li><a href="gallery/314.jpg" style="--c:#AFBEE5" data-more="gallery/134.jpg"><img src="gallery/small/314.jpg" width="800" height="661" loading="lazy" alt="Salreu"><span class="t">Salreu</span></a></li>
+<li><a href="gallery/291.jpg" style="--c:#B7BC79" data-more="gallery/133.jpg"><img src="gallery/small/291.jpg" width="800" height="661" loading="lazy" alt="bloemen+, olie"><span class="t">bloemen+, olie</span></a></li>
+<li><a href="gallery/132.jpg" style="--c:#B7B1B5" data-more="gallery/230.jpg"><img src="gallery/small/132.jpg" width="800" height="610" loading="lazy" alt="Boerderij OudKerk"><span class="t">Boerderij OudKerk</span></a></li>
+<li><a href="gallery/131.jpg" style="--c:#ACA6AA"><img src="gallery/small/131.jpg" width="588" height="800" loading="lazy" alt="Castegneboom aan de Poel"><span class="t">Castegneboom aan de Poel</span></a></li>
+<li><a href="gallery/130.jpg" style="--c:#C0B5B3"><img src="gallery/small/130.jpg" width="800" height="590" loading="lazy" alt="Lente in de Lijk..Holland ,olie"><span class="t">Lente in de Lijk..Holland ,olie</span></a></li>
+<li><a href="gallery/129.jpg" style="--c:#C3C1C2"><img src="gallery/small/129.jpg" width="800" height="645" loading="lazy" alt="Aveiro Portugal"><span class="t">Aveiro Portugal</span></a></li>
+<li><a href="gallery/319.jpg" style="--c:#729A91" data-more="gallery/128.jpg"><img src="gallery/small/319.jpg" width="800" height="670" loading="lazy" alt="fish olie"><span class="t">fish olie</span></a></li>
+<li><a href="gallery/127.jpg" style="--c:#5D5D65"><img src="gallery/small/127.jpg" width="595" height="800" loading="lazy" alt="Un caballero espanol"><span class="t">Un caballero espanol</span></a></li>
+<li><a href="gallery/126.jpg" style="--c:#B7E0F2"><img src="gallery/small/126.jpg" width="618" height="800" loading="lazy" alt="Nude, olie"><span class="t">Nude, olie</span></a></li>
+<li><a href="gallery/349.jpg" style="--c:#78A2CC" data-more="gallery/125.jpg"><img src="gallery/small/349.jpg" width="680" height="800" loading="lazy" alt="Tidy aan het schilderen"><span class="t">Tidy aan het schilderen</span></a></li>
+<li><a href="gallery/124.jpg" style="--c:#9CCBF9"><img src="gallery/small/124.jpg" width="800" height="618" loading="lazy" alt="De molen van Rembrandt, olie"><span class="t">De molen van Rembrandt, olie</span></a></li>
+<li><a href="gallery/123.jpg" style="--c:#E9EADC"><img src="gallery/small/123.jpg" width="800" height="610" loading="lazy" alt="Guitarist, olie"><span class="t">Guitarist, olie</span></a></li>
+<li><a href="gallery/122.jpg" style="--c:#BDE199"><img src="gallery/small/122.jpg" width="800" height="617" loading="lazy" alt="Still life"><span class="t">Still life</span></a></li>
+<li><a href="gallery/121.jpg" style="--c:#243434"><img src="gallery/small/121.jpg" width="800" height="618" loading="lazy" alt="Life under water, olie"><span class="t">Life under water, olie</span></a></li>
+<li><a href="gallery/120.jpg" style="--c:#AEE2EF"><img src="gallery/small/120.jpg" width="618" height="800" loading="lazy" alt="Eva"><span class="t">Eva</span></a></li>
+<li><a href="gallery/119.jpg" style="--c:#2E5888"><img src="gallery/small/119.jpg" width="618" height="800" loading="lazy" alt="Mvr Wong Trinidad"><span class="t">Mvr Wong Trinidad</span></a></li>
+<li><a href="gallery/118.jpg" style="--c:#DAAD96" data-more="gallery/251.jpg"><img src="gallery/small/118.jpg" width="800" height="584" loading="lazy" alt="Sunset Aveiro aquarela"><span class="t">Sunset Aveiro aquarela</span></a></li>
+<li><a href="gallery/116.jpg" style="--c:#93D4F0"><img src="gallery/small/116.jpg" width="800" height="606" loading="lazy" alt="Aveiro olie"><span class="t">Aveiro olie</span></a></li>
+<li><a href="gallery/115.jpg" style="--c:#AA6C19"><img src="gallery/small/115.jpg" width="800" height="604" loading="lazy" alt="Chinchón, Spanje"><span class="t">Chinchón, Spanje</span></a></li>
+<li><a href="gallery/114.jpg" style="--c:#EBD8D2"><img src="gallery/small/114.jpg" width="800" height="612" loading="lazy" alt="De Braak park Amstelveen"><span class="t">De Braak park Amstelveen</span></a></li>
+<li><a href="gallery/112.jpg" style="--c:#6A3F38"><img src="gallery/small/112.jpg" width="800" height="630" loading="lazy" alt="Daken Frankrijk"><span class="t">Daken Frankrijk</span></a></li>
+<li><a href="gallery/347.jpg" style="--c:#5C5044" data-more="gallery/111.jpg"><img src="gallery/small/347.jpg" width="800" height="617" loading="lazy" alt="Barquitos de colores"><span class="t">Barquitos de colores</span></a></li>
+<li><a href="gallery/110.jpg" style="--c:#544F55"><img src="gallery/small/110.jpg" width="618" height="800" loading="lazy" alt="Alegria"><span class="t">Alegria</span></a></li>
+<li><a href="gallery/109.jpg" style="--c:#999999"><img src="gallery/small/109.jpg" width="618" height="800" loading="lazy" alt="Portrait, vrouw uit Chirlankpastel"><span class="t">Portrait, vrouw uit Chirlankpastel</span></a></li>
+<li><a href="gallery/290.jpg" style="--c:#3D5146" data-more="gallery/108.jpg"><img src="gallery/small/290.jpg" width="800" height="651" loading="lazy" alt="Wijngarden Frankrijk aquarel"><span class="t">Wijngarden Frankrijk aquarel</span></a></li>
+<li><a href="gallery/297.jpg" style="--c:#575D51" data-more="gallery/107.jpg"><img src="gallery/small/297.jpg" width="800" height="703" loading="lazy" alt="Lente en de Rijn"><span class="t">Lente en de Rijn</span></a></li>
+<li><a href="gallery/106.jpg" style="--c:#2F476B"><img src="gallery/small/106.jpg" width="800" height="618" loading="lazy" alt="Hemel en Zee"><span class="t">Hemel en Zee</span></a></li>
+<li><a href="gallery/105.jpg" style="--c:#577FD6"><img src="gallery/small/105.jpg" width="618" height="800" loading="lazy" alt="Nude06 olie"><span class="t">Nude06 olie</span></a></li>
+<li><a href="gallery/104.jpg" style="--c:#999999"><img src="gallery/small/104.jpg" width="800" height="618" loading="lazy" alt="Storm Spanje"><span class="t">Storm Spanje</span></a></li>
+<li><a href="gallery/365.jpg" style="--c:#CAC1C4" data-more="gallery/103.jpg"><img src="gallery/small/365.jpg" width="687" height="800" loading="lazy" alt="Spaanse bride"><span class="t">Spaanse bride</span></a></li>
+<li><a href="gallery/102.jpg" style="--c:#A6A787" data-more="gallery/58.jpg"><img src="gallery/small/102.jpg" width="618" height="800" loading="lazy" alt="Moeder"><span class="t">Moeder</span></a></li>
+<li><a href="gallery/101.jpg" style="--c:#737C8B"><img src="gallery/small/101.jpg" width="627" height="800" loading="lazy" alt="Tomas en de verf"><span class="t">Tomas en de verf</span></a></li>
+<li><a href="gallery/508.jpg" style="--c:#9A9343" data-more="gallery/100.jpg"><img src="gallery/small/508.jpg" width="800" height="654" loading="lazy" alt="Open raam"><span class="t">Open raam</span></a></li>
+<li><a href="gallery/99.jpg" style="--c:#ACA2AB"><img src="gallery/small/99.jpg" width="800" height="618" loading="lazy" alt="Andalucia"><span class="t">Andalucia</span></a></li>
+<li><a href="gallery/98.jpg" style="--c:#A8ABBA"><img src="gallery/small/98.jpg" width="800" height="618" loading="lazy" alt="Ria de Aveiro Portugal"><span class="t">Ria de Aveiro Portugal</span></a></li>
+<li><a href="gallery/97.jpg" style="--c:#C6E182"><img src="gallery/small/97.jpg" width="618" height="800" loading="lazy" alt="Model en portrait"><span class="t">Model en portrait</span></a></li>
+<li><a href="gallery/96.jpg" style="--c:#A57487"><img src="gallery/small/96.jpg" width="800" height="618" loading="lazy" alt="Alicia model en tekening"><span class="t">Alicia model en tekening</span></a></li>
+<li><a href="gallery/95.jpg" style="--c:#B3BFBB"><img src="gallery/small/95.jpg" width="638" height="800" loading="lazy" alt="Monse, pastel esta en Sada Spanje"><span class="t">Monse, pastel esta en Sada Spanje</span></a></li>
+<li><a href="gallery/94.jpg" style="--c:#E3B6BD"><img src="gallery/small/94.jpg" width="800" height="618" loading="lazy" alt="Isabel after Jan Sluiters"><span class="t">Isabel after Jan Sluiters</span></a></li>
+<li><a href="gallery/93.jpg" style="--c:#C1BC7C"><img src="gallery/small/93.jpg" width="618" height="800" loading="lazy" alt="Drinkende koe"><span class="t">Drinkende koe</span></a></li>
+<li><a href="gallery/92.jpg" style="--c:#999999"><img src="gallery/small/92.jpg" width="618" height="800" loading="lazy" alt="Drinkende koe 2"><span class="t">Drinkende koe 2</span></a></li>
+<li><a href="gallery/91.jpg" style="--c:#BFBFC1"><img src="gallery/small/91.jpg" width="636" height="800" loading="lazy" alt="vrouw met hoed"><span class="t">vrouw met hoed</span></a></li>
+<li><a href="gallery/509.jpg" style="--c:#B8B5AC" data-more="gallery/89.jpg"><img src="gallery/small/509.jpg" width="800" height="668" loading="lazy" alt="Castle"><span class="t">Castle</span></a></li>
+<li><a href="gallery/88.jpg" style="--c:#858BAD"><img src="gallery/small/88.jpg" width="800" height="618" loading="lazy" alt="Boom"><span class="t">Boom</span></a></li>
+<li><a href="gallery/87.jpg" style="--c:#9DAABD"><img src="gallery/small/87.jpg" width="800" height="618" loading="lazy" alt="Boerderij"><span class="t">Boerderij</span></a></li>
+<li><a href="gallery/86.jpg" style="--c:#BDB9C7"><img src="gallery/small/86.jpg" width="800" height="618" loading="lazy" alt="Broerse park Aveen"><span class="t">Broerse park Aveen</span></a></li>
+<li><a href="gallery/85.jpg" style="--c:#BD3330"><img src="gallery/small/85.jpg" width="800" height="618" loading="lazy" alt="Tulips"><span class="t">Tulips</span></a></li>
+<li><a href="gallery/84.jpg" style="--c:#999999"><img src="gallery/small/84.jpg" width="800" height="618" loading="lazy" alt="Still life pastel"><span class="t">Still life pastel</span></a></li>
+<li><a href="gallery/80.jpg" style="--c:#BABA94"><img src="gallery/small/80.jpg" width="800" height="618" loading="lazy" alt="Ria de Aveiro, Portugal, water"><span class="t">Ria de Aveiro, Portugal, water</span></a></li>
+<li><a href="gallery/79.jpg" style="--c:#D7E4ED"><img src="gallery/small/79.jpg" width="800" height="618" loading="lazy" alt="Park nl"><span class="t">Park nl</span></a></li>
+<li><a href="gallery/78.jpg" style="--c:#E6E6AA"><img src="gallery/small/78.jpg" width="618" height="800" loading="lazy" alt="Isabel water"><span class="t">Isabel water</span></a></li>
+<li><a href="gallery/77.jpg" style="--c:#BEC7D0"><img src="gallery/small/77.jpg" width="800" height="628" loading="lazy" alt="kalveren"><span class="t">kalveren</span></a></li>
+<li><a href="gallery/76.jpg" style="--c:#BBCDD9"><img src="gallery/small/76.jpg" width="800" height="618" loading="lazy" alt="kalveren 2"><span class="t">kalveren 2</span></a></li>
+<li><a href="gallery/71.jpg" style="--c:#A26874"><img src="gallery/small/71.jpg" width="800" height="618" loading="lazy" alt="Amstelveen parkje"><span class="t">Amstelveen parkje</span></a></li>
+<li><a href="gallery/512.jpg" style="--c:#CC6600" data-more="gallery/67.jpg gallery/41.jpg"><img src="gallery/small/512.jpg" width="800" height="631" loading="lazy" alt="Nerga spain 2"><span class="t">Nerga spain 2</span></a></li>
+<li><a href="gallery/66.jpg" style="--c:#BF67A9"><img src="gallery/small/66.jpg" width="800" height="618" loading="lazy" alt="&quot;Hard talk&quot;"><span class="t">&quot;Hard talk&quot;</span></a></li>
+<li><a href="gallery/63.jpg" style="--c:#FF7BA3"><img src="gallery/small/63.jpg" width="586" height="800" loading="lazy" alt="rode jurk"><span class="t">rode jurk</span></a></li>
+<li><a href="gallery/59.jpg" style="--c:#85B8D1"><img src="gallery/small/59.jpg" width="800" height="613" loading="lazy" alt="Nerga spain"><span class="t">Nerga spain</span></a></li>
+<li><a href="gallery/56.jpg" style="--c:#BC91B8"><img src="gallery/small/56.jpg" width="618" height="800" loading="lazy" alt="Vaas 2"><span class="t">Vaas 2</span></a></li>
+<li><a href="gallery/43.jpg" style="--c:#663333"><img src="gallery/small/43.jpg" width="800" height="618" loading="lazy" alt="Amsterdamse grachten"><span class="t">Amsterdamse grachten</span></a></li>
+<li><a href="gallery/510.jpg" style="--c:#9D6F3B" data-more="gallery/42.jpg"><img src="gallery/small/510.jpg" width="800" height="670" loading="lazy" alt="Wester toren 2"><span class="t">Wester toren 2</span></a></li>
+<li><a href="gallery/40.jpg" style="--c:#999999"><img src="gallery/small/40.jpg" width="800" height="618" loading="lazy" alt="Torreira2"><span class="t">Torreira2</span></a></li>
+<li><a href="gallery/39.jpg" style="--c:#CC9933"><img src="gallery/small/39.jpg" width="800" height="618" loading="lazy" alt="brug"><span class="t">brug</span></a></li>
+<li><a href="gallery/38.jpg" style="--c:#CC9933"><img src="gallery/small/38.jpg" width="800" height="618" loading="lazy" alt="Amsterdamse gracht 3"><span class="t">Amsterdamse gracht 3</span></a></li>
+<li><a href="gallery/37.jpg" style="--c:#AC9BAB"><img src="gallery/small/37.jpg" width="800" height="606" loading="lazy" alt="COSTA NOVA 2 Portugal"><span class="t">COSTA NOVA 2 Portugal</span></a></li>
+<li><a href="gallery/36.jpg" style="--c:#999999"><img src="gallery/small/36.jpg" width="800" height="618" loading="lazy" alt="COSTA NOVA Portugal"><span class="t">COSTA NOVA Portugal</span></a></li>
+<li><a href="gallery/35.jpg" style="--c:#BF9EA5"><img src="gallery/small/35.jpg" width="800" height="613" loading="lazy" alt="Abcoude Holland"><span class="t">Abcoude Holland</span></a></li>
+<li><a href="gallery/305.jpg" style="--c:#AB9295" data-more="gallery/34.jpg"><img src="gallery/small/305.jpg" width="800" height="664" loading="lazy" alt="Ampudia Palencia"><span class="t">Ampudia Palencia</span></a></li>
+<li><a href="gallery/33.jpg" style="--c:#B29EA7"><img src="gallery/small/33.jpg" width="618" height="800" loading="lazy" alt="Italians meisje,aquarel"><span class="t">Italians meisje,aquarel</span></a></li>
+<li><a href="gallery/32.jpg" style="--c:#CC9933" data-more="gallery/135.jpg gallery/213.jpg"><img src="gallery/small/32.jpg" width="618" height="800" loading="lazy" alt="Amsterdamse gracht 2"><span class="t">Amsterdamse gracht 2</span></a></li>
+<li><a href="gallery/31.jpg" style="--c:#B8D674"><img src="gallery/small/31.jpg" width="800" height="618" loading="lazy" alt="vroilijk echtpaar van Amsterdam"><span class="t">vroilijk echtpaar van Amsterdam</span></a></li>
+<li><a href="gallery/30.jpg" style="--c:#9E9471"><img src="gallery/small/30.jpg" width="618" height="800" loading="lazy" alt="Moeder en kind, pastel"><span class="t">Moeder en kind, pastel</span></a></li>
+<li><a href="gallery/29.jpg" style="--c:#C8BB55"><img src="gallery/small/29.jpg" width="659" height="800" loading="lazy" alt="portret van een dame"><span class="t">portret van een dame</span></a></li>
+<li><a href="gallery/28.jpg" style="--c:#B0CD24"><img src="gallery/small/28.jpg" width="618" height="800" loading="lazy" alt="Pastel girl green"><span class="t">Pastel girl green</span></a></li>
+<li><a href="gallery/27.jpg" style="--c:#E4B62D"><img src="gallery/small/27.jpg" width="607" height="800" loading="lazy" alt="Arab man"><span class="t">Arab man</span></a></li>
+<li><a href="gallery/26.jpg" style="--c:#BB656E"><img src="gallery/small/26.jpg" width="618" height="800" loading="lazy" alt="Servishe emigrant"><span class="t">Servishe emigrant</span></a></li>
+<li><a href="gallery/25.jpg" style="--c:#999999"><img src="gallery/small/25.jpg" width="618" height="800" loading="lazy" alt="oude zeeman pastel"><span class="t">oude zeeman pastel</span></a></li>
+<li><a href="gallery/23.jpg" style="--c:#C581C8"><img src="gallery/small/23.jpg" width="618" height="800" loading="lazy" alt="Chinese girl / portret van een koreanse dame"><span class="t">Chinese girl / portret van een koreanse dame</span></a></li>
+<li><a href="gallery/22.jpg" style="--c:#8F958B"><img src="gallery/small/22.jpg" width="618" height="800" loading="lazy" alt="portret in blauw pastel"><span class="t">portret in blauw pastel</span></a></li>
+<li><a href="gallery/21.jpg" style="--c:#C94F66"><img src="gallery/small/21.jpg" width="618" height="800" loading="lazy" alt="Amsterdamse hippy pastel"><span class="t">Amsterdamse hippy pastel</span></a></li>
+<li><a href="gallery/18.jpg" style="--c:#999999"><img src="gallery/small/18.jpg" width="618" height="800" loading="lazy" alt="Arts uit Pakistan pastel"><span class="t">Arts uit Pakistan pastel</span></a></li>
+<li><a href="gallery/17.jpg" style="--c:#B07B69"><img src="gallery/small/17.jpg" width="618" height="800" loading="lazy" alt="pastel dame uit Korea pastel"><span class="t">pastel dame uit Korea pastel</span></a></li>
+<li><a href="gallery/268.jpg" style="--c:#999999" data-more="gallery/16.jpg"><img src="gallery/small/268.jpg" width="800" height="658" loading="lazy" alt="noord portugal"><span class="t">noord portugal</span></a></li>
+<li><a href="gallery/14.jpg" style="--c:#3580FF"><img src="gallery/small/14.jpg" width="631" height="800" loading="lazy" alt="dame pastel"><span class="t">dame pastel</span></a></li>
+<li><a href="gallery/10.jpg" style="--c:#339999"><img src="gallery/small/10.jpg" width="618" height="800" loading="lazy" alt="Lucas watercolor"><span class="t">Lucas watercolor</span></a></li>
+<li><a href="gallery/7.jpg" style="--c:#663333"><img src="gallery/small/7.jpg" width="576" height="800" loading="lazy" alt="kind met bloem"><span class="t">kind met bloem</span></a></li>
+<li><a href="gallery/6.jpg" style="--c:#669966"><img src="gallery/small/6.jpg" width="633" height="800" loading="lazy" alt="vaas"><span class="t">vaas</span></a></li>
+<li><a href="gallery/448.jpg" style="--c:#666633" data-more="gallery/4.jpg"><img src="gallery/small/448.jpg" width="653" height="800" loading="lazy" alt="vrouw met vaas"><span class="t">vrouw met vaas</span></a></li>
+<li><a href="gallery/3.jpg" style="--c:#339999"><img src="gallery/small/3.jpg" width="800" height="629" loading="lazy" alt="barco aveiro"><span class="t">barco aveiro</span></a></li>
+<li><a href="gallery/511.jpg" style="--c:#999999"><img src="gallery/small/511.jpg" width="800" height="799" loading="lazy" alt="Painting no. 511"><span class="t n">No. 511</span></a></li>
+<li><a href="gallery/507.jpg" style="--c:#999999"><img src="gallery/small/507.jpg" width="800" height="633" loading="lazy" alt="Painting no. 507"><span class="t n">No. 507</span></a></li>
+<li><a href="gallery/506.jpg" style="--c:#999999"><img src="gallery/small/506.jpg" width="800" height="666" loading="lazy" alt="Painting no. 506"><span class="t n">No. 506</span></a></li>
+<li><a href="gallery/505.jpg" style="--c:#999999"><img src="gallery/small/505.jpg" width="800" height="648" loading="lazy" alt="Painting no. 505"><span class="t n">No. 505</span></a></li>
+<li><a href="gallery/504.jpg" style="--c:#999999" data-more="gallery/271.jpg"><img src="gallery/small/504.jpg" width="800" height="681" loading="lazy" alt="Painting no. 504"><span class="t n">No. 504</span></a></li>
+<li><a href="gallery/503.jpg" style="--c:#999999"><img src="gallery/small/503.jpg" width="800" height="681" loading="lazy" alt="Painting no. 503"><span class="t n">No. 503</span></a></li>
+<li><a href="gallery/502.jpg" style="--c:#999999"><img src="gallery/small/502.jpg" width="800" height="656" loading="lazy" alt="Painting no. 502"><span class="t n">No. 502</span></a></li>
+<li><a href="gallery/501.jpg" style="--c:#999999"><img src="gallery/small/501.jpg" width="800" height="589" loading="lazy" alt="Painting no. 501"><span class="t n">No. 501</span></a></li>
+<li><a href="gallery/500.jpg" style="--c:#999999"><img src="gallery/small/500.jpg" width="621" height="800" loading="lazy" alt="Painting no. 500"><span class="t n">No. 500</span></a></li>
+<li><a href="gallery/499.jpg" style="--c:#999999"><img src="gallery/small/499.jpg" width="800" height="643" loading="lazy" alt="Painting no. 499"><span class="t n">No. 499</span></a></li>
+<li><a href="gallery/498.jpg" style="--c:#999999"><img src="gallery/small/498.jpg" width="800" height="612" loading="lazy" alt="Painting no. 498"><span class="t n">No. 498</span></a></li>
+<li><a href="gallery/497.jpg" style="--c:#999999"><img src="gallery/small/497.jpg" width="800" height="645" loading="lazy" alt="Painting no. 497"><span class="t n">No. 497</span></a></li>
+<li><a href="gallery/496.jpg" style="--c:#999999"><img src="gallery/small/496.jpg" width="800" height="612" loading="lazy" alt="Painting no. 496"><span class="t n">No. 496</span></a></li>
+<li><a href="gallery/495.jpg" style="--c:#999999"><img src="gallery/small/495.jpg" width="800" height="657" loading="lazy" alt="Painting no. 495"><span class="t n">No. 495</span></a></li>
+<li><a href="gallery/494.jpg" style="--c:#999999"><img src="gallery/small/494.jpg" width="800" height="617" loading="lazy" alt="Painting no. 494"><span class="t n">No. 494</span></a></li>
+<li><a href="gallery/493.jpg" style="--c:#999999"><img src="gallery/small/493.jpg" width="625" height="800" loading="lazy" alt="Painting no. 493"><span class="t n">No. 493</span></a></li>
+<li><a href="gallery/492.jpg" style="--c:#999999"><img src="gallery/small/492.jpg" width="593" height="800" loading="lazy" alt="Painting no. 492"><span class="t n">No. 492</span></a></li>
+<li><a href="gallery/491.jpg" style="--c:#999999"><img src="gallery/small/491.jpg" width="639" height="800" loading="lazy" alt="Painting no. 491"><span class="t n">No. 491</span></a></li>
+<li><a href="gallery/490.jpg" style="--c:#999999"><img src="gallery/small/490.jpg" width="800" height="604" loading="lazy" alt="Painting no. 490"><span class="t n">No. 490</span></a></li>
+<li><a href="gallery/489.jpg" style="--c:#999999" data-more="gallery/207.jpg"><img src="gallery/small/489.jpg" width="637" height="800" loading="lazy" alt="Painting no. 489"><span class="t n">No. 489</span></a></li>
+<li><a href="gallery/488.jpg" style="--c:#999999"><img src="gallery/small/488.jpg" width="800" height="613" loading="lazy" alt="Painting no. 488"><span class="t n">No. 488</span></a></li>
+<li><a href="gallery/487.jpg" style="--c:#999999"><img src="gallery/small/487.jpg" width="800" height="646" loading="lazy" alt="Painting no. 487"><span class="t n">No. 487</span></a></li>
+<li><a href="gallery/486.jpg" style="--c:#999999"><img src="gallery/small/486.jpg" width="800" height="617" loading="lazy" alt="Painting no. 486"><span class="t n">No. 486</span></a></li>
+<li><a href="gallery/485.jpg" style="--c:#999999"><img src="gallery/small/485.jpg" width="669" height="800" loading="lazy" alt="Painting no. 485"><span class="t n">No. 485</span></a></li>
+<li><a href="gallery/484.jpg" style="--c:#999999"><img src="gallery/small/484.jpg" width="800" height="634" loading="lazy" alt="Painting no. 484"><span class="t n">No. 484</span></a></li>
+<li><a href="gallery/483.jpg" style="--c:#999999"><img src="gallery/small/483.jpg" width="622" height="800" loading="lazy" alt="Painting no. 483"><span class="t n">No. 483</span></a></li>
+<li><a href="gallery/482.jpg" style="--c:#999999"><img src="gallery/small/482.jpg" width="800" height="635" loading="lazy" alt="Painting no. 482"><span class="t n">No. 482</span></a></li>
+<li><a href="gallery/481.jpg" style="--c:#999999"><img src="gallery/small/481.jpg" width="636" height="800" loading="lazy" alt="Painting no. 481"><span class="t n">No. 481</span></a></li>
+<li><a href="gallery/480.jpg" style="--c:#999999"><img src="gallery/small/480.jpg" width="800" height="610" loading="lazy" alt="Painting no. 480"><span class="t n">No. 480</span></a></li>
+<li><a href="gallery/479.jpg" style="--c:#999999"><img src="gallery/small/479.jpg" width="800" height="619" loading="lazy" alt="Painting no. 479"><span class="t n">No. 479</span></a></li>
+<li><a href="gallery/478.jpg" style="--c:#999999"><img src="gallery/small/478.jpg" width="800" height="614" loading="lazy" alt="Painting no. 478"><span class="t n">No. 478</span></a></li>
+<li><a href="gallery/477.jpg" style="--c:#999999"><img src="gallery/small/477.jpg" width="800" height="614" loading="lazy" alt="Painting no. 477"><span class="t n">No. 477</span></a></li>
+<li><a href="gallery/476.jpg" style="--c:#999999"><img src="gallery/small/476.jpg" width="800" height="584" loading="lazy" alt="Painting no. 476"><span class="t n">No. 476</span></a></li>
+<li><a href="gallery/475.jpg" style="--c:#999999"><img src="gallery/small/475.jpg" width="800" height="614" loading="lazy" alt="Painting no. 475"><span class="t n">No. 475</span></a></li>
+<li><a href="gallery/474.jpg" style="--c:#999999"><img src="gallery/small/474.jpg" width="800" height="579" loading="lazy" alt="Painting no. 474"><span class="t n">No. 474</span></a></li>
+<li><a href="gallery/473.jpg" style="--c:#999999"><img src="gallery/small/473.jpg" width="800" height="594" loading="lazy" alt="Painting no. 473"><span class="t n">No. 473</span></a></li>
+<li><a href="gallery/472.jpg" style="--c:#999999"><img src="gallery/small/472.jpg" width="800" height="581" loading="lazy" alt="Painting no. 472"><span class="t n">No. 472</span></a></li>
+<li><a href="gallery/471.jpg" style="--c:#999999"><img src="gallery/small/471.jpg" width="800" height="581" loading="lazy" alt="Painting no. 471"><span class="t n">No. 471</span></a></li>
+<li><a href="gallery/470.jpg" style="--c:#999999"><img src="gallery/small/470.jpg" width="800" height="590" loading="lazy" alt="Painting no. 470"><span class="t n">No. 470</span></a></li>
+<li><a href="gallery/469.jpg" style="--c:#999999"><img src="gallery/small/469.jpg" width="800" height="583" loading="lazy" alt="Painting no. 469"><span class="t n">No. 469</span></a></li>
+<li><a href="gallery/468.jpg" style="--c:#999999"><img src="gallery/small/468.jpg" width="586" height="800" loading="lazy" alt="Painting no. 468"><span class="t n">No. 468</span></a></li>
+<li><a href="gallery/467.jpg" style="--c:#999999"><img src="gallery/small/467.jpg" width="800" height="583" loading="lazy" alt="Painting no. 467"><span class="t n">No. 467</span></a></li>
+<li><a href="gallery/466.jpg" style="--c:#999999"><img src="gallery/small/466.jpg" width="800" height="588" loading="lazy" alt="Painting no. 466"><span class="t n">No. 466</span></a></li>
+<li><a href="gallery/465.jpg" style="--c:#999999"><img src="gallery/small/465.jpg" width="800" height="583" loading="lazy" alt="Painting no. 465"><span class="t n">No. 465</span></a></li>
+<li><a href="gallery/464.jpg" style="--c:#999999"><img src="gallery/small/464.jpg" width="800" height="585" loading="lazy" alt="Painting no. 464"><span class="t n">No. 464</span></a></li>
+<li><a href="gallery/463.jpg" style="--c:#999999"><img src="gallery/small/463.jpg" width="800" height="584" loading="lazy" alt="Painting no. 463"><span class="t n">No. 463</span></a></li>
+<li><a href="gallery/462.jpg" style="--c:#999999"><img src="gallery/small/462.jpg" width="800" height="612" loading="lazy" alt="Painting no. 462"><span class="t n">No. 462</span></a></li>
+<li><a href="gallery/460.jpg" style="--c:#999999"><img src="gallery/small/460.jpg" width="601" height="800" loading="lazy" alt="Painting no. 460"><span class="t n">No. 460</span></a></li>
+<li><a href="gallery/459.jpg" style="--c:#999999"><img src="gallery/small/459.jpg" width="800" height="709" loading="lazy" alt="Painting no. 459"><span class="t n">No. 459</span></a></li>
+<li><a href="gallery/458.jpg" style="--c:#999999"><img src="gallery/small/458.jpg" width="800" height="720" loading="lazy" alt="Painting no. 458"><span class="t n">No. 458</span></a></li>
+<li><a href="gallery/457.jpg" style="--c:#999999"><img src="gallery/small/457.jpg" width="645" height="800" loading="lazy" alt="Painting no. 457"><span class="t n">No. 457</span></a></li>
+<li><a href="gallery/456.jpg" style="--c:#999999" data-more="gallery/245.jpg"><img src="gallery/small/456.jpg" width="800" height="649" loading="lazy" alt="Painting no. 456"><span class="t n">No. 456</span></a></li>
+<li><a href="gallery/455.jpg" style="--c:#999999"><img src="gallery/small/455.jpg" width="800" height="679" loading="lazy" alt="Painting no. 455"><span class="t n">No. 455</span></a></li>
+<li><a href="gallery/454.jpg" style="--c:#999999"><img src="gallery/small/454.jpg" width="668" height="800" loading="lazy" alt="Painting no. 454"><span class="t n">No. 454</span></a></li>
+<li><a href="gallery/453.jpg" style="--c:#999999"><img src="gallery/small/453.jpg" width="625" height="800" loading="lazy" alt="Painting no. 453"><span class="t n">No. 453</span></a></li>
+<li><a href="gallery/452.jpg" style="--c:#999999"><img src="gallery/small/452.jpg" width="800" height="696" loading="lazy" alt="Painting no. 452"><span class="t n">No. 452</span></a></li>
+<li><a href="gallery/451.jpg" style="--c:#999999"><img src="gallery/small/451.jpg" width="612" height="800" loading="lazy" alt="Painting no. 451"><span class="t n">No. 451</span></a></li>
+<li><a href="gallery/450.jpg" style="--c:#999999"><img src="gallery/small/450.jpg" width="625" height="800" loading="lazy" alt="Painting no. 450"><span class="t n">No. 450</span></a></li>
+<li><a href="gallery/449.jpg" style="--c:#999999"><img src="gallery/small/449.jpg" width="582" height="800" loading="lazy" alt="Painting no. 449"><span class="t n">No. 449</span></a></li>
+<li><a href="gallery/447.jpg" style="--c:#999999"><img src="gallery/small/447.jpg" width="645" height="800" loading="lazy" alt="Painting no. 447"><span class="t n">No. 447</span></a></li>
+<li><a href="gallery/446.jpg" style="--c:#999999"><img src="gallery/small/446.jpg" width="800" height="616" loading="lazy" alt="Painting no. 446"><span class="t n">No. 446</span></a></li>
+<li><a href="gallery/445.jpg" style="--c:#999999"><img src="gallery/small/445.jpg" width="800" height="621" loading="lazy" alt="Painting no. 445"><span class="t n">No. 445</span></a></li>
+<li><a href="gallery/444.jpg" style="--c:#999999"><img src="gallery/small/444.jpg" width="800" height="616" loading="lazy" alt="Painting no. 444"><span class="t n">No. 444</span></a></li>
+<li><a href="gallery/443.jpg" style="--c:#999999"><img src="gallery/small/443.jpg" width="622" height="800" loading="lazy" alt="Painting no. 443"><span class="t n">No. 443</span></a></li>
+<li><a href="gallery/442.jpg" style="--c:#999999"><img src="gallery/small/442.jpg" width="800" height="685" loading="lazy" alt="Painting no. 442"><span class="t n">No. 442</span></a></li>
+<li><a href="gallery/441.jpg" style="--c:#999999"><img src="gallery/small/441.jpg" width="626" height="800" loading="lazy" alt="Painting no. 441"><span class="t n">No. 441</span></a></li>
+<li><a href="gallery/440.jpg" style="--c:#999999"><img src="gallery/small/440.jpg" width="800" height="661" loading="lazy" alt="Painting no. 440"><span class="t n">No. 440</span></a></li>
+<li><a href="gallery/439.jpg" style="--c:#999999"><img src="gallery/small/439.jpg" width="631" height="800" loading="lazy" alt="Painting no. 439"><span class="t n">No. 439</span></a></li>
+<li><a href="gallery/438.jpg" style="--c:#999999"><img src="gallery/small/438.jpg" width="645" height="800" loading="lazy" alt="Painting no. 438"><span class="t n">No. 438</span></a></li>
+<li><a href="gallery/437.jpg" style="--c:#999999"><img src="gallery/small/437.jpg" width="641" height="800" loading="lazy" alt="Painting no. 437"><span class="t n">No. 437</span></a></li>
+<li><a href="gallery/436.jpg" style="--c:#999999"><img src="gallery/small/436.jpg" width="643" height="800" loading="lazy" alt="Painting no. 436"><span class="t n">No. 436</span></a></li>
+<li><a href="gallery/435.jpg" style="--c:#999999"><img src="gallery/small/435.jpg" width="645" height="800" loading="lazy" alt="Painting no. 435"><span class="t n">No. 435</span></a></li>
+<li><a href="gallery/434.jpg" style="--c:#999999"><img src="gallery/small/434.jpg" width="623" height="800" loading="lazy" alt="Painting no. 434"><span class="t n">No. 434</span></a></li>
+<li><a href="gallery/433.jpg" style="--c:#999999"><img src="gallery/small/433.jpg" width="618" height="800" loading="lazy" alt="Painting no. 433"><span class="t n">No. 433</span></a></li>
+<li><a href="gallery/432.jpg" style="--c:#999999"><img src="gallery/small/432.jpg" width="800" height="580" loading="lazy" alt="Painting no. 432"><span class="t n">No. 432</span></a></li>
+<li><a href="gallery/431.jpg" style="--c:#999999"><img src="gallery/small/431.jpg" width="800" height="628" loading="lazy" alt="Painting no. 431"><span class="t n">No. 431</span></a></li>
+<li><a href="gallery/430.jpg" style="--c:#999999"><img src="gallery/small/430.jpg" width="618" height="800" loading="lazy" alt="Painting no. 430"><span class="t n">No. 430</span></a></li>
+<li><a href="gallery/429.jpg" style="--c:#999999"><img src="gallery/small/429.jpg" width="634" height="800" loading="lazy" alt="Painting no. 429"><span class="t n">No. 429</span></a></li>
+<li><a href="gallery/428.jpg" style="--c:#999999"><img src="gallery/small/428.jpg" width="617" height="800" loading="lazy" alt="Painting no. 428"><span class="t n">No. 428</span></a></li>
+<li><a href="gallery/427.jpg" style="--c:#999999"><img src="gallery/small/427.jpg" width="616" height="800" loading="lazy" alt="Painting no. 427"><span class="t n">No. 427</span></a></li>
+<li><a href="gallery/426.jpg" style="--c:#999999"><img src="gallery/small/426.jpg" width="800" height="614" loading="lazy" alt="Painting no. 426"><span class="t n">No. 426</span></a></li>
+<li><a href="gallery/425.jpg" style="--c:#999999"><img src="gallery/small/425.jpg" width="800" height="617" loading="lazy" alt="Painting no. 425"><span class="t n">No. 425</span></a></li>
+<li><a href="gallery/424.jpg" style="--c:#999999"><img src="gallery/small/424.jpg" width="622" height="800" loading="lazy" alt="Painting no. 424"><span class="t n">No. 424</span></a></li>
+<li><a href="gallery/423.jpg" style="--c:#999999"><img src="gallery/small/423.jpg" width="635" height="800" loading="lazy" alt="Painting no. 423"><span class="t n">No. 423</span></a></li>
+<li><a href="gallery/422.jpg" style="--c:#999999"><img src="gallery/small/422.jpg" width="800" height="645" loading="lazy" alt="Painting no. 422"><span class="t n">No. 422</span></a></li>
+<li><a href="gallery/421.jpg" style="--c:#999999"><img src="gallery/small/421.jpg" width="630" height="800" loading="lazy" alt="Painting no. 421"><span class="t n">No. 421</span></a></li>
+<li><a href="gallery/420.jpg" style="--c:#999999"><img src="gallery/small/420.jpg" width="800" height="659" loading="lazy" alt="Painting no. 420"><span class="t n">No. 420</span></a></li>
+<li><a href="gallery/419.jpg" style="--c:#999999"><img src="gallery/small/419.jpg" width="800" height="652" loading="lazy" alt="Painting no. 419"><span class="t n">No. 419</span></a></li>
+<li><a href="gallery/418.jpg" style="--c:#999999" data-more="gallery/243.jpg"><img src="gallery/small/418.jpg" width="678" height="800" loading="lazy" alt="Painting no. 418"><span class="t n">No. 418</span></a></li>
+<li><a href="gallery/417.jpg" style="--c:#999999"><img src="gallery/small/417.jpg" width="800" height="614" loading="lazy" alt="Painting no. 417"><span class="t n">No. 417</span></a></li>
+<li><a href="gallery/416.jpg" style="--c:#999999"><img src="gallery/small/416.jpg" width="800" height="581" loading="lazy" alt="Painting no. 416"><span class="t n">No. 416</span></a></li>
+<li><a href="gallery/415.jpg" style="--c:#999999"><img src="gallery/small/415.jpg" width="800" height="613" loading="lazy" alt="Painting no. 415"><span class="t n">No. 415</span></a></li>
+<li><a href="gallery/414.jpg" style="--c:#999999"><img src="gallery/small/414.jpg" width="800" height="572" loading="lazy" alt="Painting no. 414"><span class="t n">No. 414</span></a></li>
+<li><a href="gallery/413.jpg" style="--c:#999999"><img src="gallery/small/413.jpg" width="615" height="800" loading="lazy" alt="Painting no. 413"><span class="t n">No. 413</span></a></li>
+<li><a href="gallery/412.jpg" style="--c:#999999"><img src="gallery/small/412.jpg" width="800" height="617" loading="lazy" alt="Painting no. 412"><span class="t n">No. 412</span></a></li>
+<li><a href="gallery/411.jpg" style="--c:#999999"><img src="gallery/small/411.jpg" width="800" height="630" loading="lazy" alt="Painting no. 411"><span class="t n">No. 411</span></a></li>
+<li><a href="gallery/410.jpg" style="--c:#999999"><img src="gallery/small/410.jpg" width="800" height="594" loading="lazy" alt="Painting no. 410"><span class="t n">No. 410</span></a></li>
+<li><a href="gallery/409.jpg" style="--c:#999999"><img src="gallery/small/409.jpg" width="800" height="613" loading="lazy" alt="Painting no. 409"><span class="t n">No. 409</span></a></li>
+<li><a href="gallery/408.jpg" style="--c:#999999"><img src="gallery/small/408.jpg" width="800" height="621" loading="lazy" alt="Painting no. 408"><span class="t n">No. 408</span></a></li>
+<li><a href="gallery/407.jpg" style="--c:#999999"><img src="gallery/small/407.jpg" width="800" height="619" loading="lazy" alt="Painting no. 407"><span class="t n">No. 407</span></a></li>
+<li><a href="gallery/406.jpg" style="--c:#999999"><img src="gallery/small/406.jpg" width="619" height="800" loading="lazy" alt="Painting no. 406"><span class="t n">No. 406</span></a></li>
+<li><a href="gallery/405.jpg" style="--c:#999999"><img src="gallery/small/405.jpg" width="800" height="615" loading="lazy" alt="Painting no. 405"><span class="t n">No. 405</span></a></li>
+<li><a href="gallery/404.jpg" style="--c:#999999"><img src="gallery/small/404.jpg" width="800" height="578" loading="lazy" alt="Painting no. 404"><span class="t n">No. 404</span></a></li>
+<li><a href="gallery/403.jpg" style="--c:#999999"><img src="gallery/small/403.jpg" width="800" height="623" loading="lazy" alt="Painting no. 403"><span class="t n">No. 403</span></a></li>
+<li><a href="gallery/402.jpg" style="--c:#999999"><img src="gallery/small/402.jpg" width="622" height="800" loading="lazy" alt="Painting no. 402"><span class="t n">No. 402</span></a></li>
+<li><a href="gallery/401.jpg" style="--c:#999999"><img src="gallery/small/401.jpg" width="800" height="618" loading="lazy" alt="Painting no. 401"><span class="t n">No. 401</span></a></li>
+<li><a href="gallery/400.jpg" style="--c:#999999"><img src="gallery/small/400.jpg" width="800" height="611" loading="lazy" alt="Painting no. 400"><span class="t n">No. 400</span></a></li>
+<li><a href="gallery/399.jpg" style="--c:#999999"><img src="gallery/small/399.jpg" width="800" height="653" loading="lazy" alt="Painting no. 399"><span class="t n">No. 399</span></a></li>
+<li><a href="gallery/398.jpg" style="--c:#999999"><img src="gallery/small/398.jpg" width="638" height="800" loading="lazy" alt="Painting no. 398"><span class="t n">No. 398</span></a></li>
+<li><a href="gallery/397.jpg" style="--c:#999999"><img src="gallery/small/397.jpg" width="614" height="800" loading="lazy" alt="Painting no. 397"><span class="t n">No. 397</span></a></li>
+<li><a href="gallery/396.jpg" style="--c:#999999"><img src="gallery/small/396.jpg" width="800" height="638" loading="lazy" alt="Painting no. 396"><span class="t n">No. 396</span></a></li>
+<li><a href="gallery/395.jpg" style="--c:#999999"><img src="gallery/small/395.jpg" width="800" height="621" loading="lazy" alt="Painting no. 395"><span class="t n">No. 395</span></a></li>
+<li><a href="gallery/394.jpg" style="--c:#999999"><img src="gallery/small/394.jpg" width="653" height="800" loading="lazy" alt="Painting no. 394"><span class="t n">No. 394</span></a></li>
+<li><a href="gallery/393.jpg" style="--c:#999999"><img src="gallery/small/393.jpg" width="800" height="664" loading="lazy" alt="Painting no. 393"><span class="t n">No. 393</span></a></li>
+<li><a href="gallery/392.jpg" style="--c:#999999"><img src="gallery/small/392.jpg" width="667" height="800" loading="lazy" alt="Painting no. 392"><span class="t n">No. 392</span></a></li>
+<li><a href="gallery/391.jpg" style="--c:#999999"><img src="gallery/small/391.jpg" width="800" height="561" loading="lazy" alt="Painting no. 391"><span class="t n">No. 391</span></a></li>
+<li><a href="gallery/390.jpg" style="--c:#999999"><img src="gallery/small/390.jpg" width="616" height="800" loading="lazy" alt="Painting no. 390"><span class="t n">No. 390</span></a></li>
+<li><a href="gallery/387.jpg" style="--c:#999999"><img src="gallery/small/387.jpg" width="664" height="800" loading="lazy" alt="Painting no. 387"><span class="t n">No. 387</span></a></li>
+<li><a href="gallery/386.jpg" style="--c:#999999"><img src="gallery/small/386.jpg" width="800" height="653" loading="lazy" alt="Painting no. 386"><span class="t n">No. 386</span></a></li>
+<li><a href="gallery/384.jpg" style="--c:#999999" data-more="gallery/248.jpg"><img src="gallery/small/384.jpg" width="800" height="656" loading="lazy" alt="Painting no. 384"><span class="t n">No. 384</span></a></li>
+<li><a href="gallery/383.jpg" style="--c:#999999"><img src="gallery/small/383.jpg" width="800" height="662" loading="lazy" alt="Painting no. 383"><span class="t n">No. 383</span></a></li>
+<li><a href="gallery/382.jpg" style="--c:#999999" data-more="gallery/232.jpg"><img src="gallery/small/382.jpg" width="800" height="646" loading="lazy" alt="Painting no. 382"><span class="t n">No. 382</span></a></li>
+<li><a href="gallery/381.jpg" style="--c:#999999" data-more="gallery/266.jpg"><img src="gallery/small/381.jpg" width="800" height="669" loading="lazy" alt="Painting no. 381"><span class="t n">No. 381</span></a></li>
+<li><a href="gallery/380.jpg" style="--c:#999999" data-more="gallery/256.jpg"><img src="gallery/small/380.jpg" width="800" height="676" loading="lazy" alt="Painting no. 380"><span class="t n">No. 380</span></a></li>
+<li><a href="gallery/379.jpg" style="--c:#999999" data-more="gallery/235.jpg"><img src="gallery/small/379.jpg" width="800" height="640" loading="lazy" alt="Painting no. 379"><span class="t n">No. 379</span></a></li>
+<li><a href="gallery/378.jpg" style="--c:#999999" data-more="gallery/234.jpg"><img src="gallery/small/378.jpg" width="800" height="625" loading="lazy" alt="Painting no. 378"><span class="t n">No. 378</span></a></li>
+<li><a href="gallery/377.jpg" style="--c:#999999" data-more="gallery/233.jpg"><img src="gallery/small/377.jpg" width="800" height="675" loading="lazy" alt="Painting no. 377"><span class="t n">No. 377</span></a></li>
+<li><a href="gallery/376.jpg" style="--c:#999999" data-more="gallery/231.jpg"><img src="gallery/small/376.jpg" width="616" height="800" loading="lazy" alt="Painting no. 376"><span class="t n">No. 376</span></a></li>
+<li><a href="gallery/375.jpg" style="--c:#999999"><img src="gallery/small/375.jpg" width="653" height="800" loading="lazy" alt="Painting no. 375"><span class="t n">No. 375</span></a></li>
+<li><a href="gallery/374.jpg" style="--c:#999999"><img src="gallery/small/374.jpg" width="624" height="800" loading="lazy" alt="Painting no. 374"><span class="t n">No. 374</span></a></li>
+<li><a href="gallery/373.jpg" style="--c:#999999" data-more="gallery/239.jpg"><img src="gallery/small/373.jpg" width="613" height="800" loading="lazy" alt="Painting no. 373"><span class="t n">No. 373</span></a></li>
+<li><a href="gallery/372.jpg" style="--c:#999999"><img src="gallery/small/372.jpg" width="674" height="800" loading="lazy" alt="Painting no. 372"><span class="t n">No. 372</span></a></li>
+<li><a href="gallery/371.jpg" style="--c:#999999"><img src="gallery/small/371.jpg" width="799" height="800" loading="lazy" alt="Painting no. 371"><span class="t n">No. 371</span></a></li>
+<li><a href="gallery/370.jpg" style="--c:#999999" data-more="gallery/260.jpg"><img src="gallery/small/370.jpg" width="638" height="800" loading="lazy" alt="Painting no. 370"><span class="t n">No. 370</span></a></li>
+<li><a href="gallery/369.jpg" style="--c:#999999"><img src="gallery/small/369.jpg" width="613" height="800" loading="lazy" alt="Painting no. 369"><span class="t n">No. 369</span></a></li>
+<li><a href="gallery/368.jpg" style="--c:#999999"><img src="gallery/small/368.jpg" width="800" height="603" loading="lazy" alt="Painting no. 368"><span class="t n">No. 368</span></a></li>
+<li><a href="gallery/367.jpg" style="--c:#999999"><img src="gallery/small/367.jpg" width="644" height="800" loading="lazy" alt="Painting no. 367"><span class="t n">No. 367</span></a></li>
+<li><a href="gallery/366.jpg" style="--c:#999999"><img src="gallery/small/366.jpg" width="650" height="800" loading="lazy" alt="Painting no. 366"><span class="t n">No. 366</span></a></li>
+<li><a href="gallery/364.jpg" style="--c:#999999"><img src="gallery/small/364.jpg" width="626" height="800" loading="lazy" alt="Painting no. 364"><span class="t n">No. 364</span></a></li>
+<li><a href="gallery/363.jpg" style="--c:#999999"><img src="gallery/small/363.jpg" width="595" height="800" loading="lazy" alt="Painting no. 363"><span class="t n">No. 363</span></a></li>
+<li><a href="gallery/362.jpg" style="--c:#999999"><img src="gallery/small/362.jpg" width="610" height="800" loading="lazy" alt="Painting no. 362"><span class="t n">No. 362</span></a></li>
+<li><a href="gallery/361.jpg" style="--c:#999999"><img src="gallery/small/361.jpg" width="600" height="800" loading="lazy" alt="Painting no. 361"><span class="t n">No. 361</span></a></li>
+<li><a href="gallery/359.jpg" style="--c:#999999"><img src="gallery/small/359.jpg" width="639" height="800" loading="lazy" alt="Painting no. 359"><span class="t n">No. 359</span></a></li>
+<li><a href="gallery/358.jpg" style="--c:#999999"><img src="gallery/small/358.jpg" width="591" height="800" loading="lazy" alt="Painting no. 358"><span class="t n">No. 358</span></a></li>
+<li><a href="gallery/357.jpg" style="--c:#999999"><img src="gallery/small/357.jpg" width="626" height="800" loading="lazy" alt="Painting no. 357"><span class="t n">No. 357</span></a></li>
+<li><a href="gallery/356.jpg" style="--c:#999999"><img src="gallery/small/356.jpg" width="796" height="800" loading="lazy" alt="Painting no. 356"><span class="t n">No. 356</span></a></li>
+<li><a href="gallery/355.jpg" style="--c:#999999"><img src="gallery/small/355.jpg" width="589" height="800" loading="lazy" alt="Painting no. 355"><span class="t n">No. 355</span></a></li>
+<li><a href="gallery/354.jpg" style="--c:#999999"><img src="gallery/small/354.jpg" width="654" height="800" loading="lazy" alt="Painting no. 354"><span class="t n">No. 354</span></a></li>
+<li><a href="gallery/352.jpg" style="--c:#999999" data-more="gallery/279.jpg"><img src="gallery/small/352.jpg" width="800" height="664" loading="lazy" alt="Painting no. 352"><span class="t n">No. 352</span></a></li>
+<li><a href="gallery/351.jpg" style="--c:#999999"><img src="gallery/small/351.jpg" width="622" height="800" loading="lazy" alt="Painting no. 351"><span class="t n">No. 351</span></a></li>
+<li><a href="gallery/350.jpg" style="--c:#999999"><img src="gallery/small/350.jpg" width="698" height="800" loading="lazy" alt="Painting no. 350"><span class="t n">No. 350</span></a></li>
+<li><a href="gallery/348.jpg" style="--c:#999999"><img src="gallery/small/348.jpg" width="800" height="655" loading="lazy" alt="Painting no. 348"><span class="t n">No. 348</span></a></li>
+<li><a href="gallery/346.jpg" style="--c:#999999"><img src="gallery/small/346.jpg" width="800" height="667" loading="lazy" alt="Painting no. 346"><span class="t n">No. 346</span></a></li>
+<li><a href="gallery/345.jpg" style="--c:#999999"><img src="gallery/small/345.jpg" width="800" height="625" loading="lazy" alt="Painting no. 345"><span class="t n">No. 345</span></a></li>
+<li><a href="gallery/344.jpg" style="--c:#999999"><img src="gallery/small/344.jpg" width="800" height="620" loading="lazy" alt="Painting no. 344"><span class="t n">No. 344</span></a></li>
+<li><a href="gallery/343.jpg" style="--c:#999999"><img src="gallery/small/343.jpg" width="800" height="616" loading="lazy" alt="Painting no. 343"><span class="t n">No. 343</span></a></li>
+<li><a href="gallery/342.jpg" style="--c:#999999"><img src="gallery/small/342.jpg" width="800" height="614" loading="lazy" alt="Painting no. 342"><span class="t n">No. 342</span></a></li>
+<li><a href="gallery/340.jpg" style="--c:#999999"><img src="gallery/small/340.jpg" width="800" height="625" loading="lazy" alt="Painting no. 340"><span class="t n">No. 340</span></a></li>
+<li><a href="gallery/339.jpg" style="--c:#999999"><img src="gallery/small/339.jpg" width="800" height="617" loading="lazy" alt="Painting no. 339"><span class="t n">No. 339</span></a></li>
+<li><a href="gallery/338.jpg" style="--c:#999999"><img src="gallery/small/338.jpg" width="800" height="617" loading="lazy" alt="Painting no. 338"><span class="t n">No. 338</span></a></li>
+<li><a href="gallery/337.jpg" style="--c:#999999"><img src="gallery/small/337.jpg" width="800" height="619" loading="lazy" alt="Painting no. 337"><span class="t n">No. 337</span></a></li>
+<li><a href="gallery/336.jpg" style="--c:#999999"><img src="gallery/small/336.jpg" width="800" height="667" loading="lazy" alt="Painting no. 336"><span class="t n">No. 336</span></a></li>
+<li><a href="gallery/335.jpg" style="--c:#999999"><img src="gallery/small/335.jpg" width="800" height="629" loading="lazy" alt="Painting no. 335"><span class="t n">No. 335</span></a></li>
+<li><a href="gallery/334.jpg" style="--c:#999999"><img src="gallery/small/334.jpg" width="800" height="627" loading="lazy" alt="Painting no. 334"><span class="t n">No. 334</span></a></li>
+<li><a href="gallery/333.jpg" style="--c:#999999"><img src="gallery/small/333.jpg" width="800" height="665" loading="lazy" alt="Painting no. 333"><span class="t n">No. 333</span></a></li>
+<li><a href="gallery/332.jpg" style="--c:#999999"><img src="gallery/small/332.jpg" width="800" height="581" loading="lazy" alt="Painting no. 332"><span class="t n">No. 332</span></a></li>
+<li><a href="gallery/331.jpg" style="--c:#999999" data-more="gallery/226.jpg"><img src="gallery/small/331.jpg" width="628" height="800" loading="lazy" alt="Painting no. 331"><span class="t n">No. 331</span></a></li>
+<li><a href="gallery/330.jpg" style="--c:#999999"><img src="gallery/small/330.jpg" width="800" height="614" loading="lazy" alt="Painting no. 330"><span class="t n">No. 330</span></a></li>
+<li><a href="gallery/329.jpg" style="--c:#999999" data-more="gallery/237.jpg"><img src="gallery/small/329.jpg" width="800" height="644" loading="lazy" alt="Painting no. 329"><span class="t n">No. 329</span></a></li>
+<li><a href="gallery/328.jpg" style="--c:#999999" data-more="gallery/224.jpg"><img src="gallery/small/328.jpg" width="800" height="692" loading="lazy" alt="Painting no. 328"><span class="t n">No. 328</span></a></li>
+<li><a href="gallery/327.jpg" style="--c:#999999"><img src="gallery/small/327.jpg" width="618" height="800" loading="lazy" alt="Painting no. 327"><span class="t n">No. 327</span></a></li>
+<li><a href="gallery/326.jpg" style="--c:#999999"><img src="gallery/small/326.jpg" width="800" height="591" loading="lazy" alt="Painting no. 326"><span class="t n">No. 326</span></a></li>
+<li><a href="gallery/325.jpg" style="--c:#999999"><img src="gallery/small/325.jpg" width="800" height="524" loading="lazy" alt="Painting no. 325"><span class="t n">No. 325</span></a></li>
+<li><a href="gallery/324.jpg" style="--c:#999999"><img src="gallery/small/324.jpg" width="800" height="624" loading="lazy" alt="Painting no. 324"><span class="t n">No. 324</span></a></li>
+<li><a href="gallery/323.jpg" style="--c:#999999"><img src="gallery/small/323.jpg" width="800" height="655" loading="lazy" alt="Painting no. 323"><span class="t n">No. 323</span></a></li>
+<li><a href="gallery/321.jpg" style="--c:#999999"><img src="gallery/small/321.jpg" width="618" height="800" loading="lazy" alt="Painting no. 321"><span class="t n">No. 321</span></a></li>
+<li><a href="gallery/320.jpg" style="--c:#999999"><img src="gallery/small/320.jpg" width="651" height="800" loading="lazy" alt="Painting no. 320"><span class="t n">No. 320</span></a></li>
+<li><a href="gallery/318.jpg" style="--c:#999999"><img src="gallery/small/318.jpg" width="649" height="800" loading="lazy" alt="Painting no. 318"><span class="t n">No. 318</span></a></li>
+<li><a href="gallery/317.jpg" style="--c:#999999"><img src="gallery/small/317.jpg" width="621" height="800" loading="lazy" alt="Painting no. 317"><span class="t n">No. 317</span></a></li>
+<li><a href="gallery/316.jpg" style="--c:#999999"><img src="gallery/small/316.jpg" width="800" height="626" loading="lazy" alt="Painting no. 316"><span class="t n">No. 316</span></a></li>
+<li><a href="gallery/315.jpg" style="--c:#999999"><img src="gallery/small/315.jpg" width="618" height="800" loading="lazy" alt="Painting no. 315"><span class="t n">No. 315</span></a></li>
+<li><a href="gallery/313.jpg" style="--c:#999999"><img src="gallery/small/313.jpg" width="800" height="618" loading="lazy" alt="Painting no. 313"><span class="t n">No. 313</span></a></li>
+<li><a href="gallery/312.jpg" style="--c:#999999"><img src="gallery/small/312.jpg" width="800" height="651" loading="lazy" alt="Painting no. 312"><span class="t n">No. 312</span></a></li>
+<li><a href="gallery/311.jpg" style="--c:#999999"><img src="gallery/small/311.jpg" width="800" height="649" loading="lazy" alt="Painting no. 311"><span class="t n">No. 311</span></a></li>
+<li><a href="gallery/310.jpg" style="--c:#999999"><img src="gallery/small/310.jpg" width="800" height="674" loading="lazy" alt="Painting no. 310"><span class="t n">No. 310</span></a></li>
+<li><a href="gallery/309.jpg" style="--c:#999999"><img src="gallery/small/309.jpg" width="800" height="619" loading="lazy" alt="Painting no. 309"><span class="t n">No. 309</span></a></li>
+<li><a href="gallery/308.jpg" style="--c:#999999"><img src="gallery/small/308.jpg" width="800" height="622" loading="lazy" alt="Painting no. 308"><span class="t n">No. 308</span></a></li>
+<li><a href="gallery/307.jpg" style="--c:#999999"><img src="gallery/small/307.jpg" width="800" height="551" loading="lazy" alt="Painting no. 307"><span class="t n">No. 307</span></a></li>
+<li><a href="gallery/306.jpg" style="--c:#999999"><img src="gallery/small/306.jpg" width="800" height="683" loading="lazy" alt="Painting no. 306"><span class="t n">No. 306</span></a></li>
+<li><a href="gallery/304.jpg" style="--c:#999999" data-more="gallery/267.jpg"><img src="gallery/small/304.jpg" width="800" height="651" loading="lazy" alt="Painting no. 304"><span class="t n">No. 304</span></a></li>
+<li><a href="gallery/303.jpg" style="--c:#999999"><img src="gallery/small/303.jpg" width="800" height="652" loading="lazy" alt="Painting no. 303"><span class="t n">No. 303</span></a></li>
+<li><a href="gallery/302.jpg" style="--c:#999999"><img src="gallery/small/302.jpg" width="800" height="606" loading="lazy" alt="Painting no. 302"><span class="t n">No. 302</span></a></li>
+<li><a href="gallery/301.jpg" style="--c:#999999"><img src="gallery/small/301.jpg" width="800" height="585" loading="lazy" alt="Painting no. 301"><span class="t n">No. 301</span></a></li>
+<li><a href="gallery/300.jpg" style="--c:#999999"><img src="gallery/small/300.jpg" width="759" height="800" loading="lazy" alt="Painting no. 300"><span class="t n">No. 300</span></a></li>
+<li><a href="gallery/299.jpg" style="--c:#999999"><img src="gallery/small/299.jpg" width="800" height="623" loading="lazy" alt="Painting no. 299"><span class="t n">No. 299</span></a></li>
+<li><a href="gallery/298.jpg" style="--c:#999999"><img src="gallery/small/298.jpg" width="674" height="800" loading="lazy" alt="Painting no. 298"><span class="t n">No. 298</span></a></li>
+<li><a href="gallery/296.jpg" style="--c:#999999"><img src="gallery/small/296.jpg" width="800" height="659" loading="lazy" alt="Painting no. 296"><span class="t n">No. 296</span></a></li>
+<li><a href="gallery/295.jpg" style="--c:#999999"><img src="gallery/small/295.jpg" width="800" height="658" loading="lazy" alt="Painting no. 295"><span class="t n">No. 295</span></a></li>
+<li><a href="gallery/294.jpg" style="--c:#999999"><img src="gallery/small/294.jpg" width="800" height="621" loading="lazy" alt="Painting no. 294"><span class="t n">No. 294</span></a></li>
+<li><a href="gallery/293.jpg" style="--c:#999999"><img src="gallery/small/293.jpg" width="653" height="800" loading="lazy" alt="Painting no. 293"><span class="t n">No. 293</span></a></li>
+<li><a href="gallery/292.jpg" style="--c:#999999"><img src="gallery/small/292.jpg" width="800" height="651" loading="lazy" alt="Painting no. 292"><span class="t n">No. 292</span></a></li>
+<li><a href="gallery/289.jpg" style="--c:#999999"><img src="gallery/small/289.jpg" width="800" height="703" loading="lazy" alt="Painting no. 289"><span class="t n">No. 289</span></a></li>
+<li><a href="gallery/288.jpg" style="--c:#999999"><img src="gallery/small/288.jpg" width="800" height="675" loading="lazy" alt="Painting no. 288"><span class="t n">No. 288</span></a></li>
+<li><a href="gallery/287.jpg" style="--c:#999999"><img src="gallery/small/287.jpg" width="800" height="723" loading="lazy" alt="Painting no. 287"><span class="t n">No. 287</span></a></li>
+<li><a href="gallery/286.jpg" style="--c:#999999"><img src="gallery/small/286.jpg" width="800" height="665" loading="lazy" alt="Painting no. 286"><span class="t n">No. 286</span></a></li>
+<li><a href="gallery/285.jpg" style="--c:#999999" data-more="gallery/272.jpg"><img src="gallery/small/285.jpg" width="800" height="665" loading="lazy" alt="Painting no. 285"><span class="t n">No. 285</span></a></li>
+<li><a href="gallery/284.jpg" style="--c:#999999"><img src="gallery/small/284.jpg" width="800" height="521" loading="lazy" alt="Painting no. 284"><span class="t n">No. 284</span></a></li>
+<li><a href="gallery/283.jpg" style="--c:#999999"><img src="gallery/small/283.jpg" width="800" height="665" loading="lazy" alt="Painting no. 283"><span class="t n">No. 283</span></a></li>
+<li><a href="gallery/282.jpg" style="--c:#999999"><img src="gallery/small/282.jpg" width="800" height="508" loading="lazy" alt="Painting no. 282"><span class="t n">No. 282</span></a></li>
+<li><a href="gallery/281.jpg" style="--c:#999999"><img src="gallery/small/281.jpg" width="800" height="636" loading="lazy" alt="Painting no. 281"><span class="t n">No. 281</span></a></li>
+<li><a href="gallery/280.jpg" style="--c:#999999" data-more="gallery/255.jpg"><img src="gallery/small/280.jpg" width="800" height="548" loading="lazy" alt="Painting no. 280"><span class="t n">No. 280</span></a></li>
+<li><a href="gallery/278.jpg" style="--c:#999999"><img src="gallery/small/278.jpg" width="800" height="662" loading="lazy" alt="Painting no. 278"><span class="t n">No. 278</span></a></li>
+<li><a href="gallery/277.jpg" style="--c:#999999" data-more="gallery/257.jpg"><img src="gallery/small/277.jpg" width="800" height="631" loading="lazy" alt="Painting no. 277"><span class="t n">No. 277</span></a></li>
+<li><a href="gallery/276.jpg" style="--c:#999999"><img src="gallery/small/276.jpg" width="800" height="626" loading="lazy" alt="Painting no. 276"><span class="t n">No. 276</span></a></li>
+<li><a href="gallery/275.jpg" style="--c:#999999"><img src="gallery/small/275.jpg" width="800" height="618" loading="lazy" alt="Painting no. 275"><span class="t n">No. 275</span></a></li>
+<li><a href="gallery/274.jpg" style="--c:#999999"><img src="gallery/small/274.jpg" width="800" height="670" loading="lazy" alt="Painting no. 274"><span class="t n">No. 274</span></a></li>
+<li><a href="gallery/273.jpg" style="--c:#999999"><img src="gallery/small/273.jpg" width="800" height="578" loading="lazy" alt="Painting no. 273"><span class="t n">No. 273</span></a></li>
+<li><a href="gallery/269.jpg" style="--c:#999999"><img src="gallery/small/269.jpg" width="800" height="625" loading="lazy" alt="Painting no. 269"><span class="t n">No. 269</span></a></li>
+<li><a href="gallery/265.jpg" style="--c:#999999"><img src="gallery/small/265.jpg" width="800" height="613" loading="lazy" alt="Painting no. 265"><span class="t n">No. 265</span></a></li>
+<li><a href="gallery/262.jpg" style="--c:#999999"><img src="gallery/small/262.jpg" width="800" height="668" loading="lazy" alt="Painting no. 262"><span class="t n">No. 262</span></a></li>
+<li><a href="gallery/261.jpg" style="--c:#999999"><img src="gallery/small/261.jpg" width="800" height="631" loading="lazy" alt="Painting no. 261"><span class="t n">No. 261</span></a></li>
+<li><a href="gallery/259.jpg" style="--c:#999999"><img src="gallery/small/259.jpg" width="580" height="800" loading="lazy" alt="Painting no. 259"><span class="t n">No. 259</span></a></li>
+<li><a href="gallery/258.jpg" style="--c:#999999"><img src="gallery/small/258.jpg" width="800" height="633" loading="lazy" alt="Painting no. 258"><span class="t n">No. 258</span></a></li>
+<li><a href="gallery/254.jpg" style="--c:#999999"><img src="gallery/small/254.jpg" width="800" height="665" loading="lazy" alt="Painting no. 254"><span class="t n">No. 254</span></a></li>
+<li><a href="gallery/253.jpg" style="--c:#999999"><img src="gallery/small/253.jpg" width="800" height="660" loading="lazy" alt="Painting no. 253"><span class="t n">No. 253</span></a></li>
+<li><a href="gallery/252.jpg" style="--c:#999999"><img src="gallery/small/252.jpg" width="800" height="583" loading="lazy" alt="Painting no. 252"><span class="t n">No. 252</span></a></li>
+<li><a href="gallery/250.jpg" style="--c:#999999"><img src="gallery/small/250.jpg" width="564" height="800" loading="lazy" alt="Painting no. 250"><span class="t n">No. 250</span></a></li>
+<li><a href="gallery/249.jpg" style="--c:#999999"><img src="gallery/small/249.jpg" width="800" height="603" loading="lazy" alt="Painting no. 249"><span class="t n">No. 249</span></a></li>
+<li><a href="gallery/247.jpg" style="--c:#999999"><img src="gallery/small/247.jpg" width="562" height="800" loading="lazy" alt="Painting no. 247"><span class="t n">No. 247</span></a></li>
+<li><a href="gallery/246.jpg" style="--c:#999999"><img src="gallery/small/246.jpg" width="800" height="593" loading="lazy" alt="Painting no. 246"><span class="t n">No. 246</span></a></li>
+<li><a href="gallery/242.jpg" style="--c:#999999"><img src="gallery/small/242.jpg" width="636" height="800" loading="lazy" alt="Painting no. 242"><span class="t n">No. 242</span></a></li>
+<li><a href="gallery/241.jpg" style="--c:#999999"><img src="gallery/small/241.jpg" width="594" height="800" loading="lazy" alt="Painting no. 241"><span class="t n">No. 241</span></a></li>
+<li><a href="gallery/240.jpg" style="--c:#999999"><img src="gallery/small/240.jpg" width="678" height="800" loading="lazy" alt="Painting no. 240"><span class="t n">No. 240</span></a></li>
+<li><a href="gallery/238.jpg" style="--c:#999999"><img src="gallery/small/238.jpg" width="800" height="561" loading="lazy" alt="Painting no. 238"><span class="t n">No. 238</span></a></li>
+<li><a href="gallery/236.jpg" style="--c:#999999"><img src="gallery/small/236.jpg" width="800" height="597" loading="lazy" alt="Painting no. 236"><span class="t n">No. 236</span></a></li>
+<li><a href="gallery/229.jpg" style="--c:#999999"><img src="gallery/small/229.jpg" width="623" height="800" loading="lazy" alt="Painting no. 229"><span class="t n">No. 229</span></a></li>
+<li><a href="gallery/228.jpg" style="--c:#999999"><img src="gallery/small/228.jpg" width="641" height="800" loading="lazy" alt="Painting no. 228"><span class="t n">No. 228</span></a></li>
+<li><a href="gallery/227.jpg" style="--c:#999999"><img src="gallery/small/227.jpg" width="800" height="629" loading="lazy" alt="Painting no. 227"><span class="t n">No. 227</span></a></li>
+<li><a href="gallery/225.jpg" style="--c:#999999"><img src="gallery/small/225.jpg" width="636" height="800" loading="lazy" alt="Painting no. 225"><span class="t n">No. 225</span></a></li>
+<li><a href="gallery/223.jpg" style="--c:#999999"><img src="gallery/small/223.jpg" width="679" height="800" loading="lazy" alt="Painting no. 223"><span class="t n">No. 223</span></a></li>
+<li><a href="gallery/222.jpg" style="--c:#999999"><img src="gallery/small/222.jpg" width="800" height="593" loading="lazy" alt="Painting no. 222"><span class="t n">No. 222</span></a></li>
+<li><a href="gallery/220.jpg" style="--c:#999999"><img src="gallery/small/220.jpg" width="663" height="800" loading="lazy" alt="Painting no. 220"><span class="t n">No. 220</span></a></li>
+<li><a href="gallery/219.jpg" style="--c:#999999"><img src="gallery/small/219.jpg" width="653" height="800" loading="lazy" alt="Painting no. 219"><span class="t n">No. 219</span></a></li>
+<li><a href="gallery/218.jpg" style="--c:#999999"><img src="gallery/small/218.jpg" width="615" height="800" loading="lazy" alt="Painting no. 218"><span class="t n">No. 218</span></a></li>
+<li><a href="gallery/217.jpg" style="--c:#999999"><img src="gallery/small/217.jpg" width="800" height="471" loading="lazy" alt="Painting no. 217"><span class="t n">No. 217</span></a></li>
+<li><a href="gallery/216.jpg" style="--c:#999999"><img src="gallery/small/216.jpg" width="647" height="800" loading="lazy" alt="Painting no. 216"><span class="t n">No. 216</span></a></li>
+<li><a href="gallery/215.jpg" style="--c:#999999"><img src="gallery/small/215.jpg" width="606" height="800" loading="lazy" alt="Painting no. 215"><span class="t n">No. 215</span></a></li>
+<li><a href="gallery/214.jpg" style="--c:#999999"><img src="gallery/small/214.jpg" width="523" height="800" loading="lazy" alt="Painting no. 214"><span class="t n">No. 214</span></a></li>
+<li><a href="gallery/212.jpg" style="--c:#999999"><img src="gallery/small/212.jpg" width="497" height="800" loading="lazy" alt="Painting no. 212"><span class="t n">No. 212</span></a></li>
+<li><a href="gallery/211.jpg" style="--c:#999999"><img src="gallery/small/211.jpg" width="533" height="800" loading="lazy" alt="Painting no. 211"><span class="t n">No. 211</span></a></li>
+<li><a href="gallery/210.jpg" style="--c:#999999"><img src="gallery/small/210.jpg" width="669" height="800" loading="lazy" alt="Painting no. 210"><span class="t n">No. 210</span></a></li>
+<li><a href="gallery/209.jpg" style="--c:#999999"><img src="gallery/small/209.jpg" width="487" height="800" loading="lazy" alt="Painting no. 209"><span class="t n">No. 209</span></a></li>
+<li><a href="gallery/206.jpg" style="--c:#999999"><img src="gallery/small/206.jpg" width="588" height="800" loading="lazy" alt="Painting no. 206"><span class="t n">No. 206</span></a></li>
+<li><a href="gallery/205.jpg" style="--c:#999999"><img src="gallery/small/205.jpg" width="528" height="800" loading="lazy" alt="Painting no. 205"><span class="t n">No. 205</span></a></li>
+<li><a href="gallery/204.jpg" style="--c:#999999"><img src="gallery/small/204.jpg" width="654" height="800" loading="lazy" alt="Painting no. 204"><span class="t n">No. 204</span></a></li>
+<li><a href="gallery/203.jpg" style="--c:#999999"><img src="gallery/small/203.jpg" width="626" height="800" loading="lazy" alt="Painting no. 203"><span class="t n">No. 203</span></a></li>
+<li><a href="gallery/202.jpg" style="--c:#999999"><img src="gallery/small/202.jpg" width="612" height="800" loading="lazy" alt="Painting no. 202"><span class="t n">No. 202</span></a></li>
+<li><a href="gallery/201.jpg" style="--c:#999999"><img src="gallery/small/201.jpg" width="605" height="800" loading="lazy" alt="Painting no. 201"><span class="t n">No. 201</span></a></li>
+<li><a href="gallery/198.jpg" style="--c:#999999"><img src="gallery/small/198.jpg" width="618" height="800" loading="lazy" alt="Painting no. 198"><span class="t n">No. 198</span></a></li>
+<li><a href="gallery/197.jpg" style="--c:#999999"><img src="gallery/small/197.jpg" width="800" height="618" loading="lazy" alt="Painting no. 197"><span class="t n">No. 197</span></a></li>
+<li><a href="gallery/196.jpg" style="--c:#999999"><img src="gallery/small/196.jpg" width="800" height="629" loading="lazy" alt="Painting no. 196"><span class="t n">No. 196</span></a></li>
+<li><a href="gallery/190.jpg" style="--c:#999999"><img src="gallery/small/190.jpg" width="618" height="800" loading="lazy" alt="Painting no. 190"><span class="t n">No. 190</span></a></li>
+<li><a href="gallery/189.jpg" style="--c:#999999"><img src="gallery/small/189.jpg" width="800" height="635" loading="lazy" alt="Painting no. 189"><span class="t n">No. 189</span></a></li>
+<li><a href="gallery/388.jpg" style="--c:#999999" data-more="gallery/187.jpg"><img src="gallery/small/388.jpg" width="800" height="667" loading="lazy" alt="Painting no. 187"><span class="t n">No. 187</span></a></li>
+<li><a href="gallery/186.jpg" style="--c:#999999"><img src="gallery/small/186.jpg" width="800" height="627" loading="lazy" alt="Painting no. 186"><span class="t n">No. 186</span></a></li>
+<li><a href="gallery/183.jpg" style="--c:#999999"><img src="gallery/small/183.jpg" width="800" height="628" loading="lazy" alt="Painting no. 183"><span class="t n">No. 183</span></a></li>
+<li><a href="gallery/181.jpg" style="--c:#999999" data-more="gallery/208.jpg"><img src="gallery/small/181.jpg" width="618" height="800" loading="lazy" alt="Painting no. 181"><span class="t n">No. 181</span></a></li>
+<li><a href="gallery/180.jpg" style="--c:#999999"><img src="gallery/small/180.jpg" width="618" height="800" loading="lazy" alt="Painting no. 180"><span class="t n">No. 180</span></a></li>
+<li><a href="gallery/179.jpg" style="--c:#999999"><img src="gallery/small/179.jpg" width="618" height="800" loading="lazy" alt="Painting no. 179"><span class="t n">No. 179</span></a></li>
+<li><a href="gallery/164.jpg" style="--c:#999999"><img src="gallery/small/164.jpg" width="618" height="800" loading="lazy" alt="Painting no. 164"><span class="t n">No. 164</span></a></li>
+<li><a href="gallery/163.jpg" style="--c:#999999"><img src="gallery/small/163.jpg" width="618" height="800" loading="lazy" alt="Painting no. 163"><span class="t n">No. 163</span></a></li>
+<li><a href="gallery/162.jpg" style="--c:#999999"><img src="gallery/small/162.jpg" width="800" height="618" loading="lazy" alt="Painting no. 162"><span class="t n">No. 162</span></a></li>
+<li><a href="gallery/161.jpg" style="--c:#999999"><img src="gallery/small/161.jpg" width="800" height="618" loading="lazy" alt="Painting no. 161"><span class="t n">No. 161</span></a></li>
+<li><a href="gallery/160.jpg" style="--c:#999999"><img src="gallery/small/160.jpg" width="800" height="627" loading="lazy" alt="Painting no. 160"><span class="t n">No. 160</span></a></li>
+<li><a href="gallery/159.jpg" style="--c:#999999"><img src="gallery/small/159.jpg" width="800" height="618" loading="lazy" alt="Painting no. 159"><span class="t n">No. 159</span></a></li>
+<li><a href="gallery/158.jpg" style="--c:#999999"><img src="gallery/small/158.jpg" width="617" height="800" loading="lazy" alt="Painting no. 158"><span class="t n">No. 158</span></a></li>
+<li><a href="gallery/157.jpg" style="--c:#999999"><img src="gallery/small/157.jpg" width="606" height="800" loading="lazy" alt="Painting no. 157"><span class="t n">No. 157</span></a></li>
+<li><a href="gallery/156.jpg" style="--c:#999999"><img src="gallery/small/156.jpg" width="618" height="800" loading="lazy" alt="Painting no. 156"><span class="t n">No. 156</span></a></li>
+<li><a href="gallery/62.jpg" style="--c:#999999"><img src="gallery/small/62.jpg" width="618" height="800" loading="lazy" alt="Painting no. 62"><span class="t n">No. 62</span></a></li>
+<li><a href="gallery/61.jpg" style="--c:#999999"><img src="gallery/small/61.jpg" width="615" height="800" loading="lazy" alt="Painting no. 61"><span class="t n">No. 61</span></a></li>
+<li><a href="gallery/60.jpg" style="--c:#999999"><img src="gallery/small/60.jpg" width="618" height="800" loading="lazy" alt="Painting no. 60"><span class="t n">No. 60</span></a></li>
+<li><a href="gallery/57.jpg" style="--c:#999999"><img src="gallery/small/57.jpg" width="800" height="618" loading="lazy" alt="Painting no. 57"><span class="t n">No. 57</span></a></li>
+<li><a href="gallery/55.jpg" style="--c:#999999"><img src="gallery/small/55.jpg" width="800" height="618" loading="lazy" alt="Painting no. 55"><span class="t n">No. 55</span></a></li>
+<li><a href="gallery/54.jpg" style="--c:#999999"><img src="gallery/small/54.jpg" width="800" height="618" loading="lazy" alt="Painting no. 54"><span class="t n">No. 54</span></a></li>
+<li><a href="gallery/53.jpg" style="--c:#999999"><img src="gallery/small/53.jpg" width="800" height="619" loading="lazy" alt="Painting no. 53"><span class="t n">No. 53</span></a></li>
+<li><a href="gallery/51.jpg" style="--c:#999999"><img src="gallery/small/51.jpg" width="618" height="800" loading="lazy" alt="Painting no. 51"><span class="t n">No. 51</span></a></li>
+<li><a href="gallery/50.jpg" style="--c:#999999"><img src="gallery/small/50.jpg" width="800" height="618" loading="lazy" alt="Painting no. 50"><span class="t n">No. 50</span></a></li>
+<li><a href="gallery/49.jpg" style="--c:#999999"><img src="gallery/small/49.jpg" width="800" height="618" loading="lazy" alt="Painting no. 49"><span class="t n">No. 49</span></a></li>
+<li><a href="gallery/48.jpg" style="--c:#999999"><img src="gallery/small/48.jpg" width="800" height="618" loading="lazy" alt="Painting no. 48"><span class="t n">No. 48</span></a></li>
+<li><a href="gallery/389.jpg" style="--c:#999999" data-more="gallery/47.jpg"><img src="gallery/small/389.jpg" width="800" height="622" loading="lazy" alt="Painting no. 47"><span class="t n">No. 47</span></a></li>
+<li><a href="gallery/341.jpg" style="--c:#999999" data-more="gallery/46.jpg"><img src="gallery/small/341.jpg" width="800" height="624" loading="lazy" alt="Painting no. 46"><span class="t n">No. 46</span></a></li>
+<li><a href="gallery/45.jpg" style="--c:#999999"><img src="gallery/small/45.jpg" width="800" height="618" loading="lazy" alt="Painting no. 45"><span class="t n">No. 45</span></a></li>
+<li><a href="gallery/44.jpg" style="--c:#999999"><img src="gallery/small/44.jpg" width="800" height="618" loading="lazy" alt="Painting no. 44"><span class="t n">No. 44</span></a></li>
 </ul></main>
 <footer><div class="in">All paintings by Benita (Beni) Wiessing.</div></footer>
 <dialog aria-labelledby="cap"><div class="bar"><button id="prev">Previous</button><button id="next">Next</button><button id="more" hidden>Other photo</button><button id="close">Close</button></div><div id="stage"><img alt=""></div><p id="cap"></p></dialog>
 <script>
 const L=[...document.querySelectorAll("main a")],D=document.querySelector("dialog"),I=D.querySelector("img"),C=document.getElementById("cap"),M=document.getElementById("more");let at=0,ph=[],k=0;
-const pic=()=>{I.src=ph[k];M.textContent=`Other photo (${k+1}/${ph.length})`};
-const show=i=>{at=(i+L.length)%L.length;const a=L[at];ph=[a.getAttribute("href"),...(a.dataset.more||"").split(" ").filter(Boolean)];k=0;M.hidden=ph.length<2;pic();I.alt=a.querySelector("img").alt;C.textContent=a.querySelector(".t").textContent;D.style.setProperty("--c",a.style.getPropertyValue("--c"))};
+const S=document.getElementById("stage");
+const pic=()=>{S.classList.remove("z");I.style.width="";I.src=ph[k];M.textContent=`Other photo (${k+1}/${ph.length})`};
+const show=i=>{at=(i+L.length)%L.length;const a=L[at];ph=[a.getAttribute("href"),...(a.dataset.more||"").split(" ").filter(Boolean)];k=0;M.hidden=ph.length<2;pic();I.alt=a.querySelector("img").alt;C.textContent=a.querySelector(".t").textContent;D.style.setProperty("--c",a.style.getPropertyValue("--c"));new Image().src=L[(at+1)%L.length].getAttribute("href")};
+// Click the picture to see it at full size, click again to go back.
+I.onclick=e=>{if(S.classList.contains("z")){S.classList.remove("z");I.style.width="";return}
+const r=I.getBoundingClientRect(),f=Math.min(r.width/I.naturalWidth,r.height/I.naturalHeight),w=I.naturalWidth*f,h=I.naturalHeight*f,x=(e.clientX-r.left-(r.width-w)/2)/w,y=(e.clientY-r.top-(r.height-h)/2)/h,W=Math.max(I.naturalWidth,w*1.6);
+S.classList.add("z");I.style.width=W+"px";S.scrollTo(x*W-S.clientWidth/2,y*W*h/w-S.clientHeight/2)};
 L.forEach((a,i)=>a.addEventListener("click",e=>{if(e.metaKey||e.ctrlKey)return;e.preventDefault();show(i);D.showModal()}));
 M.onclick=()=>{k=(k+1)%ph.length;pic()};
 document.getElementById("prev").onclick=()=>show(at-1);document.getElementById("next").onclick=()=>show(at+1);document.getElementById("close").onclick=()=>D.close();
