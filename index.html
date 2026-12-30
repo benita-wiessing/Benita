@@ -32,8 +32,15 @@ dialog[open]{display:flex;flex-direction:column}
 #more[hidden]{display:none}
 .t.n{font-size:14px;color:#a5a5a5}
 @media(max-width:420px){.bar button{min-width:70px;padding:0 6px}}
-#stage{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;overflow:auto}
-#stage img{width:100%;height:100%;object-fit:contain;cursor:zoom-in}
+#view{flex:1;min-height:0;position:relative}
+.ar{position:absolute;top:50%;transform:translateY(-50%);width:56px;height:88px;padding:0;border:0;background:rgba(0,0,0,.5);color:#fff;cursor:pointer}
+.ar:hover{background:#000}
+.ar svg{display:block;width:36px;height:36px;margin:auto;fill:none;stroke:currentColor;stroke-width:2}
+#prev{left:0}
+#next{right:0}
+@media(max-width:600px){.ar{width:40px;height:64px}.ar svg{width:28px;height:28px}}
+#stage{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;overflow:auto}
+#stage img{width:100%;height:100%;object-fit:contain;cursor:zoom-in;background:center/contain no-repeat}
 #stage.z{display:block}
 #stage.z img{display:block;margin:auto;height:auto;max-width:none;cursor:zoom-out}
 #cap{margin:0;padding:4px 20px 12px;text-align:center;font:20px/1.3 var(--serif)}
@@ -446,11 +453,11 @@ dialog[open]{display:flex;flex-direction:column}
 <li><a href="gallery/44.jpg" style="--c:#999999"><img src="gallery/small/44.jpg" width="800" height="618" loading="lazy" alt="Painting no. 44"><span class="t n">No. 44</span></a></li>
 </ul></main>
 <footer><div class="in">All paintings by Benita (Beni) Wiessing.</div></footer>
-<dialog aria-labelledby="cap"><div class="bar"><button id="prev">Previous</button><button id="next">Next</button><button id="more" hidden>Other photo</button><button id="close">Close</button></div><div id="stage"><img alt=""></div><p id="cap"></p></dialog>
+<dialog aria-labelledby="cap"><div class="bar"><button id="more" hidden>Other photo</button><button id="close">Close</button></div><div id="view"><div id="stage"><img alt=""></div><button class="ar" id="prev" aria-label="Previous painting"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button><button class="ar" id="next" aria-label="Next painting"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button></div><p id="cap"></p></dialog>
 <script>
 const L=[...document.querySelectorAll("main a")],D=document.querySelector("dialog"),I=D.querySelector("img"),C=document.getElementById("cap"),M=document.getElementById("more");let at=0,ph=[],k=0;
 const S=document.getElementById("stage");
-const pic=()=>{S.classList.remove("z");I.style.width="";I.src=ph[k];M.textContent=`Other photo (${k+1}/${ph.length})`};
+const pic=()=>{S.classList.remove("z");I.style.width="";I.style.backgroundImage=`url(${ph[k].replace("gallery/","gallery/small/")})`;I.src=ph[k];M.textContent=`Other photo (${k+1}/${ph.length})`};
 const show=i=>{at=(i+L.length)%L.length;const a=L[at];ph=[a.getAttribute("href"),...(a.dataset.more||"").split(" ").filter(Boolean)];k=0;M.hidden=ph.length<2;pic();I.alt=a.querySelector("img").alt;C.textContent=a.querySelector(".t").textContent;D.style.setProperty("--c",a.style.getPropertyValue("--c"));new Image().src=L[(at+1)%L.length].getAttribute("href")};
 // Click the picture to see it at full size, click again to go back.
 I.onclick=e=>{if(S.classList.contains("z")){S.classList.remove("z");I.style.width="";return}
@@ -460,6 +467,10 @@ L.forEach((a,i)=>a.addEventListener("click",e=>{if(e.metaKey||e.ctrlKey)return;e
 M.onclick=()=>{k=(k+1)%ph.length;pic()};
 document.getElementById("prev").onclick=()=>show(at-1);document.getElementById("next").onclick=()=>show(at+1);document.getElementById("close").onclick=()=>D.close();
 D.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")show(at-1);if(e.key==="ArrowRight")show(at+1)});
+// Swipe left or right on a phone, unless zoomed in.
+let sx=null,sy=0;
+S.addEventListener("touchstart",e=>{sx=e.touches.length==1&&!S.classList.contains("z")&&(!window.visualViewport||visualViewport.scale<1.05)?e.touches[0].clientX:null;sy=e.touches[0].clientY},{passive:true});
+S.addEventListener("touchend",e=>{if(sx===null)return;const t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;sx=null;if(Math.abs(dx)>50&&Math.abs(dx)>1.5*Math.abs(dy))show(at+(dx<0?1:-1))},{passive:true});
 </script>
 </body>
 </html>
