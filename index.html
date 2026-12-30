@@ -33,13 +33,12 @@ dialog[open]{display:flex;flex-direction:column}
 .t.n{font-size:14px;color:#a5a5a5}
 @media(max-width:420px){.bar button{min-width:70px;padding:0 6px}}
 #view{flex:1;min-height:0;position:relative}
-/* Each arrow button fills the space beside the painting, with the arrow next to the painting. */
-.ar{position:absolute;top:0;bottom:0;width:56px;padding:0;border:0;background:none;color:#fff;cursor:pointer;display:flex;align-items:center}
-.ar svg{flex:none;width:56px;height:88px;padding:26px 10px;background:rgba(20,20,20,.5);fill:none;stroke:currentColor;stroke-width:2}
+.ar{position:absolute;top:50%;transform:translateY(-50%);padding:0;border:0;background:none;color:#fff;cursor:pointer}
+.ar svg{display:block;width:56px;height:88px;padding:26px 10px;background:rgba(20,20,20,.5);fill:none;stroke:currentColor;stroke-width:2}
 .ar:hover svg{background:#000}
-#prev{left:0;justify-content:flex-end}
+#prev{left:0}
 #next{right:0}
-@media(max-width:600px){.ar{top:50%;bottom:auto;transform:translateY(-50%)}.ar svg{width:40px;height:64px;padding:18px 6px}}
+@media(max-width:600px){.ar svg{width:40px;height:64px;padding:18px 6px}}
 #stage{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;overflow:auto}
 #stage img{width:100%;height:100%;object-fit:contain;cursor:zoom-in;background:center/contain no-repeat}
 #stage.z{display:block}
@@ -461,18 +460,13 @@ const S=document.getElementById("stage");
 const pic=()=>{S.classList.remove("z");I.style.width="";I.style.backgroundImage=`url(${ph[k].replace("gallery/","gallery/small/")})`;I.src=ph[k];M.textContent=`Other photo (${k+1}/${ph.length})`};
 const show=i=>{at=(i+L.length)%L.length;const a=L[at];ph=[a.getAttribute("href"),...(a.dataset.more||"").split(" ").filter(Boolean)];k=0;M.hidden=ph.length<2;pic();I.alt=a.querySelector("img").alt;C.textContent=a.querySelector(".t").textContent;D.style.setProperty("--c",a.style.getPropertyValue("--c"));new Image().src=L[(at+1)%L.length].getAttribute("href")};
 // Click the picture to see it at full size, click again to go back.
-I.onclick=e=>{if(last&&Math.hypot(e.clientX-last.x,e.clientY-last.y)<6){show(at+last.d);return}last=null;if(S.classList.contains("z")){S.classList.remove("z");I.style.width="";return}
+I.onclick=e=>{if(S.classList.contains("z")){S.classList.remove("z");I.style.width="";return}
 const r=I.getBoundingClientRect(),f=Math.min(r.width/I.naturalWidth,r.height/I.naturalHeight),w=I.naturalWidth*f,h=I.naturalHeight*f,x=(e.clientX-r.left-(r.width-w)/2)/w,y=(e.clientY-r.top-(r.height-h)/2)/h,W=Math.max(I.naturalWidth,w*1.6);
 S.classList.add("z");I.style.width=W+"px";S.scrollTo(x*W-S.clientWidth/2,y*W*h/w-S.clientHeight/2)};
 L.forEach((a,i)=>a.addEventListener("click",e=>{if(e.metaKey||e.ctrlKey)return;e.preventDefault();show(i);D.showModal()}));
 M.onclick=()=>{k=(k+1)%ph.length;pic()};
 document.getElementById("close").onclick=()=>D.close();
-// Put the arrows close to the painting. The pictures have a black margin of 2.48% of width + height.
-const P=document.getElementById("prev"),N=document.getElementById("next");
-const place=()=>{const w=I.naturalWidth,h=I.naturalHeight;if(!w)return;const a=innerWidth>600?56:40,f=Math.min(S.clientWidth/w,S.clientHeight/h),g=S.classList.contains("z")?0:(S.clientWidth-w*f)/2+.0248*(w+h)*f-14;P.style.width=N.style.width=Math.max(a,g)+"px"};
-I.addEventListener("load",place);addEventListener("resize",place);new MutationObserver(place).observe(S,{attributes:true});
-// Clicking an arrow again without moving the mouse keeps going, also when the next painting is wider.
-let last=null;const step=d=>e=>{last={x:e.clientX,y:e.clientY,d};show(at+d)};P.onclick=step(-1);N.onclick=step(1);
+document.getElementById("prev").onclick=()=>show(at-1);document.getElementById("next").onclick=()=>show(at+1);
 D.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")show(at-1);if(e.key==="ArrowRight")show(at+1)});
 // Swipe left or right on a phone, unless zoomed in.
 let sx=null,sy=0;
